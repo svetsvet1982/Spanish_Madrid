@@ -396,8 +396,8 @@
 **115. RAMÓN:** El veinticinco regresa a su circunscripción. En total son seis días de agenda pública, de lunes a sábado.
 *25일에는 지역구로 돌아갑니다. 월요일부터 토요일까지, 공개 일정은 모두 엿새입니다.*
 
-**116. MARIO:** Contrato de alquiler: del veinte al veinticinco de julio. Coincide hasta el último día.
-*임대 계약은 7월 20일부터 25일까지입니다. 마지막 날까지 일치해요.*
+**116. MARIO:** El contrato de alquiler va del veinte al veinticinco de julio, así que coincide con la agenda hasta el último día.
+*임대 계약이 7월 20일부터 25일까지라서 마지막 날까지 일정과 딱 맞아떨어져요.*
 
 **117. RAMÓN:** Una coincidencia. Una más. Cuando hay demasiadas, deja de ser casualidad.
 *우연이지. 하나 더 있는 우연. 너무 많아지면 우연이 아니야.*

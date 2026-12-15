@@ -29,8 +29,8 @@
 **2. MARIO:** Y de palabra. ¿Lo has conseguido?
 *약속도 지키는 사람이고. 받았어?*
 
-**3. NADIR:** Tres hojas: salidas del diez, del once y del doce. Con nombre, pasaporte y número de vuelo.
-*세 장이야. 10일, 11일, 12일의 출국 기록. 이름, 여권, 편명 포함.*
+**3. NADIR:** Te he traído tres hojas con las salidas del diez, del once y del doce, y en cada una aparecen el nombre, el pasaporte y el número de vuelo.
+*10일, 11일, 12일의 출국 기록을 세 장으로 가져왔어. 각 장에는 이름과 여권, 편명이 적혀 있어.*
 
 **4. MARIO:** ¿Con autorización escrita?
 *서면 허가도 있어?*
@@ -74,8 +74,8 @@
 
 > 🕵️ 첩보 기술: **항공편·시간 대조** — 출국 기록, 시간표, 입국 기록을 한 줄에 놓고 비행 시간과 시차를 계산해, 서로 다른 이름이 같은 사람인지 시간으로 판단한다.
 
-**16. MARIO:** Dos nombres, dos fechas, dos vuelos. Hay que ★reconstruir el viaje hora por hora.
-*이름 둘, 날짜 둘, 항공편 둘. 여행을 한 시간 단위로 재구성해야 해.*
+**16. MARIO:** Tenemos dos nombres, dos fechas y dos vuelos, así que hay que ★reconstruir el viaje hora por hora.
+*이름도 둘, 날짜도 둘, 항공편도 둘이니까 여행을 한 시간 단위로 재구성해야 해.*
 
 **17. NADIR:** Te traigo también el ★horario de verano de la compañía. Tiene siete vuelos al día a España.
 *항공사 하계 시간표도 가져왔어. 스페인행이 하루 일곱 편이야.*

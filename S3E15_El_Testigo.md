@@ -65,8 +65,8 @@
 **13. ESCUDERO:** Buenos días. Os he oído desde el pasillo. ¿Qué es lo que necesitáis?
 *좋은 아침입니다. 복도에서 소리가 들렸습니다. 필요한 게 뭡니까?*
 
-**14. MARIO:** Una mesa grande, cuatro carpetas y una hora sin interrupciones, jefe.
-*큰 책상, 서류철 네 개, 방해받지 않는 한 시간요, 팀장님.*
+**14. MARIO:** Necesitamos una mesa grande, cuatro carpetas y una hora sin interrupciones, jefe.
+*큰 책상 하나, 서류철 네 개, 그리고 방해받지 않는 한 시간이 필요합니다, 팀장님.*
 
 ---
 
@@ -353,8 +353,8 @@
 **99. INÉS:** ¿Tres días? ¿Dónde?
 *사흘요? 어디서요?*
 
-**100. MARIO:** En una casa segura en Madrid. Con dos agentes en la puerta y otro en el coche.
-*마드리드 안가에서요. 문 앞에 요원 둘, 차에 한 명.*
+**100. MARIO:** Te llevaremos a una casa segura en Madrid, con dos agentes en la puerta y otro dentro del coche.
+*마드리드의 안가로 데려갈 거야. 문 앞에는 요원 둘이, 차 안에는 한 명이 있을 거고.*
 
 **101. INÉS:** No me gustan las casas con agentes en la puerta. Mi padre decía que la puerta más segura es la que no se abre.
 *문 앞에 요원 있는 집은 싫어요. 아버지는 가장 안전한 문은 열지 않는 문이라고 했죠.*

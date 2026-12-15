@@ -194,8 +194,8 @@
 **53. MARIO:** Eso cierra una puerta, pero abre otra: más gente entra para montar la sala.
 *문 하나를 닫는 대신 다른 문을 엽니다. 방을 꾸리러 더 많은 사람이 들어오죠.*
 
-**54. RAMÓN:** Lista de personal, hoy a las dieciocho. Y ★dar vía libre a cada nombre lo haré yo.
-*직원 명단은 오늘 18시. 이름마다 승인은 내가 한다.*
+**54. RAMÓN:** Hoy a las dieciocho horas me entregan la lista del personal, y ★dar vía libre a cada nombre lo haré yo mismo.
+*오늘 18시에 직원 명단을 넘겨받을 텐데, 이름마다 승인은 내가 직접 하겠다.*
 
 **55. MARIO:** Con pasaporte y fotografía, ¿no? Nada de «un amigo de un amigo».
 *여권과 사진이죠? "친구의 친구" 같은 건 안 됩니다.*

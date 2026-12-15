@@ -266,8 +266,8 @@
 **72. MARIO:** ¿De dónde salió el paquete?
 *소포는 어디서 나왔죠?*
 
-**73. KARIM:** De un almacén del puerto. Entregado el ocho de julio, a las diez de la mañana.
-*항구 창고에서요. 7월 8일 아침 열 시에 인도됐어요.*
+**73. KARIM:** Salió de un almacén del puerto, y me lo entregaron el ocho de julio a las diez de la mañana.
+*항구의 한 창고에서 나왔고, 7월 8일 아침 열 시에 저에게 인도됐어요.*
 
 **74. MARIO:** ¿Quién lo entregó?
 *누가 인도했죠?*
@@ -333,8 +333,8 @@
 **93. MARIO:** ¿Y el ★destinatario?
 *그럼 수취인은요?*
 
-**94. KARIM:** Un nombre de mujer, «Elena Ruiz». Dirección en las afueras de Madrid.
-*여자 이름, "엘레나 루이스". 마드리드 외곽 주소예요.*
+**94. KARIM:** Venía a nombre de una mujer, «Elena Ruiz», y la dirección estaba en las afueras de Madrid.
+*여자 이름 "엘레나 루이스" 앞으로 왔고, 주소는 마드리드 외곽이었어요.*
 
 **95. MARIO:** ¿Es una persona real?
 *실존 인물인가요?*
@@ -385,8 +385,8 @@
 **109. MARIO:** Madrid. Ya lo sabía. Lo que no sabía es que ya habían entregado.
 *마드리드군요. 이미 알았어요. 제가 몰랐던 건 이미 배달됐다는 거예요.*
 
-**110. KARIM:** Entregado el doce, a las 17:30. Dos días después de que el paquete cruzara el estrecho.
-*12일 17시 30분에 배달됐어요. 소포가 해협을 건넌 지 이틀 뒤에요.*
+**110. KARIM:** Lo entregaron el doce a las 17:30, dos días después de que el paquete cruzara el estrecho.
+*12일 17시 30분에 배달됐어요. 소포가 해협을 건넌 지 이틀 뒤였죠.*
 
 **111. MARIO:** Entregaron el paquete el doce de julio a las 17:30, una hora y trece minutos después de que López Hidalgo pasara el control del aeropuerto.
 *7월 12일 17:30에 소포를 전달했군요. 로페스 이달고가 공항 검색대를 통과하고 한 시간 십삼 분 뒤입니다.*
@@ -401,8 +401,8 @@
 
 ## 장면 9 — 🕐 D-5 23:50 · 같은 카페, 작별
 
-**114. KARIM:** No. Del almacén a mi oficina, de mi oficina al ferry. Dos manos. Las mías y las de un chico.
-*아뇨. 창고에서 제 사무실로, 제 사무실에서 페리로. 손은 둘, 제 손과 청년의 손이요.*
+**114. KARIM:** No. Primero fue del almacén a mi oficina y luego de mi oficina al ferry, y solo pasó por dos manos: las mías y las de un chico.
+*아뇨. 먼저 창고에서 제 사무실로, 그다음 제 사무실에서 페리로 갔고, 손은 두 쌍만 거쳤어요. 제 손과 한 청년의 손이요.*
 
 **115. MARIO:** ¿Ese chico tiene nombre?
 *그 청년은 이름이 있나요?*

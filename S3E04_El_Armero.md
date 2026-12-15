@@ -52,8 +52,8 @@
 **9. MARIO:** Demasiado limpio. Una empresa de verdad tiene facturas torcidas, retrasos, errores.
 *너무 깔끔하군. 진짜 회사는 삐뚤어진 청구서도, 지연도, 실수도 있기 마련이야.*
 
-**10. RAMÓN:** Quiero la ruta completa: pedido, ★el albarán, el pago y el transporte. Sin saltarse ningún paso.
-*전체 경로를 원합니다. 주문, 납품서, 결제, 운송. 단계를 하나도 건너뛰지 마세요.*
+**10. RAMÓN:** Quiero la ruta completa, desde el pedido hasta el transporte, pasando por ★el albarán y el pago, sin saltarse ningún paso.
+*주문에서 운송까지 납품서와 결제를 거치는 전체 경로를 원합니다. 단계를 하나도 건너뛰지 마세요.*
 
 **11. MARIO:** Muy bien. Empezamos por el origen del paquete.
 *좋습니다. 소포의 출발지부터 보겠습니다.*

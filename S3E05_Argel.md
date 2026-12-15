@@ -190,8 +190,8 @@
 **52. CAMARERO:** Buenos días, señores. ¿Qué van a tomar?
 *안녕하세요, 손님들. 뭘 드시겠습니까?*
 
-**53. NADIR:** Dos cafés y una bandeja de pasteles de almendra. Y agua, mucha agua.
-*커피 두 잔과 아몬드 과자 한 접시, 그리고 물을 많이 주세요.*
+**53. NADIR:** Queremos dos cafés y una bandeja de pasteles de almendra, y tráiganos también agua, mucha agua, por favor.
+*커피 두 잔과 아몬드 과자 한 접시를 주세요. 그리고 물도 많이 갖다 주세요.*
 
 **54. CAMARERO:** Enseguida. ¿Con azúcar?
 *바로 드리겠습니다. 설탕 넣을까요?*
@@ -337,8 +337,8 @@
 **97. NADIR:** A pasear. Si por casualidad pasamos por la puerta verde, no pasa nada.
 *산책하러. 우연히 초록 대문 앞을 지난다면 어쩔 수 없고.*
 
-**98. MARIO:** La puerta verde de la tercera calle.
-*세 번째 골목의 초록 대문.*
+**98. MARIO:** Entonces la oficina de papeles es la que tiene la puerta verde de la tercera calle.
+*그러니까 서류 사무실이 세 번째 골목의 초록 대문이 있는 곳이군요.*
 
 **99. NADIR:** Yo no he dicho nada. ★No es asunto mío lo que mire un extranjero.
 *난 아무 말도 안 했어. 외국인이 뭘 보든 내 일이 아니니까.*

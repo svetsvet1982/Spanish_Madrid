@@ -124,8 +124,8 @@
 **31. MARIO:** Pues buscaremos un pez concreto. ¿Cómo guardáis los datos?
 *그럼 특정한 물고기를 찾아야죠. 자료는 어떻게 보관하나요?*
 
-**32. ISABEL:** Tres cosas: la tarjeta de embarque, el control de pasaportes y el formulario de entrada.
-*세 가지입니다. 탑승권, 여권 심사, 입국 신고서.*
+**32. ISABEL:** Guardamos tres cosas de cada pasajero: la tarjeta de embarque, el registro del control de pasaportes y el formulario de entrada.
+*승객마다 세 가지를 보관합니다. 탑승권, 여권 심사 기록, 그리고 입국 신고서입니다.*
 
 **33. ISABEL:** Si la persona ★pasa el control, queda un registro con foto, hora y puerta. Se guarda treinta días.
 *사람이 심사를 통과하면 사진, 시각, 게이트가 기록으로 남습니다. 30일간 보관해요.*
@@ -178,8 +178,8 @@
 **47. DANI:** ¿Y la fecha de llegada?
 *도착 날짜는요?*
 
-**48. MARIO:** Segunda columna. La tercera, número de vuelo. La cuarta, número de pasaporte.
-*두 번째 열. 세 번째는 편명, 네 번째는 여권 번호.*
+**48. MARIO:** Segunda columna, la fecha de llegada; la tercera será el número de vuelo y la cuarta, el número de pasaporte.
+*두 번째 열에는 도착 날짜를 적고, 세 번째 열에는 편명, 네 번째 열에는 여권 번호를 적자.*
 
 **49. DANI:** ¿Por qué el pasaporte y no solo el nombre?
 *왜 이름만이 아니라 여권 번호까지요?*

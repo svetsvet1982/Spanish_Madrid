@@ -303,8 +303,8 @@
 **87. RAMÓN:** Hablad. Desde aquí no se oye nada en la calle.
 *말해라. 여기선 거리에서 아무 소리도 안 들려.*
 
-**88. MARIO:** Resumen del día. Seis horas de vigilancia, tres movimientos en total: cortina, agua y luz.
-*오늘 요약입니다. 여섯 시간 감시, 움직임은 총 세 번: 커튼, 물, 불입니다.*
+**88. MARIO:** Aquí va el resumen del día: fueron seis horas de vigilancia y solo vimos tres movimientos, que fueron la cortina, el agua y la luz.
+*오늘 요약입니다. 여섯 시간 감시하는 동안 움직임은 세 번뿐이었는데, 커튼과 물소리와 불빛이었습니다.*
 
 **89. RAMÓN:** ¿Hora de la luz?
 *불은 몇 시입니까?*

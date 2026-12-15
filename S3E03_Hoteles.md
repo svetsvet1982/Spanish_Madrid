@@ -29,8 +29,8 @@
 **2. MARIO:** ★¿Qué número de habitación tenemos, Dani?
 *우리 몇 호지, 다니?*
 
-**3. DANI:** La 305 y la 306, a nombre de Ibáñez. Dos habitaciones, una para cada uno.
-*305호와 306호, 이바녜스 이름으로요. 각자 한 개씩이에요.*
+**3. DANI:** Tenemos la 305 y la 306, las dos a nombre de Ibáñez, así que hay una habitación para cada uno.
+*305호와 306호예요, 둘 다 이바녜스 이름으로 잡혀 있어서 각자 방이 하나씩 있어요.*
 
 **4. CAMARERA:** Perfecto. El bufé está al fondo. Hoy hay ★zumo natural de naranja y de sandía.
 *좋습니다. 뷔페는 안쪽에 있어요. 오늘은 오렌지와 수박 생과일 주스가 있어요.*
@@ -111,8 +111,8 @@
 **28. MARIO:** Nos interesa un nombre: Daniel López Hidalgo. Posible estancia entre el tres y el doce de julio.
 *관심 있는 이름이 하나 있습니다. 다니엘 로페스 이달고. 7월 3일에서 12일 사이 투숙 가능성이 있습니다.*
 
-**29. MATÍAS:** (tecleando) López Hidalgo... Sí. Aquí está. Dos estancias. La primera, tres noches. La segunda, también tres.
-*(타이핑하며) 로페스 이달고... 네, 있습니다. 투숙이 두 번이네요. 첫 번째는 3박, 두 번째도 3박입니다.*
+**29. MATÍAS:** (tecleando) López Hidalgo... Sí. Aquí está. Se alojó dos veces: la primera estancia fue de tres noches y la segunda también.
+*(타이핑하며) 로페스 이달고... 네, 여기 있습니다. 두 번 묵었는데, 첫 번째도 3박이었고 두 번째도 3박이었습니다.*
 
 **30. MARIO:** ¿Qué tipo de habitación pidió?
 *어떤 종류의 객실을 요청했죠?*
@@ -129,8 +129,8 @@
 **34. MARIO:** ¿Fechas exactas?
 *정확한 날짜는요?*
 
-**35. MATÍAS:** Del tres al seis, y del nueve al doce. Habitación 214 las dos veces.
-*3일부터 6일, 그리고 9일부터 12일. 두 번 다 214호입니다.*
+**35. MATÍAS:** Se alojó del tres al seis la primera vez y del nueve al doce la segunda, y las dos veces fue en la habitación 214.
+*첫 번째는 3일부터 6일까지, 두 번째는 9일부터 12일까지 묵었고, 두 번 다 214호였습니다.*
 
 **36. DANI:** Mario, esto encaja con las entradas del aeropuerto: el tres y el nueve.
 *마리오, 공항 입국 기록과 맞아요. 3일과 9일.*
@@ -147,8 +147,8 @@
 **38. MATÍAS:** La primera ficha. La he sacado del archivo, con su sello y su fecha.
 *첫 번째 카드입니다. 보관함에서 꺼냈어요, 도장과 날짜가 있는 걸로.*
 
-**39. MARIO:** Nombre, número de documento, nacionalidad, dirección... Todo está en ★letra de imprenta. ¿Quién lo escribió?
-*이름, 문서 번호, 국적, 주소... 전부 인쇄체로 적혀 있네요. 누가 썼죠?*
+**39. MARIO:** Aquí figuran el nombre, el número de documento, la nacionalidad y la dirección, y todo está escrito en ★letra de imprenta. ¿Quién lo escribió?
+*여기에는 이름, 문서 번호, 국적, 주소가 다 적혀 있는데 전부 인쇄체로 쓰여 있네요. 누가 썼죠?*
 
 **40. MATÍAS:** Normalmente lo escribe el recepcionista, con los datos del documento. El huésped solo firma.
 *보통은 프런트 직원이 신분증 정보로 씁니다. 투숙객은 서명만 하죠.*
@@ -260,8 +260,8 @@
 **73. MARIO:** ¿Cuánto fue?
 *얼마였죠?*
 
-**74. MATÍAS:** Cuatrocientos ochenta euros por tres noches. La segunda, trescientos sesenta, esta vez con tarjeta prepago.
-*3박에 480유로. 두 번째는 360유로, 이번엔 선불 카드였어요.*
+**74. MATÍAS:** La primera estancia costó cuatrocientos ochenta euros por tres noches, y la segunda, trescientos sesenta, pero esta vez pagó con tarjeta prepago.
+*첫 번째 투숙은 3박에 480유로였고, 두 번째는 360유로였는데 이번에는 선불 카드로 결제했어요.*
 
 **75. DANI:** ¿Por qué pagó menos la segunda vez?
 *왜 두 번째는 더 적게 냈죠?*
@@ -300,8 +300,8 @@
 **85. ESCUDERO:** (teléfono) ¿Qué hay?
 *(전화) 뭐가 나왔나?*
 
-**86. MARIO:** Dos estancias en el hotel Aldaba, habitación 214, a nombre de Daniel López Hidalgo. Pago en efectivo, luego con prepago.
-*호텔 알다바에 두 번 투숙, 214호, 다니엘 로페스 이달고 이름. 현금 후 선불 카드 결제입니다.*
+**86. MARIO:** Tiene dos estancias en el hotel Aldaba, siempre en la habitación 214 y a nombre de Daniel López Hidalgo. La primera la pagó en efectivo y la segunda con una tarjeta prepago.
+*알다바 호텔에 두 번 묵었는데, 매번 214호였고 다니엘 로페스 이달고 이름으로 투숙했습니다. 첫 번째는 현금으로, 두 번째는 선불 카드로 냈습니다.*
 
 **87. ESCUDERO:** Eso lo hace cualquiera. ¿Hay algo que no sea normal?
 *아무나 그렇게 한다. 정상이 아닌 게 있나?*
@@ -340,8 +340,8 @@
 **97. MARIO:** Dime.
 *말해 봐.*
 
-**98. DANI:** Un hostal cerca de Chamartín: una noche, el veintinueve de junio. Y una pensión de Atocha: dos noches, el dieciséis de julio, reservada por teléfono.
-*차마르틴 근처 호스탈 한 곳에 6월 29일 하룻밤. 그리고 아토차 하숙집 한 곳에 7월 14일 이틀, 전화로 예약됐어요.*
+**98. DANI:** He encontrado un hostal cerca de Chamartín donde alguien con ese nombre pasó una noche, el veintinueve de junio, y una pensión de Atocha donde reservó por teléfono dos noches a partir del dieciséis de julio.
+*차마르틴 근처 호스탈에서 그 이름으로 6월 29일에 하룻밤 묵은 기록을 찾았고, 아토차의 하숙집에는 7월 16일부터 이틀 밤을 전화로 예약해 두었어요.*
 
 **99. MARIO:** El dieciséis es dentro de dos días. ¿Quién ha reservado?
 *7월 14일은 사흘 뒤야. 누가 예약했지?*

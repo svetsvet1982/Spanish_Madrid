@@ -366,8 +366,8 @@
 **105. TARIQ:** ¡Eso no se dice en voz alta! Pero... sí, había dos. Uno para entrar, otro para salir.
 *그런 건 큰 소리로 말하는 게 아니오! 하지만... 그래, 둘이 있었소. 하나는 들어가는 용, 하나는 나가는 용.*
 
-**106. MARIO:** Dos pasaportes. Dos nombres o el mismo nombre. Y dos fechas distintas.
-*여권 둘. 이름 둘이거나 같은 이름이거나. 그리고 날짜 둘.*
+**106. MARIO:** Lo que tengo son dos pasaportes, que pueden llevar dos nombres distintos o el mismo, y dos fechas de salida diferentes.
+*제가 가진 건 여권 두 개인데, 이름이 서로 다를 수도 있고 같을 수도 있고, 출국 날짜는 서로 다릅니다.*
 
 **107. TARIQ:** Le doy un consejo gratis: pregunte por quién recoge el segundo.
 *공짜 충고 하나 하리다. 두 번째 것을 누가 찾아갔는지 물어보시오.*
@@ -403,8 +403,8 @@
 **116. NADIR:** ¿Y qué quieres de mi servicio?
 *그래서 우리 기관에 원하는 게 뭐야?*
 
-**117. MARIO:** Los registros de salida de aeropuerto de los días diez, once y doce. Con nombres.
-*10일, 11일, 12일의 공항 출국 기록. 이름 포함해서.*
+**117. MARIO:** Necesito los registros de salida del aeropuerto de los días diez, once y doce, y que incluyan los nombres de los pasajeros.
+*10일, 11일, 12일의 공항 출국 기록이 필요하고, 승객 이름도 함께 적혀 있어야 해.*
 
 **118. NADIR:** Eso me lleva una autorización. La pido esta noche y la tengo mañana temprano.
 *허가가 필요해. 오늘 밤에 신청하면 내일 아침 일찍 받을 거야.*

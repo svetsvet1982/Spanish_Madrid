@@ -2,7 +2,7 @@
 ## El Doble Juego (이중 게임)
 
 - 난이도: B2 (정보 접근자 분석·동기 추론 전문 장면) + A2~B1 (일상·관광 장면: 게스트하우스 조식, 길 묻기, 성 입장, 전망대 카페)
-- 분량: 135턴 / 10장면 / 핵심 표현 16개 (★ 표시)
+- 분량: 135턴 / 10장면 / 핵심 표현 14개 (★ 표시)
 - 이번 화 첩보 기술: **정보 접근자 분석** — 유출된 정보가 어떤 판본으로, 언제, 누구에게 갔는지 표로 정리한다. "누가 알았나"가 아니라 "그 판본, 그 시각에 누가 열 수 있었나"를 묻고, 시간대(창)와 판본 차이로 명단을 좁힌다. 이름은 적지 않고 기호로 표기하며, 나 자신도 명단의 한 칸으로 취급한다
 - 일상 대화 장면: 장면 1(게스트하우스 조식), 장면 2(길 묻기), 장면 9(전망대 카페)
 - 주의: 모든 인물·기관·사건은 허구. 포르투갈인 인물도 스페인어로만 말한다. 관광 명소 묘사는 일반 상식 수준.
@@ -28,7 +28,7 @@
 **1. AMELIA:** Buenos días, caballero. ¿Qué tal ha dormido? Anoche le oí volver tarde y pensé que a lo mejor le había costado conciliar el sueño. A los que vienen de Madrid les pasa a menudo con los ruidos de la calle.
 *안녕하세요, 손님. 잘 주무셨어요? 어젯밤 늦게 돌아오시는 소리를 들어서 잠들기 어려우셨나 했어요. 마드리드에서 온 분들은 거리 소음 때문에 자주 그래요.*
 
-**2. MARIO:** Ha sido una noche corta, pero he dormido lo suficiente. Dígame una cosa, señora Amelia, ¿★a qué hora se sirve el desayuno? Anoche en el cartel de la entrada no pude leer la hora.
+**2. MARIO:** Ha sido una noche corta, pero he dormido lo suficiente. Dígame una cosa, señora Amelia, ¿a qué hora se sirve el desayuno? Anoche en el cartel de la entrada no pude leer la hora.
 *짧은 밤이었지만 충분히 잤어요. 아멜리아 부인, 아침은 몇 시에 나오나요? 어젯밤 입구 안내판에서 시간을 읽지 못했어요.*
 
 **3. AMELIA:** Se sirve desde muy temprano y hasta media mañana. Y le recuerdo que en su habitación está ★el desayuno incluido, así que no tiene que pagar nada aparte: café, zumo, pan, queso, fruta y, si quiere, huevos.
@@ -377,7 +377,7 @@
 **108. MARIO:** Creo que lo sospecha. Cuando alguien gana tiempo con tanto cuidado, cuenta con que habrá una investigación; lo que no sabe es cuándo ni por dónde llegará. De ahí que la discreción sea lo único que tenemos a favor.
 *의심하고 있다고 생각해요. 이렇게 조심스럽게 시간을 버는 사람은 조사가 있을 거라고 계산하지만 언제 어디서 올지는 몰라요. 그래서 신중함이 우리에게 유리한 유일한 것이에요.*
 
-**109. TERESA:** Hay algo que todavía me ronda. El comentario de João: «Tu amiga debería tener más cuidado con quien le pasa los papeles». Si quien filtra juega a dos bandas, ¿por qué iba a avisarme a través de un taxista?
+**109. TERESA:** Hay algo que todavía me ronda. El comentario de Joao: «Tu amiga debería tener más cuidado con quien le pasa los papeles». Si quien filtra juega a dos bandas, ¿por qué iba a avisarme a través de un taxista?
 *아직 마음에 걸리는 게 있어요. 주앙의 말, "당신 친구는 서류를 건네주는 사람을 더 조심해야 해". 유출자가 두 편에서 논다면 왜 택시 기사를 통해 나에게 경고했을까요?*
 
 **110. MARIO:** Hay tres lecturas. Una, que es un aviso real de alguien con remordimientos. Dos, que es un cebo para que dejes de confiar en tu equipo. Tres, que es un mensaje cruzado de dos personas distintas que no se hablan entre sí.
@@ -468,7 +468,7 @@
 
 ---
 
-## 핵심 표현 (16개)
+## 핵심 표현 (14개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -482,12 +482,10 @@
 | 8 | las murallas | 성벽 | 2 |
 | 9 | cuadrar los horarios | 시간표를 맞추다 | 2 |
 | 10 | a vista de pájaro | 조감하듯, 높은 곳에서 내려다보며 | 2 |
-| 11 | ponerse en la piel de | ~의 입장이 되어 보다 | 2 |
-| 12 | una limonada bien fría | 아주 차가운 레모네이드 | 2 |
-| 13 | dejar un cabo suelto | 미결 사항을 남기다 | 118 |
-| 14 | con la mosca detrás de la oreja | 의심을 품은 채 | 2 |
-| 15 | quien más quien menos | 누구나 조금씩, 다들 | 2 |
-| 16 | jugar a dos bandas | 양다리를 걸치다, 두 편에서 놀다 | 2 |
+| 11 | una limonada bien fría | 아주 차가운 레모네이드 | 2 |
+| 12 | dejar un cabo suelto | 미결 사항을 남기다 | 118 |
+| 13 | quien más quien menos | 누구나 조금씩, 다들 | 2 |
+| 14 | jugar a dos bandas | 양다리를 걸치다, 두 편에서 놀다 | 2 |
 
 ## 에피소드 말미 반전
 리스본 성에서 마리오와 테레사는 "판본, 시각, 접근" 표를 만들어 변경이 2판과 3판 사이, 마드리드 내부에서 이뤄졌음을 좁혀 낸다. 그날 밤 라몬이 알려 주는 2판의 공식 수신자는 일곱 명, 테레사와 마리오 본인까지 포함된 접근자 명단에 일곱 명이다. 다음 화에서 마리오는 리스본을 떠나 런던으로 가서, 연락 사무소의 올리버 하틀리를 처음 만난다.

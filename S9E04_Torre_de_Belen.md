@@ -2,7 +2,7 @@
 ## Torre de Belén (벨렝 탑)
 
 - 난이도: B2 (접선·감시 점검·보고서 대조 전문 장면) + A2~B1 (일상·관광 장면: 길 묻기, 입장권, 강변 매점)
-- 분량: 136턴 / 10장면 / 핵심 표현 16개 (★ 표시)
+- 분량: 136턴 / 10장면 / 핵심 표현 15개 (★ 표시)
 - 이번 화 첩보 기술: **접선 중 감시 점검** — 접선 장소로 가는 길, 줄 서는 시간, 계단, 전망대 같은 "자연스러운 멈춤"을 관찰 지점으로 쓴다. 같은 사람이 서로 다른 장소와 시각에 세 번 보이면 우연이 아니라고 본다. 갑자기 행동을 바꾸지 않는 것이 점검의 첫 규칙이다
 - 일상 대화 장면: 장면 2(관광객 길 묻기·사진), 장면 3(입장권 창구), 장면 6(강변 매점)
 - 주의: 모든 인물·기관·사건은 허구. 포르투갈인 인물도 스페인어로만 말한다. 관광 명소 묘사는 일반 상식 수준.
@@ -33,16 +33,16 @@
 **2. TERESA:** Buenos días. Hablas muy bajo y muy deprisa, Mario, y eso se nota más que cualquier abrigo. Camina conmigo ★a orillas del río, como cualquier pareja de colegas que enseña la ciudad a un visitante.
 *좋은 아침. 마리오, 당신은 아주 낮고 빠르게 말하는데 그게 어떤 외투보다 더 눈에 띄어요. 나와 함께 강가를 걸어요, 방문객에게 도시를 보여 주는 동료 한 쌍처럼.*
 
-**3. MARIO:** Tienes razón. Dime una cosa antes de que lleguemos a la torre: ¿has hablado con João desde ayer? Anoche me escribió para decir que no podía vernos y no explicó por qué.
+**3. MARIO:** Tienes razón. Dime una cosa antes de que lleguemos a la torre: ¿has hablado con Joao desde ayer? Anoche me escribió para decir que no podía vernos y no explicó por qué.
 *맞는 말이에요. 탑에 도착하기 전에 하나만 말해 줘요. 어제부터 주앙과 이야기했나요? 어젯밤에 우리를 만날 수 없다고 문자만 보내고 이유는 설명하지 않았어요.*
 
-**4. TERESA:** Lo llamé tres veces y no contestó. A la cuarta me respondió un mensaje de una sola línea: que alguien lo había citado primero y que ya me contaría. João lleva diez años conduciendo su taxi por Alfama y nunca ha tenido un «alguien» que lo cite antes que yo.
+**4. TERESA:** Lo llamé tres veces y no contestó. A la cuarta me respondió un mensaje de una sola línea: que alguien lo había citado primero y que ya me contaría. Joao lleva diez años conduciendo su taxi por Alfama y nunca ha tenido un «alguien» que lo cite antes que yo.
 *세 번 전화했는데 받지 않았어요. 네 번째에 한 줄짜리 답이 왔어요. 누가 먼저 그를 불렀고, 나중에 이야기해 주겠다고요. 주앙은 십 년 동안 알파마에서 택시를 몰았지만 나보다 먼저 그를 부르는 '누군가'는 한 번도 없었어요.*
 
 **5. MARIO:** Eso es lo que más me preocupa. No que lo hayan citado, sino que no se atreva a decirte quién. Cuando alguien calla un nombre, normalmente es porque el nombre le da miedo o porque le han pedido que lo calle.
 *그게 가장 걱정이에요. 그를 불렀다는 사실이 아니라, 누구인지 당신에게 말하지 못한다는 점이요. 누군가 이름을 감춘다면 대개 그 이름이 무섭거나 감추라는 요구를 받았기 때문이에요.*
 
-**6. TERESA:** O porque se avergüenza. Hay una tercera posibilidad, y es la que a mí me quita el sueño: que João haya entregado algo que no debía y todavía no sepa que lo ha hecho.
+**6. TERESA:** O porque se avergüenza. Hay una tercera posibilidad, y es la que a mí me quita el sueño: que Joao haya entregado algo que no debía y todavía no sepa que lo ha hecho.
 *아니면 부끄러워서일 수도 있죠. 세 번째 가능성도 있고, 그게 나를 잠 못 들게 해요. 주앙이 넘겨서는 안 될 것을 넘기고도 아직 자기가 그랬다는 걸 모르는 경우예요.*
 
 **7. MARIO:** Lo hablaremos dentro, con calma. Mira, ahí delante se ve la torre. Parece más pequeña de lo que sale en las postales, ¿no crees?
@@ -76,7 +76,7 @@
 
 ## 장면 2 — 벨렝 탑 앞 광장 (수요일 09:45)
 
-**16. TURISTA:** Perdone, señor, ¿habla usted español? Mi marido y yo acabamos de llegar de Valencia y no sabemos ★cómo se llega al monasterio. Hemos preguntado a dos personas y cada una nos ha dicho una cosa diferente.
+**16. TURISTA:** Perdone, señor, ¿habla usted español? Mi marido y yo acabamos de llegar de Valencia y no sabemos cómo se llega al monasterio. Hemos preguntado a dos personas y cada una nos ha dicho una cosa diferente.
 *실례합니다, 선생님. 스페인어 하세요? 남편과 저는 발렌시아에서 방금 왔는데 수도원에 어떻게 가는지 모르겠어요. 두 사람에게 물었는데 각각 다르게 말했어요.*
 
 **17. MARIO:** Sí, soy español. El Monasterio de los Jerónimos está ★a un paso de aquí, a unos diez minutos andando. Tienen que ★seguir todo recto por esa calle ancha, pasar el jardín y, cuando vean una fachada muy larga y muy clara, ya han llegado.
@@ -103,7 +103,7 @@
 **24. TERESA:** Qué paciencia has tenido. Yo, cuando me preguntan por el monasterio, siempre digo que hay que seguir el olor de los pasteles de Belén y que ahí se llega.
 *참 인내심 있으시네요. 나는 수도원을 물으면 늘 벨렝 파이 냄새를 따라가면 거기라고 말해요.*
 
-**25. MARIO:** Y es un buen método. Pero te dejo una observación: la pareja nos ha parado justo cuando estábamos hablando de João. Lo más probable es que sean lo que parecen, pero la casualidad tiene mala fama en nuestro trabajo.
+**25. MARIO:** Y es un buen método. Pero te dejo una observación: la pareja nos ha parado justo cuando estábamos hablando de Joao. Lo más probable es que sean lo que parecen, pero la casualidad tiene mala fama en nuestro trabajo.
 *좋은 방법이네요. 하지만 하나 짚자면, 우리가 주앙 이야기를 하던 바로 그때 이 부부가 말을 걸었어요. 아마 겉보기 그대로겠지만 우리 일에서 우연은 평판이 나빠요.*
 
 **26. TERESA:** Me he fijado en ellos antes de que se acercaran. Él llevaba una guía de papel con las esquinas gastadas y ella, unas sandalias que no son para caminar. Una pareja de espías no cuidaría tan poco los zapatos.
@@ -198,7 +198,7 @@
 **53. TERESA:** A nadie, y por eso me da vueltas la cabeza. Solo mi ayudante revisó el borrador, y mi ayudante lleva seis años conmigo. No puedo creer que haya sido ella, pero ya no puedo ser tan sincera conmigo misma como antes.
 *아무에게도요. 그래서 머리가 빙빙 돌아요. 초안은 내 조수만 검토했고 조수는 육 년째 나와 일해요. 그 애일 거라고 믿을 수 없지만, 이제 예전처럼 스스로에게 솔직할 수는 없어요.*
 
-**54. MARIO:** No tienes que decidir hoy. Lo importante es separar lo que sabes de lo que sientes. Cuéntame, en el borrador, ¿figuraba también el nombre de João?
+**54. MARIO:** No tienes que decidir hoy. Lo importante es separar lo que sabes de lo que sientes. Cuéntame, en el borrador, ¿figuraba también el nombre de Joao?
 *오늘 결정할 필요는 없어요. 중요한 건 아는 것과 느끼는 것을 분리하는 거예요. 말해 줘요, 초안에 주앙의 이름도 있었나요?*
 
 **55. TERESA:** No figuraba. Su nombre solo aparecía en una nota aparte, en un archivo al que yo di acceso a muy poca gente. Y ahora que lo dices, tengo ★algo en la punta de la lengua: alguien me preguntó por él la semana pasada, con mucha delicadeza, y no recuerdo quién.
@@ -294,7 +294,7 @@
 
 ## 장면 7 — 발견 기념비 그늘, 주앙의 도착 (수요일 11:55)
 
-**82. TERESA:** Antes de que llegue João, mira hacia allí: ese es el Monumento a los Descubrimientos. Tiene forma de proa de barco, y en la punta va el infante Enrique con una carabela en las manos. Detrás vienen navegantes, científicos, artistas y hasta un cronista, todos mirando al mar.
+**82. TERESA:** Antes de que llegue Joao, mira hacia allí: ese es el Monumento a los Descubrimientos. Tiene forma de proa de barco, y en la punta va el infante Enrique con una carabela en las manos. Detrás vienen navegantes, científicos, artistas y hasta un cronista, todos mirando al mar.
 *주앙이 오기 전에 저쪽을 보세요. 저게 발견 기념비예요. 배의 이물 모양이고 맨 앞에는 엔히크 왕자가 손에 범선 모형을 들고 서 있어요. 뒤로 항해사, 학자, 예술가, 연대기 작가까지 모두 바다를 바라보고 있어요.*
 
 **83. MARIO:** Qué manera tan bonita de contar la historia de un país: todos juntos, mirando al mismo sitio, aunque seguro que en la vida real discutían por quién iba delante.
@@ -309,13 +309,13 @@
 **86. MARIO:** Yo, en cambio, me pregunto qué haría falta para que esta plaza fuera un buen punto de encuentro. Mucha gente, mucho ruido, vistas abiertas por todos lados. Nada que pudiera sorprendernos por la espalda.
 *저는 오히려 이 광장이 좋은 접선 지점이 되려면 뭐가 필요할지 궁금해요. 사람 많고, 소음 많고, 사방이 트인 시야. 등 뒤에서 놀랄 일이 없어요.*
 
-**87. TERESA:** Es exactamente por lo que João eligió este sitio, creo. Ahí viene, con la chaqueta de siempre y una cara de funeral.
+**87. TERESA:** Es exactamente por lo que Joao eligió este sitio, creo. Ahí viene, con la chaqueta de siempre y una cara de funeral.
 *바로 그 이유로 주앙이 여기를 골랐을 거예요. 저기 오네요, 늘 입던 재킷에 장례식 표정으로요.*
 
 **88. JOÃO:** Perdón por el retraso. Os he visto desde la esquina de la plaza y he preferido dar una vuelta a la manzana. Hoy no me fío ni de mi sombra.
 *늦어서 미안해요. 광장 모퉁이에서 보고 한 블록을 돌아왔어요. 오늘은 제 그림자도 못 믿겠어요.*
 
-**89. TERESA:** João, por fin. Siéntate en este banco, que tienes cara de no haber dormido. Este es Mario, el compañero de Madrid del que te hablé. Y ahora cuéntanos con calma quién te citó ayer.
+**89. TERESA:** Joao, por fin. Siéntate en este banco, que tienes cara de no haber dormido. Este es Mario, el compañero de Madrid del que te hablé. Y ahora cuéntanos con calma quién te citó ayer.
 *주앙, 드디어. 앉아요, 잠을 못 잔 얼굴이에요. 이쪽이 말씀드렸던 마드리드 동료 마리오예요. 이제 어제 누가 불렀는지 차분히 말해 줘요.*
 
 **90. JOÃO:** Fue un hombre educado, de los que no levantan la voz. Se presentó con un nombre que no me ★suena de nada, y me esperó dentro de un coche aparcado detrás del mercado. Yo creía que era un cliente que quería ir al aeropuerto.
@@ -327,10 +327,10 @@
 **92. JOÃO:** Me preguntó cuántas veces había llevado a la señora Teresa a Alfama en los últimos meses, y a qué casas. Yo le dije que no le debía respuestas a nadie. Entonces sonrió y me dijo que no hacía falta, que ya lo sabía todo.
 *테레사 씨를 지난 몇 달 동안 알파마에 몇 번, 어느 집들로 모셨는지 물었어요. 저는 누구에게도 답할 의무가 없다고 했죠. 그러자 웃으며 그럴 필요 없다고, 이미 다 안다고 했어요.*
 
-**93. TERESA:** Es lo que yo temía. Alguien tiene mi agenda de visitas, y esa agenda solo la conoce un puñado de personas muy cercanas. Tranquilo, João, no es culpa tuya.
+**93. TERESA:** Es lo que yo temía. Alguien tiene mi agenda de visitas, y esa agenda solo la conoce un puñado de personas muy cercanas. Tranquilo, Joao, no es culpa tuya.
 *제가 두려워하던 거예요. 누군가 내 방문 일정을 갖고 있고, 그건 아주 가까운 소수만 알아요. 침착해요, 주앙, 당신 잘못이 아니에요.*
 
-**94. MARIO:** João, una pregunta más y la última por hoy: ¿en algún momento ★tiró de la lengua a propósito de la visita de este miércoles? ¿Te pidió que le avisaras si Teresa venía a Belén?
+**94. MARIO:** Joao, una pregunta más y la última por hoy: ¿en algún momento ★tiró de la lengua a propósito de la visita de este miércoles? ¿Te pidió que le avisaras si Teresa venía a Belén?
 *주앙, 질문 하나만 더, 오늘은 마지막이에요. 이번 수요일 방문에 대해 말을 끌어내려 하던가요? 테레사가 벨렝에 오면 알려 달라고 했나요?*
 
 **95. JOÃO:** No dijo Belén. Dijo «un sitio con río». Pero cuando me levanté para marcharme, añadió algo que no he podido quitarme de la cabeza: «Tu amiga debería tener más cuidado con quien le pasa los papeles».
@@ -473,26 +473,25 @@
 
 ---
 
-## 핵심 표현 (16개)
+## 핵심 표현 (15개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
 | 1 | a orillas del río | 강가에서, 강변을 따라 | 2 |
-| 2 | ¿Cómo se llega a...? | ~에 어떻게 가나요? | 16 |
-| 3 | a un paso de aquí | 여기서 아주 가까운 | 2 |
-| 4 | seguir todo recto | 곧장 가다 | 17 |
-| 5 | ¿Le importaría hacernos una foto? | 사진 한 장 찍어 주시겠어요? | 2 |
-| 6 | la cola da la vuelta a la esquina | 줄이 모퉁이를 돌아 이어지다 | 2 |
-| 7 | hacerse el distraído | 딴청을 피우다 | 2 |
-| 8 | la entrada general | 일반 입장권 | 2 |
-| 9 | subir por la escalera de caracol | 나선 계단을 올라가다 | 2 |
-| 10 | las vistas son de postal | 경치가 엽서 같다 | 2 |
-| 11 | tener algo en la punta de la lengua | 혀끝에 맴돌다 | 2 |
-| 12 | no me suena de nada | 전혀 들어 본 적이 없다 | 2 |
-| 13 | tirar de la lengua | 말을 끌어내다 | 2 |
-| 14 | una de dos | 둘 중 하나다 | 2 |
-| 15 | cambiar de acera | 길 건너편으로 옮기다 | 2 |
-| 16 | andarse con ojo | 조심하다 | 2 |
+| 2 | a un paso de aquí | 여기서 아주 가까운 | 2 |
+| 3 | seguir todo recto | 곧장 가다 | 17 |
+| 4 | ¿Le importaría hacernos una foto? | 사진 한 장 찍어 주시겠어요? | 2 |
+| 5 | la cola da la vuelta a la esquina | 줄이 모퉁이를 돌아 이어지다 | 2 |
+| 6 | hacerse el distraído | 딴청을 피우다 | 2 |
+| 7 | la entrada general | 일반 입장권 | 2 |
+| 8 | subir por la escalera de caracol | 나선 계단을 올라가다 | 2 |
+| 9 | las vistas son de postal | 경치가 엽서 같다 | 2 |
+| 10 | tener algo en la punta de la lengua | 혀끝에 맴돌다 | 2 |
+| 11 | no me suena de nada | 전혀 들어 본 적이 없다 | 2 |
+| 12 | tirar de la lengua | 말을 끌어내다 | 2 |
+| 13 | una de dos | 둘 중 하나다 | 2 |
+| 14 | cambiar de acera | 길 건너편으로 옮기다 | 2 |
+| 15 | andarse con ojo | 조심하다 | 2 |
 
 ## 에피소드 말미 반전
 마리오는 테레사의 직접 인쇄본과 라몬이 보안 채널로 보낸 사본을 나란히 놓고 읽다가, 뒷창문 단락을 포함한 네 곳이 "리스본의 보안이 허술했다"는 방향으로 고쳐져 있음을 발견한다. 테레사의 보고서 일부가 바뀌어 있다. 다음 화에서 마리오와 테레사는 상 조르즈 성의 전망대에 올라, 누가 어느 정보에 접근할 수 있었는지 명단을 좁힌다.

@@ -43,8 +43,8 @@
 **5. CARMEN:** ¿Y qué trabajo es ese? Tu hermana dice que trabajas en «una oficina del Estado».
 *그게 무슨 일이니? 네 동생은 "국가 사무실"에서 일한다던데.*
 
-**6. MARIO:** Es verdad. Papeles, informes, reuniones... Un trabajo muy aburrido.
-*맞아요. 서류, 보고서, 회의... 아주 지루한 일이에요.*
+**6. MARIO:** Es verdad. Siempre son papeles, informes y reuniones, y es un trabajo muy aburrido.
+*맞아요. 늘 서류와 보고서와 회의뿐이라서 아주 지루한 일이에요.*
 
 **7. CARMEN:** Aburrido, sí. Por eso nunca duermes.
 *지루하긴. 그래서 잠을 한숨도 못 자는구나.*
@@ -101,8 +101,8 @@
 **23. MARIO:** (solo) Veamos qué escondes, Aurelio.
 *(혼잣말) 어디 뭘 숨겼는지 보자고요, 아우렐리오.*
 
-**24. MARIO:** Fechas, barcos, números de contenedor... y varias iniciales. «R.V.» aparece doce veces.
-*날짜, 배, 컨테이너 번호... 그리고 여러 이니셜. "R.V."가 열두 번 나와.*
+**24. MARIO:** Veo fechas, barcos y números de contenedor, y además aparecen varias iniciales. «R.V.» aparece doce veces.
+*날짜와 배, 컨테이너 번호가 보이고, 거기에 여러 이니셜도 나와. "R.V."가 열두 번 나와.*
 
 **25. MARIO:** Cádiz, catorce de marzo. Contenedor MSKU 4471. Entra... y no sale.
 *카디스, 3월 14일. 컨테이너 MSKU 4471. 들어오긴 하는데... 나가지 않아.*
@@ -147,8 +147,8 @@
 **37. MARIO:** Ninguno. Me encanta el pescado frito.
 *전혀요. 생선튀김 좋아하거든요.*
 
-**38. LUCÍA:** Cuatro días. Billete de tren, hotel y factura de cada café. Cada factura, Mario.
-*나흘이야. 기차표, 호텔, 그리고 커피 한 잔마다 영수증. 하나도 빼놓지 마, 마리오.*
+**38. LUCÍA:** Son cuatro días, y quiero que me traigas el billete de tren, la factura del hotel y la de cada café. Cada factura, Mario.
+*나흘이야. 그동안 기차표와 호텔 영수증, 그리고 커피 한 잔마다 영수증을 가져와. 하나도 빼놓지 마, 마리오.*
 
 **39. MARIO:** Cada café con su factura. ★Entendido.
 *커피마다 영수증. 알겠습니다.*

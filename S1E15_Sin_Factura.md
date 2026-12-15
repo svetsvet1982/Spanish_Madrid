@@ -75,8 +75,8 @@
 **16. MARIO:** Doce y siete. Como en el libro.
 *열둘, 일곱. 장부랑 똑같네.*
 
-**17. DANI:** Y una sola entrada de «L.F.», el catorce de marzo, a las 23:40.
-*그리고 "L.F." 입력이 딱 한 건, 3월 14일 23시 40분이에요.*
+**17. DANI:** Y solo hay una entrada de «L.F.», que es del catorce de marzo, a las 23:40.
+*그리고 "L.F." 입력은 딱 한 건뿐인데, 3월 14일 23시 40분 거예요.*
 
 **18. MARIO:** (pausa) Ya lo sabía. Lo que no sabía es que fuera exactamente esa hora.
 *(사이) 알고 있었어. 정확히 그 시각일 줄은 몰랐지만.*
@@ -253,8 +253,8 @@
 **70. PACO:** ¿Un paquete? ¿Es legal?
 *소포? 합법이냐?*
 
-**71. MARIO:** Es una caja con papeles de familia. Fotos, recibos y facturas.
-*가족 서류가 든 상자예요. 사진, 영수증, 청구서요.*
+**71. MARIO:** Es una caja con papeles de familia: dentro hay fotos, recibos y facturas.
+*가족 서류가 든 상자예요. 안에는 사진, 영수증, 청구서가 들어 있어요.*
 
 **72. PACO:** ¿Facturas? ¡Entonces es muy peligroso! Tu abuela escondía las suyas debajo del colchón.
 *청구서라고? 그럼 아주 위험하구나! 네 할머니도 자기 것을 매트리스 밑에 숨기셨지.*
@@ -376,8 +376,8 @@
 
 ## 장면 8 — 마드리드, 아버지의 집 (일요일 16:30)
 
-**108. FEDERICO:** Bueno, ya está. Cordero, patatas y flan. Esto sí que es un menú.
-*자, 다 됐다. 양고기, 감자, 플랑. 이게 진짜 메뉴지.*
+**108. FEDERICO:** Bueno, ya está la comida: hay cordero con patatas y flan de postre. Esto sí que es un menú.
+*자, 점심 다 됐다. 양고기와 감자, 후식으로 플랑이 있어. 이게 진짜 메뉴지.*
 
 **109. CARMEN:** Marta, ★pon la mesa, que los invitados no se sientan solos.
 *마르타, 상 차려라. 손님들이 혼자 앉지 않게.*

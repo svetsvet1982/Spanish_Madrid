@@ -143,8 +143,8 @@
 **37. MARIO:** Sí. Invité yo, con factura. Cuarenta y un euros con ochenta.
 *네. 제가 샀고 영수증 있습니다. 41유로 80센트요.*
 
-**38. BELTRÁN:** Jamón incluido.
-*하몽 포함이고요.*
+**38. BELTRÁN:** Y supongo que el jamón también estaba incluido en la factura.
+*그럼 하몽도 영수증에 포함돼 있었겠군요.*
 
 **39. MARIO:** Sin jamón no hay informe.
 *하몽 없이는 보고서도 없죠.*
@@ -238,8 +238,8 @@
 **66. LUCÍA:** Es su trabajo. ¿Qué le has dicho?
 *그게 일이지. 뭐라고 말했어?*
 
-**67. MARIO:** La verdad: auditoría de rutina, doce facturas, un código raro.
-*사실대로요. 정기 감사, 영수증 열두 장, 이상한 코드 하나.*
+**67. MARIO:** La verdad: es una auditoría de rutina en la que he revisado doce facturas y he encontrado un código raro.
+*사실대로요. 정기 감사였고, 영수증 열두 장을 검토하다가 이상한 코드 하나를 발견했습니다.*
 
 **68. LUCÍA:** ¿Y el libro?
 *그리고 장부는?*
@@ -296,8 +296,8 @@
 **84. MARIO:** No tengo originales, jefa. Solo notas.
 *원본은 없습니다, 팀장님. 메모만 있어요.*
 
-**85. LUCÍA:** ¿Notas con fecha, código y contenedor?
-*날짜, 코드, 컨테이너 번호가 있는 메모요?*
+**85. LUCÍA:** ¿Y esas notas llevan la fecha, el código y el número del contenedor?
+*그럼 그 메모에 날짜와 코드, 컨테이너 번호가 적혀 있다는 거야?*
 
 **86. MARIO:** Notas de memoria. A mi edad empiezo a perderla.
 *기억에 의존한 메모죠. 제 나이엔 기억력이 떨어지거든요.*
@@ -354,8 +354,8 @@
 **102. DANI:** Los artículos son peligrosos. Un «el» de más y adiós.
 *관사는 위험하죠. "el" 하나 더 붙으면 끝이에요.*
 
-**103. CAMARERO:** Cortado, café con leche, tostada y cruasán. ¿Algo más?
-*코르타도, 카페라테, 토스트와 크루아상입니다. 더 필요하세요?*
+**103. CAMARERO:** Aquí tiene: un cortado, un café con leche, una tostada y un cruasán. ¿Desea algo más?
+*여기 있습니다. 코르타도, 카페라테, 토스트, 그리고 크루아상이에요. 더 필요하세요?*
 
 **104. MARIO:** La cuenta, por favor. Con factura.
 *계산서 주세요. 영수증도요.*

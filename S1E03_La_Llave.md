@@ -25,11 +25,11 @@
 
 > 🕵️ 첩보 기술: **감시 탐지** — 목적지로 곧장 가지 않는다. 길을 꺾고, 유리창에 비친 뒤쪽을 보고, 같은 얼굴이 두 번 나오는지 센다.
 
-**1. MARIO:** (solo) Lunes, siete y media. La llave sigue pegada debajo del cajón. Bien.
-*(혼잣말) 월요일 7시 반. 열쇠는 서랍 밑에 그대로 붙어 있다. 좋다.*
+**1. MARIO:** (solo) Es lunes y son las siete y media. La llave sigue pegada debajo del cajón, así que todo va bien.
+*(혼잣말) 월요일 7시 반이다. 열쇠는 서랍 밑에 그대로 붙어 있으니 모든 게 괜찮다.*
 
-**2. MARIO:** (solo) Documento, autorización de Inés, llave y una bolsa de plástico normal. Nada de maletín.
-*(혼잣말) 신분증, 이네스의 위임장, 열쇠, 평범한 비닐봉지. 가방은 안 든다.*
+**2. MARIO:** (solo) Llevo el documento, la autorización de Inés, la llave y una bolsa de plástico normal. No necesito maletín.
+*(혼잣말) 신분증, 이네스의 위임장, 열쇠, 그리고 평범한 비닐봉지를 챙겼다. 가방은 필요 없다.*
 
 **3. DANI:** (teléfono) Buenos días, Mario. ¿Vienes a la oficina?
 *(전화) 좋은 아침이에요, 마리오. 사무실 오실 거예요?*
@@ -67,8 +67,8 @@
 **14. MARIO:** Llegaré antes. Gracias, Inés. Y duerma esta noche: su padre lo habría querido.
 *그 전에 가겠습니다. 고마워요, 이네스 씨. 오늘 밤엔 주무세요. 아버님이 바라셨을 겁니다.*
 
-**15. MARIO:** (solo) Regla número dos: nunca vayas directo. Primero, el barrio. Después, el banco.
-*(혼잣말) 규칙 2번: 절대 곧장 가지 마라. 먼저 동네, 그다음 은행.*
+**15. MARIO:** (solo) Regla número dos: nunca vayas directo. Primero pasa por el barrio y después ve al banco.
+*(혼잣말) 규칙 2번: 절대 곧장 가지 마라. 먼저 동네를 돌고, 그다음에 은행에 간다.*
 
 ---
 
@@ -227,8 +227,8 @@
 **62. MARIO:** (solo) Tercera vez en cuatro días. Ya es un problema.
 *(혼잣말) 나흘 동안 세 번째. 이제는 문제다.*
 
-**63. MARIO:** (solo) Regla número tres: cambia el ritmo. Camino rápido, lento, rápido. Y entro donde se pueda salir por otro lado.
-*(혼잣말) 규칙 3번: 속도를 바꾼다. 빠르게, 느리게, 빠르게. 그리고 다른 쪽으로 나올 수 있는 곳에 들어간다.*
+**63. MARIO:** (solo) Regla número tres: cambia el ritmo. Camino rápido, luego lento y otra vez rápido, y entro en un sitio por donde se pueda salir por otro lado.
+*(혼잣말) 규칙 3번: 속도를 바꾼다. 빠르게 걷다가 느리게, 다시 빠르게 걷고, 다른 쪽으로 나올 수 있는 곳에 들어간다.*
 
 **64. MARIO:** (solo) Una vinoteca. Perfecto. Prometí un vino bueno a mi hermana. Dos pájaros de un tiro.
 *(혼잣말) 와인 가게. 딱 좋다. 여동생에게 좋은 와인을 약속했지. 일석이조.*
@@ -332,14 +332,14 @@
 **93. DANI:** Ya. Dime.
 *네. 말씀하세요.*
 
-**94. MARIO:** Necesito información de una empresa: «Consignaciones Montoya», en Cádiz. Dueña, clientes, contratos con el puerto.
-*한 회사 정보가 필요해. 카디스의 "몬토야 해운대리점". 대표, 고객, 항만 계약.*
+**94. MARIO:** Necesito información de una empresa: «Consignaciones Montoya», en Cádiz. Quiero saber quién es la dueña, quiénes son sus clientes y qué contratos tiene con el puerto.
+*한 회사 정보가 필요해. 카디스의 "몬토야 해운대리점"이야. 대표가 누구인지, 고객이 누구인지, 항만과 어떤 계약을 맺었는지 알고 싶어.*
 
 **95. DANI:** ¿Para quién es la petición?
 *누구 요청으로 하는 건데요?*
 
-**96. MARIO:** Para mí. Sin papel, sin sistema oficial, sin factura.
-*나를 위해서. 서류도 없고, 공식 시스템도 쓰지 말고, 영수증도 없이.*
+**96. MARIO:** Es para mí. Hazlo sin papel, sin usar el sistema oficial y sin factura.
+*나를 위한 거야. 서류 없이, 공식 시스템도 쓰지 말고, 영수증도 남기지 말고 해 줘.*
 
 **97. DANI:** ★¿Estás al tanto de que la jefa preguntó por ti a las nueve y cuarto? Dijo que «el dentista no abre tan temprano».
 *팀장님이 아홉 시 십오 분에 선배를 찾은 거 알고 계세요? "치과는 그렇게 일찍 안 연다"고 하셨어요.*
@@ -457,8 +457,8 @@
 **132. MARTA:** (mensaje) Si es bueno, te perdono el vinagre de la gasolinera.
 *(메시지) 맛있으면 주유소 식초는 용서해 줄게.*
 
-**133. MARIO:** (solo) Miércoles, Cádiz. Una agente amable, un expediente cerrado y una jefa que sabe demasiado.
-*(혼잣말) 수요일, 카디스. 친절한 대리인, 닫힌 파일, 너무 많이 아는 상사.*
+**133. MARIO:** (solo) Miércoles, en Cádiz: he conocido a una agente amable, he visto un expediente cerrado y mi jefa sabe demasiado.
+*(혼잣말) 수요일 카디스에서 친절한 대리인을 만났고, 닫힌 파일을 봤고, 내 상사는 너무 많은 걸 안다.*
 
 ---
 

@@ -77,11 +77,11 @@
 **16. MARIO:** ★¿Está incluido el desayuno?
 *조식은 포함인가요?*
 
-**17. RECEPCIONISTA:** Sí, de siete a diez en el comedor. ★Rellene la ficha, por favor. Nombre, documento y profesión.
-*네, 7시부터 10시까지 식당에서요. 카드를 작성해 주세요. 이름, 신분증, 직업을요.*
+**17. RECEPCIONISTA:** Sí, de siete a diez en el comedor. ★Rellene la ficha, por favor: tiene que poner su nombre, su documento y su profesión.
+*네, 7시부터 10시까지 식당에서요. 카드를 작성해 주세요. 성함과 신분증, 직업을 적으셔야 합니다.*
 
-**18. MARIO:** Profesión: funcionario. Documento: aquí tiene el DNI.
-*직업은 공무원. 신분증 여기 있습니다.*
+**18. MARIO:** Mi profesión es funcionario. Y como documento, aquí tiene mi DNI.
+*제 직업은 공무원입니다. 신분증은 여기 DNI 있습니다.*
 
 **19. RECEPCIONISTA:** Gracias. ¿Factura a nombre suyo o de la empresa?
 *감사합니다. 영수증은 본인 이름으로 할까요, 회사 이름으로 할까요?*
@@ -157,8 +157,8 @@
 **40. BEATRIZ:** Me avisaron de Madrid ayer por la tarde. Una auditoría ampliada, ¿verdad? Qué interesante.
 *어제 오후에 마드리드에서 알려 왔어요. 확대 감사라고요? 흥미롭네요.*
 
-**41. MARIO:** Rutina. Número de expediente cuatro, cuatro, siete, uno, contenedor MSKU 4471, del catorce de marzo.
-*정기 업무입니다. 파일 번호 4471, 컨테이너 MSKU 4471, 3월 14일 건입니다.*
+**41. MARIO:** Es una consulta de rutina. El número de expediente es el cuatro, cuatro, siete, uno, y se refiere al contenedor MSKU 4471 del catorce de marzo.
+*정기 문의입니다. 파일 번호는 4471이고, 3월 14일의 컨테이너 MSKU 4471에 관한 건입니다.*
 
 **42. BEATRIZ:** Ah, ese expediente... ★Me temo que está en el archivo general. Hay que pedirlo con tres días de antelación.
 *아, 그 파일은... 유감스럽지만 중앙 보관소에 있어요. 사흘 전에 신청해야 합니다.*
@@ -264,8 +264,8 @@
 **73. RAÚL:** Que tenía cara de cansado. Que no sé más.
 *피곤한 얼굴이었다고요. 더는 모른다고요.*
 
-**74. MARIO:** Buena respuesta. Siga diciendo lo mismo: cansado, aburrido, con ganas de comer pescado.
-*좋은 대답입니다. 계속 같은 말을 하세요. 피곤하고, 지루하고, 생선이 먹고 싶은 사람이라고.*
+**74. MARIO:** Buena respuesta. Siga diciendo lo mismo: que está cansado, que se aburre y que solo tiene ganas de comer pescado.
+*좋은 대답입니다. 계속 같은 말을 하세요. 피곤하고, 지루하고, 생선이 먹고 싶을 뿐이라고요.*
 
 **75. RAÚL:** Ya lo he dicho tres veces. Ya me lo creo yo mismo.
 *벌써 세 번 말했어요. 이젠 저도 믿겠어요.*
@@ -442,8 +442,8 @@
 **127. MARIO:** (solo) El pelo en el cierre de la maleta: intacto. Mi habitación está en orden. Mi identidad también.
 *(혼잣말) 가방 지퍼의 머리카락은 그대로다. 방은 정상이고 신분도 마찬가지다.*
 
-**128. MARIO:** (solo) La lista que me dio Beatriz: dos páginas, sin sello en la primera, con un sello azul en la segunda. Fecha: catorce de marzo.
-*(혼잣말) 베아트리스가 준 목록. 두 장, 첫 장에는 도장이 없고 둘째 장에 파란 도장. 날짜: 3월 14일.*
+**128. MARIO:** (solo) La lista que me dio Beatriz tiene dos páginas: la primera no lleva sello y la segunda tiene un sello azul. La fecha es el catorce de marzo.
+*(혼잣말) 베아트리스가 준 목록은 두 장인데, 첫 장에는 도장이 없고 둘째 장에는 파란 도장이 찍혀 있다. 날짜는 3월 14일이다.*
 
 **129. MARIO:** (solo) Un sello azul. Raro: las aduanas de Cádiz usan sello negro.
 *(혼잣말) 파란 도장이라니 이상하다. 카디스 세관은 검은 도장을 쓴다.*

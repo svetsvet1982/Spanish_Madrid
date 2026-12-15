@@ -98,8 +98,8 @@
 **22. MARIO:** ★Cuente conmigo.
 *저를 믿으세요.*
 
-**23. MARIO:** (solo) Entra un hombre alto, traje gris, corbata negra. Trae una corona grande. Sin tarjeta.
-*(혼잣말) 키 큰 남자가 들어온다. 회색 정장, 검은 넥타이. 큰 화환을 들었다. 카드는 없다.*
+**23. MARIO:** (solo) Entra un hombre alto, con traje gris y corbata negra. Trae una corona grande, pero no lleva tarjeta.
+*(혼잣말) 키 큰 남자가 회색 정장에 검은 넥타이를 매고 들어온다. 큰 화환을 들었는데 카드는 달려 있지 않다.*
 
 **24. LUCÍA:** Buenos días, Ibáñez. No sabía que conocías al juez.
 *안녕, 이바녜스. 판사님을 안다는 건 몰랐네.*
@@ -141,8 +141,8 @@
 **35. DANI:** (en voz baja) Mario, hay un hombre con gabardina detrás del ciprés. Hace fotos con el móvil.
 *(낮은 목소리로) 마리오, 사이프러스 뒤에 바바리코트 입은 남자가 있어요. 휴대폰으로 사진을 찍고 있어요.*
 
-**36. MARIO:** Ya lo he visto. Gabardina beige, pelo corto, unos cuarenta y cinco años. ★Me he fijado en sus zapatos: negros, sin barro.
-*벌써 봤어. 베이지 바바리코트, 짧은 머리, 마흔다섯쯤. 구두도 봤지. 검은색인데 진흙이 하나도 없어.*
+**36. MARIO:** Ya lo he visto. Lleva una gabardina beige, tiene el pelo corto y parece tener unos cuarenta y cinco años. ★Me he fijado en sus zapatos: son negros y no tienen nada de barro.
+*벌써 봤어. 베이지색 바바리코트를 입었고, 머리는 짧고, 마흔다섯 살쯤 돼 보여. 구두도 봤지. 검은색인데 진흙이 하나도 묻지 않았어.*
 
 **37. DANI:** ¿Y eso qué significa?
 *그게 무슨 뜻이에요?*
@@ -187,8 +187,8 @@
 **49. MARIO:** ¿Qué es «esto»?
 *"이것"이 뭡니까?*
 
-**50. INÉS:** Una llave pequeña. Banco Mediterráneo, sucursal de Serrano, caja de seguridad trescientos dieciocho.
-*작은 열쇠요. 메디테라네오 은행, 세라노 지점, 금고 318번.*
+**50. INÉS:** Es una llave pequeña. Abre la caja de seguridad número trescientos dieciocho del Banco Mediterráneo, en la sucursal de Serrano.
+*작은 열쇠예요. 세라노 지점에 있는 메디테라네오 은행의 318번 금고를 여는 열쇠예요.*
 
 **51. MARIO:** ¿Sabe qué hay dentro?
 *안에 뭐가 있는지 아십니까?*
@@ -313,8 +313,8 @@
 **87. PACO:** Sobrino, yo soy de Cádiz: en mi tierra un chiste vale más que un vino.
 *조카야, 난 카디스 사람이야. 우리 동네에선 농담이 와인보다 값져.*
 
-**88. CARMEN:** Vamos a la mesa. Hoy hay sopa, cordero y tarta de manzana.
-*식탁으로 가자. 오늘은 수프, 양고기, 사과 케이크야.*
+**88. CARMEN:** Vamos a la mesa. Hoy he preparado sopa de primero, cordero de segundo y tarta de manzana de postre.
+*식탁으로 가자. 오늘은 첫 접시로 수프, 두 번째로 양고기, 후식으로 사과 케이크를 준비했어.*
 
 **89. CARMEN:** ★Sírvete tú mismo, Paco, que hay para un regimiento.
 *파코, 알아서 담아 먹어. 군대 한 개 대대가 먹을 만큼 있어.*

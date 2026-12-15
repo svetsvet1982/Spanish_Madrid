@@ -43,8 +43,8 @@
 **7. MARIO:** Hemos de comprobarlo con método, y hay que ★bajar la voz en el portal. ¿Has traído el detector?
 *방법을 갖춰 확인해야 해. 탐지기는 가져왔어?*
 
-**8. DANI:** Sí. Lo llevo en una funda de guitarra. Dentro: un detector de radiofrecuencias, una linterna, un espejo pequeño y destornilladores.
-*네. 기타 케이스에 넣어 왔어요. 안에 무선 주파수 탐지기, 손전등, 작은 거울, 드라이버가 있어요.*
+**8. DANI:** Sí. Lo llevo en una funda de guitarra, y dentro hay un detector de radiofrecuencias, una linterna, un espejo pequeño y varios destornilladores.
+*네. 기타 케이스에 넣어 왔고, 안에는 무선 주파수 탐지기와 손전등, 작은 거울, 그리고 드라이버 몇 개가 있어요.*
 
 **9. MARIO:** Una funda de guitarra. Genial. Cualquier vecino pensará que vienes a darme clases.
 *기타 케이스라니 훌륭하네. 이웃들은 네가 나한테 기타를 가르치러 온 줄 알겠어.*
@@ -52,8 +52,8 @@
 **10. DANI:** ¿Y qué reglas seguimos dentro?
 *집 안에서는 어떤 규칙을 따라요?*
 
-**11. MARIO:** Tres. Primera: hablamos de cosas normales, fútbol, comida, el tiempo. Segunda: lo importante lo escribimos en papel y luego lo quemamos. Tercera: la radio, encendida, a volumen medio.
-*세 가지. 첫째, 평범한 얘기만 해. 축구, 음식, 날씨. 둘째, 중요한 건 종이에 써서 나중에 태워. 셋째, 라디오는 중간 볼륨으로 켜 둬.*
+**11. MARIO:** Tres reglas. La primera es que hablamos de cosas normales, como fútbol, comida o el tiempo. La segunda es que lo importante lo escribimos en papel y luego lo quemamos. Y la tercera es que dejamos la radio encendida, a volumen medio.
+*규칙은 세 가지야. 첫째, 축구나 음식, 날씨 같은 평범한 얘기만 해. 둘째, 중요한 건 종이에 써서 나중에 태워. 셋째, 라디오는 중간 볼륨으로 켜 둬.*
 
 **12. DANI:** Y si encontramos algo, ¿lo quitamos?
 *뭔가 찾으면 떼어 내나요?*
@@ -401,8 +401,8 @@
 **117. MARIO:** ¿Mis gastos? Los tengo todos justificados. Cada café con su factura.
 *제 경비요? 전부 증빙해 놨습니다. 커피마다 영수증이 있어요.*
 
-**118. LUCÍA:** Eso lo sé. No traigas facturas. No traigas nada. Ni informes, ni cuadernos, ni fotos. Solo tú.
-*알아. 영수증은 가져오지 마. 아무것도 가져오지 마. 보고서도, 수첩도, 사진도 안 돼. 너만 와.*
+**118. LUCÍA:** Eso lo sé. No traigas facturas ni nada más: no quiero informes, ni cuadernos, ni fotos. Solo vienes tú.
+*알아. 영수증도, 다른 어떤 것도 가져오지 마. 보고서도, 수첩도, 사진도 필요 없어. 너만 오면 돼.*
 
 **119. MARIO:** Jefa, usted siempre dice «cada factura, Mario».
 *팀장님, 늘 "하나도 빼놓지 마, 마리오"라고 하셨잖아요.*

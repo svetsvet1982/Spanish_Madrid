@@ -112,8 +112,8 @@
 **27. MARIO:** ¿Cómo era?
 *어떻게 생겼는데요?*
 
-**28. RAÚL:** Cuarenta años, abrigo gris, una bolsa de deporte. No ha dicho nada. Solo me miraba los zapatos.
-*마흔 살쯤, 회색 코트, 운동 가방. 말은 한마디도 안 했어요. 제 신발만 쳐다봤어요.*
+**28. RAÚL:** Era un hombre de unos cuarenta años, con abrigo gris y una bolsa de deporte. No ha dicho nada, solo me miraba los zapatos.
+*마흔 살쯤 된 남자였는데 회색 코트에 운동 가방을 들고 있었어요. 말은 한마디도 안 하고 제 신발만 쳐다봤어요.*
 
 **29. MARIO:** Eso lo comprobamos. Ahora entra en la cafetería de la esquina, pide un agua y espera cinco minutos.
 *그건 확인해 보죠. 지금 모퉁이 카페에 들어가서 물을 한 잔 시키고 오 분만 기다리세요.*
@@ -177,8 +177,8 @@
 **46. RAÚL:** ¿Qué lleva ★el menú del día?
 *오늘의 정식엔 뭐가 들어가나요?*
 
-**47. CAMARERO:** Doce euros con cincuenta. Incluye pan, bebida, primero, segundo y postre o café.
-*12유로 50센트입니다. 빵, 음료, 첫 접시, 두 번째 접시, 디저트나 커피가 포함돼요.*
+**47. CAMARERO:** Son doce euros con cincuenta, y el menú incluye pan, bebida, primer plato, segundo y postre o café.
+*12유로 50센트이고, 메뉴에는 빵, 음료, 첫 접시, 두 번째 접시, 그리고 디저트나 커피가 포함돼요.*
 
 **48. MARIO:** Perfecto. Los dos tomamos el menú.
 *좋네요. 둘 다 정식으로 할게요.*

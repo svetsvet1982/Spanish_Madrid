@@ -196,8 +196,8 @@
 **53. RAÚL:** Antonia cree lo que sea si le doy un bombón. Quedan treinta minutos hasta que llegue.
 *안토니아는 봉봉 하나만 주면 뭐든 믿어요. 그분이 오시기까지 삼십 분 남았어요.*
 
-**54. MARIO:** Treinta minutos, cuarenta y siete hojas. Un segundo por foto, más el orden.
-*삼십 분에 마흔일곱 장. 사진당 몇 초, 순서 확인까지 하죠.*
+**54. MARIO:** Son treinta minutos para cuarenta y siete hojas: dedico un segundo a cada foto y algo más a ordenarlas.
+*마흔일곱 장에 삼십 분이 걸려요. 사진 한 장에 몇 초를 쓰고, 순서를 맞추는 데 조금 더 쓰죠.*
 
 **55. RAÚL:** ¿Y si alguien entra?
 *누가 들어오면요?*
@@ -267,8 +267,8 @@
 **74. DANI:** (auricular) Te oigo. Empieza por la portada.
 *(이어폰) 들려요. 표지부터 시작하세요.*
 
-**75. MARIO:** Portada: «Libro de Partes. Turno Especial». Primera foto.
-*표지: "근무 보고 장부. 특별 근무". 첫 번째 사진.*
+**75. MARIO:** Esta es la portada, y dice «Libro de Partes. Turno Especial». Hago la primera foto.
+*이게 표지예요. "근무 보고 장부. 특별 근무"라고 적혀 있어요. 첫 번째 사진을 찍어요.*
 
 **76. RAÚL:** Aguanto la hoja con las dos manos para que no se mueva.
 *제가 종이를 두 손으로 눌러서 안 움직이게 할게요.*
@@ -291,8 +291,8 @@
 **82. MARIO:** Gracias. Hoja quince. Veo una fecha subrayada: catorce de marzo.
 *고마워. 15장. 밑줄 친 날짜가 보여. 3월 14일.*
 
-**83. MARIO:** «Contenedor MSKU 4471. Salida 02:10. Tres camiones. Sin inspección». Y debajo, la «O».
-*"컨테이너 MSKU 4471. 출고 02:10. 트럭 세 대. 검사 없음." 그리고 그 아래 "O" 서명.*
+**83. MARIO:** Esta hoja dice: «Contenedor MSKU 4471. Salida 02:10. Tres camiones. Sin inspección». Y debajo veo la «O».
+*이 장에는 "컨테이너 MSKU 4471. 출고 02:10. 트럭 세 대. 검사 없음."이라고 적혀 있어요. 그리고 그 아래에 "O" 서명이 보여요.*
 
 **84. RAÚL:** Dios mío. Está escrito. Con su letra.
 *맙소사. 적혀 있어요. 그의 글씨로요.*
@@ -306,8 +306,8 @@
 **87. MARIO:** Hoja veintidós. Cambia el formato. Hay una tabla de visitas.
 *22장. 형식이 바뀌네. 방문 표가 있어.*
 
-**88. MARIO:** «Visita. Terminal Norte. Viernes a las once. Asistentes: R.V., J.M.R.».
-*"방문. 북쪽 터미널. 금요일 열한 시. 참석: R.V., J.M.R."*
+**88. MARIO:** Ahora leo esta otra anotación: «Visita a la Terminal Norte el viernes a las once. Asistentes: R.V. y J.M.R.».
+*이제 다른 기록을 읽어요. "금요일 열한 시 북쪽 터미널 방문. 참석자는 R.V.와 J.M.R."*
 
 **89. DANI:** (auricular, baja la voz) Repítelo despacio. Hay que ★estar al tanto de esa hoja.
 *(이어폰, 목소리를 낮추며) 천천히 다시 말해 줘요. 그 장은 꼭 파악해 둬야 해요.*

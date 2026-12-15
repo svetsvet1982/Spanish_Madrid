@@ -357,8 +357,8 @@
 **102. MARIO:** La contraseña estará dentro del paquete. Mira la caja de pañuelos por dentro.
 *비밀번호는 꾸러미 안에 있을 거야. 휴지 갑 안쪽을 봐.*
 
-**103. DANI:** Una nota escrita a lápiz: «mi hermano se llamaba Álvaro». Álvaro. Con mayúscula y año: Álvaro1978.
-*연필로 적은 쪽지네요. "내 오빠 이름은 알바로". 알바로. 대문자랑 연도까지, Álvaro1978이에요.*
+**103. DANI:** Hay una nota escrita a lápiz que dice: «mi hermano se llamaba Álvaro». La contraseña es Álvaro, con mayúscula y con el año: Álvaro1978.
+*연필로 적은 쪽지에 "내 오빠 이름은 알바로"라고 쓰여 있네요. 비밀번호는 알바로인데, 대문자에 연도까지 붙여서 Álvaro1978이에요.*
 
 **104. MARIO:** Una contraseña con memoria. Es la mejor. Pruébala.
 *기억이 담긴 비밀번호군. 제일 좋은 거지. 입력해 봐.*

@@ -141,8 +141,8 @@
 **36. PACO:** Un casero muy tolerante, con un inquilino muy sospechoso.
 *아주 너그러운 집주인에, 아주 수상한 세입자네.*
 
-**37. MARIO:** Precio, quinientos euros al mes, ★gastos incluidos.
-*가격은 한 달 오백 유로, 공과금 포함으로요.*
+**37. MARIO:** El precio es de quinientos euros al mes, ★gastos incluidos.
+*가격은 한 달에 오백 유로이고, 공과금은 포함입니다.*
 
 **38. PACO:** ¿Quinientos? Esa casa no vale ni la mitad.
 *오백? 그 집은 반값도 안 돼.*
@@ -469,8 +469,8 @@
 
 ## 장면 10 — 친촌, 시골집 마당 (일요일 20:00)
 
-**134. PACO:** Ya está la cena. Tortilla, ensalada y un poco de queso.
-*저녁 준비됐다. 토르티야, 샐러드, 치즈 조금.*
+**134. PACO:** Ya está la cena: he hecho tortilla y ensalada, y hay un poco de queso para terminar.
+*저녁 준비됐다. 토르티야랑 샐러드를 했고, 마무리로 먹을 치즈도 조금 있어.*
 
 **135. MARIO:** Gracias, tío. Ahora no puedo. Tengo que hacer una llamada.
 *고마워요, 삼촌. 지금은 안 돼요. 전화를 해야 해요.*

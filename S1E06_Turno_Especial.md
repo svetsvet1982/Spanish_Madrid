@@ -157,8 +157,8 @@
 **41. GLORIA:** De nada. Que le vaya bien.
 *별말씀을요. 잘 지내세요.*
 
-**42. MARIO:** (cuelga) Lunes y jueves, doce a seis. Seis cobran, dos existen. Y esta noche es lunes.
-*(끊는다) 월·목, 열두 시부터 여섯 시. 여섯이 받고 둘만 존재한다. 그리고 오늘 밤은 월요일이야.*
+**42. MARIO:** (cuelga) Trabajan lunes y jueves, de doce a seis. Seis cobran, pero solo dos existen. Y esta noche es lunes.
+*(끊는다) 월요일과 목요일, 열두 시부터 여섯 시까지 일해. 여섯이 월급을 받는데 실제로 있는 사람은 둘뿐이야. 그리고 오늘 밤은 월요일이야.*
 
 **43. DANI:** (mensaje) «Número de empleado inventado: te han creído. Eres un genio aburrido.»
 *(메시지) "지어낸 직원 번호가 통했네요. 당신은 지루한 천재예요."*
@@ -176,8 +176,8 @@
 **46. MARIO:** ¿Qué hay de primero?
 *첫 번째 요리는 뭐가 있죠?*
 
-**47. CAMARERO:** Sopa de pescado o ensalada de tomate. De segundo, albóndigas o merluza frita.
-*생선 수프나 토마토 샐러드요. 두 번째로는 미트볼이나 대구튀김이 있습니다.*
+**47. CAMARERO:** De primero tenemos sopa de pescado o ensalada de tomate, y de segundo puede elegir entre albóndigas o merluza frita.
+*첫 접시로는 생선 수프나 토마토 샐러드가 있고, 두 번째 접시로는 미트볼이나 대구튀김 중에서 고르실 수 있습니다.*
 
 **48. MARIO:** Sopa y merluza. De postre, flan. Y agua sin gas.
 *수프와 대구요. 디저트는 플랑으로 하고요. 물은 탄산 없는 걸로요.*
@@ -387,8 +387,8 @@
 **111. MARIO:** Un hombre sale de la garita. Camisa gris, no lleva casco. Mira el reloj... cada cinco minutos.
 *한 남자가 초소 쪽에서 나온다. 회색 셔츠, 헬멧 없음. 오 분마다 시계를 본다.*
 
-**112. MARIO:** «El Reloj». Lo apunto: alto, unos cincuenta años, andar lento.
-*"시계". 적어 둔다. 키 크고, 오십 세쯤, 걸음이 느림.*
+**112. MARIO:** «El Reloj». Lo apunto: es un hombre alto, de unos cincuenta años, que anda despacio.
+*"시계". 적어 둔다. 키가 크고, 오십 세쯤 되고, 걸음이 느린 남자다.*
 
 **113. MARIO:** Dos y diez. Los camiones salen. Llevan un contenedor azul. Sin inspección, sin escáner.
 *2시 10분. 트럭들이 나간다. 파란 컨테이너를 싣고 있다. 검사도 스캐너도 없다.*
@@ -399,8 +399,8 @@
 **115. MARIO:** Su despacho tiene una ventana pequeña con persiana verde. La recuerdo.
 *그의 사무실에는 초록색 블라인드가 달린 작은 창이 있다. 기억해 두자.*
 
-**116. MARIO:** Tres camiones, un contenedor, cero papeles. Y mañana habrá un papel con otra fecha.
-*트럭 세 대, 컨테이너 하나, 서류는 없다. 그리고 내일은 다른 날짜가 적힌 서류가 생기겠지.*
+**116. MARIO:** Han salido tres camiones con un contenedor y no hay ningún papel. Y mañana habrá un papel con otra fecha.
+*트럭 세 대가 컨테이너 하나를 싣고 나갔는데 서류는 하나도 없어. 그리고 내일은 다른 날짜가 적힌 서류가 생기겠지.*
 
 **117. MARIO:** Cuarenta minutos de trabajo, una hora de mentira.
 *작업은 사십 분, 거짓은 한 시간.*

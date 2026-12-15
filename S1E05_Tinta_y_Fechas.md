@@ -142,14 +142,14 @@
 **36. MARIO:** Es muy fácil. Primero, la firma. Segundo, el sello de la fecha. Tercero, la tinta.
 *아주 쉽습니다. 첫째, 서명. 둘째, 날짜 도장. 셋째, 잉크예요.*
 
-**37. NACHO:** Como una receta de cocina. Firma, sello, tinta.
-*요리 레시피 같군요. 서명, 도장, 잉크.*
+**37. NACHO:** Como una receta de cocina: primero la firma, luego el sello y al final la tinta.
+*요리 레시피 같군요. 먼저 서명, 그다음 도장, 마지막으로 잉크네요.*
 
 **38. MARIO:** Exacto. Empecemos por el día trece. Su parte y la lista dicen lo mismo: entrada a las 9:40, contenedor número 3318.
 *맞습니다. 13일부터 시작하죠. 선생님 보고서와 목록이 같습니다. 9시 40분 입항, 컨테이너 3318번.*
 
-**39. NACHO:** Todo coincide. Mi firma, mi tinta negra, el sello azul de la aduana.
-*전부 일치하네요. 제 서명, 제 검은 잉크, 세관의 파란 도장.*
+**39. NACHO:** Todo coincide. Es mi firma, es mi tinta negra y es el sello azul de la aduana.
+*전부 일치하네요. 제 서명이고, 제 검은 잉크이고, 세관의 파란 도장이에요.*
 
 **40. MARIO:** Ahora el día catorce, en la lista. Hay una sola línea: MSKU 4471. Mire la firma.
 *이제 목록의 14일입니다. 한 줄뿐이에요. MSKU 4471. 서명을 보세요.*
@@ -243,8 +243,8 @@
 
 ## 장면 5 — 세비야, 나초의 집 점심 (토요일 14:30)
 
-**68. PILAR:** ¡A la mesa! Gazpacho, tortilla y lenguado. Los papeles, a otro sitio.
-*식사하세요! 가스파초, 토르티야, 서대예요. 서류는 다른 데로 치워요.*
+**68. PILAR:** ¡A la mesa! Hoy hay gazpacho, tortilla y lenguado, así que los papeles, a otro sitio.
+*식사하세요! 오늘은 가스파초와 토르티야, 서대 요리가 있으니 서류는 다른 데로 치워요.*
 
 **69. NACHO:** Pilar, esos papeles son una prueba.
 *필라르, 그 서류는 증거야.*

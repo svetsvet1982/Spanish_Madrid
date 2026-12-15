@@ -87,8 +87,8 @@
 **19. DANI:** «Necesito verte en el Retiro, en el mismo banco, en una hora».
 *"한 시간 뒤에 레티로 같은 벤치에서 보자."*
 
-**20. MARIO:** Cuarta: «La tía Eulalia ya tiene los papeles».
-*네 번째: "에울랄리아 이모는 서류를 받으셨어."*
+**20. MARIO:** La cuarta frase es: «La tía Eulalia ya tiene los papeles».
+*네 번째 문장은 이거야. "에울랄리아 이모는 서류를 받으셨어."*
 
 **21. DANI:** «Los documentos están a salvo». Me gusta la tía Eulalia. ¿Existe?
 *"문서는 안전하다." 에울랄리아 이모 마음에 드네요. 실존해요?*
@@ -99,7 +99,7 @@
 **23. DANI:** ¿Y la quinta?
 *다섯 번째는요?*
 
-**24. MARIO:** Quinta, la más seria: «Se me ha estropeado la lavadora».
+**24. MARIO:** La quinta es la más seria: «Se me ha estropeado la lavadora».
 *다섯 번째가 가장 심각해. "세탁기가 고장 났어."*
 
 **25. DANI:** «Mi casa ya no es segura. Hay que mover el material».
@@ -427,8 +427,8 @@
 **120. MARIO:** ¿A nombre de quién?
 *누구 이름으로요?*
 
-**121. CARMEN:** De una sociedad: «Muelle Sur».
-*회사 이름으로. "무엘레 수르".*
+**121. CARMEN:** Me dijo que la casa está a nombre de una sociedad, y se llama «Muelle Sur».
+*회사 이름으로 되어 있대. 그 회사 이름이 "무엘레 수르"래.*
 
 **122. MARIO:** ¿Cómo lo sabe usted?
 *어떻게 아세요?*
@@ -445,8 +445,8 @@
 **126. MARIO:** ¿Todos?
 *전부요?*
 
-**127. CARMEN:** Treinta y dos mil euros, en Toledo, el doce de marzo.
-*삼만 이천 유로, 톨레도, 3월 12일.*
+**127. CARMEN:** Pagó treinta y dos mil euros por una casa en Toledo, y la compra fue el doce de marzo.
+*톨레도에 있는 집값으로 삼만 이천 유로를 냈고, 계약은 3월 12일에 했어.*
 
 **128. MARIO:** Mamá... ¿tú de verdad ★pondrías la mano en el fuego por esa fecha?
 *엄마... 정말로 그 날짜를 걸고 장담할 수 있어요?*
@@ -492,8 +492,8 @@
 **140. MARIO:** ¿Te ha dado una descripción?
 *인상착의는 말해 줬어?*
 
-**141. DANI:** Traje gris, treinta años, acento de Cádiz.
-*회색 정장, 서른 살쯤, 카디스 억양이래요.*
+**141. DANI:** Dice que es un hombre de traje gris, de unos treinta años y con acento de Cádiz.
+*회색 정장 차림에 서른 살쯤이고 카디스 억양을 쓰는 남자래요.*
 
 **142. MARIO:** Cádiz otra vez. Dani, escúchame: el libro no puede dormir en mi casa esta noche.
 *또 카디스네. 다니, 잘 들어. 장부는 오늘 밤 우리 집에 둘 수 없어.*

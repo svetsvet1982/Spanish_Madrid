@@ -140,61 +140,61 @@
 **36. SIDI:** Eso es un asunto de la caseta de control. Mañana lo verán ustedes mismos. Les ruego que no se me impacienten: ★cada cosa a su tiempo, y la de la llave, mañana a las diez.
 *그건 관제 초소의 일입니다. 내일 직접 보실 겁니다. 조급해하지 마세요. 모든 일은 때가 있고 열쇠 건은 내일 10시입니다.*
 
-**37. DANI:** Mario, antes de que se me olvide: mi hermana me ha mandado una foto de mi sobrino con un dibujo del mar. Pone «Tío Dani en África». Está a rayas azules y tiene un barco con cara.
-*마리오, 잊기 전에요. 여동생이 조카가 바다를 그린 그림 사진을 보냈어요. "다니 삼촌 아프리카에서"라고 쓰여 있고, 파란 줄무늬에 얼굴 달린 배가 있어요.*
-
-**38. MARIO:** Es un dibujo muy fiel a la realidad: el barco con cara es el que nos espera mañana. ¿Qué edad tiene tu sobrino?
-*현실에 아주 충실한 그림이네. 얼굴 달린 배가 내일 우리를 기다리는 거야. 조카는 몇 살이야?*
-
-**39. DANI:** Cinco. Y ya sabe contar hasta cien, aunque se salta el sesenta. Mi hermana dice que es por solidaridad con el sesenta, que nadie lo quiere.
-*다섯 살이요. 100까지 셀 줄 아는데 60은 건너뛰어요. 여동생 말로는 아무도 60을 안 좋아해서 연대하는 거래요.*
-
 
 ---
 
 ## 장면 4 — 호텔 Sahel, 식당 (월요일 20:00)
 
-**40. MARIEM:** Buenas noches, señores. Les he reservado la mesa de la ventana, desde donde se ve la calle. Esta noche el cocinero ha preparado cuscús con verduras y cordero, y de postre hay dátiles con crema. ¿Les apetece?
+**37. MARIEM:** Buenas noches, señores. Les he reservado la mesa de la ventana, desde donde se ve la calle. Esta noche el cocinero ha preparado cuscús con verduras y cordero, y de postre hay dátiles con crema. ¿Les apetece?
 *안녕하세요, 신사분들. 거리가 보이는 창가 자리를 예약해 두었어요. 오늘 밤 요리사가 채소와 양고기를 넣은 쿠스쿠스를 준비했고 후식은 대추야자와 크림입니다. 드시겠어요?*
 
-**41. DANI:** Sí, por favor, y agua, mucha agua. El señor Mokhtar me ha asustado con lo de beber cada hora, y hoy llevo cuatro botellas.
+**38. DANI:** Sí, por favor, y agua, mucha agua. El señor Mokhtar me ha asustado con lo de beber cada hora, y hoy llevo cuatro botellas.
 *네, 그리고 물을 많이 주세요. 모크타르 씨가 한 시간마다 마시라고 해서 겁먹었는데 오늘 벌써 네 병 마셨어요.*
 
-**42. MARIEM:** Ja, ja. Hace bien. Muchos visitantes se olvidan y acaban con dolor de cabeza. Les traigo una jarra con hielo y limón. ¿Y para usted, señor?
+**39. MARIEM:** Ja, ja. Hace bien. Muchos visitantes se olvidan y acaban con dolor de cabeza. Les traigo una jarra con hielo y limón. ¿Y para usted, señor?
 *하하. 잘하셨어요. 많은 방문객이 잊어버려서 두통을 겪죠. 얼음과 레몬을 넣은 주전자를 가져다드릴게요. 선생님은요?*
 
-**43. MARIO:** Lo mismo, y un té con menta al final. Señora, una pregunta: ¿cuánto lleva trabajando en este hotel? Se nota que lo conoce como si fuera suyo.
+**40. MARIO:** Lo mismo, y un té con menta al final. Señora, una pregunta: ¿cuánto lleva trabajando en este hotel? Se nota que lo conoce como si fuera suyo.
 *같은 걸로, 그리고 마지막에 민트 차 부탁합니다. 여사님, 질문이 있습니다. 이 호텔에서 일하신 지 얼마나 되셨어요? 자기 호텔처럼 잘 아시는 게 보여서요.*
 
-**44. MARIEM:** Doce años. Mi padre era cocinero aquí, y yo empecé limpiando mesas durante las vacaciones del colegio. Hoy llevo la recepción, la reserva de las habitaciones y, cuando falta alguien, el café de la mañana.
+**41. MARIEM:** Doce años. Mi padre era cocinero aquí, y yo empecé limpiando mesas durante las vacaciones del colegio. Hoy llevo la recepción, la reserva de las habitaciones y, cuando falta alguien, el café de la mañana.
 *12년이요. 아버지가 여기 요리사였고, 저는 학교 방학 때 탁자를 닦으며 시작했어요. 지금은 프런트와 객실 예약을 맡고, 누가 없으면 아침 커피도 해요.*
 
-**45. DANI:** Qué trabajo. Mi madre diría que usted es «la mujer que sostiene el hotel». Ella tiene una expresión para todo.
+**42. DANI:** Qué trabajo. Mi madre diría que usted es «la mujer que sostiene el hotel». Ella tiene una expresión para todo.
 *대단한 일이네요. 제 어머니라면 "호텔을 떠받치는 여자"라고 하실 거예요. 어머니는 모든 것에 표현이 있으시거든요.*
 
-**46. MARIEM:** Pues dígale a su madre que le agradezco el cumplido y que le pongo un postre extra a usted. Los dátiles de esta tierra son famosos, y hoy tienen la mejor hora.
+**43. MARIEM:** Pues dígale a su madre que le agradezco el cumplido y que le pongo un postre extra a usted. Los dátiles de esta tierra son famosos, y hoy tienen la mejor hora.
 *어머님께 칭찬 고맙다고 전해 주세요. 그리고 선생님께는 후식을 하나 더 드릴게요. 이 땅의 대추야자는 유명하고 오늘이 가장 좋은 때예요.*
 
-**47. MARIO:** Después de cenar, ¿podemos quedarnos un rato en la ★sobremesa? Tenemos que comentar unos documentos, y la terraza me ha parecido un sitio tranquilo.
+**44. MARIO:** Después de cenar, ¿podemos quedarnos un rato en la ★sobremesa? Tenemos que comentar unos documentos, y la terraza me ha parecido un sitio tranquilo.
 *식사 후에 식탁에서 잠시 담소를 나눌 수 있을까요? 서류 몇 개를 검토해야 하는데 테라스가 조용한 곳으로 보여서요.*
 
-**48. MARIEM:** Por supuesto. Aquí la sobremesa es sagrada: nadie echa a un cliente que está hablando. Si necesitan más luz, les enciendo la lámpara de la esquina.
+**45. MARIEM:** Por supuesto. Aquí la sobremesa es sagrada: nadie echa a un cliente que está hablando. Si necesitan más luz, les enciendo la lámpara de la esquina.
 *물론이죠. 여기서 식후 담소는 신성해요. 이야기 중인 손님을 쫓아내는 사람은 없어요. 빛이 더 필요하면 구석 램프를 켜 드릴게요.*
 
-**49. DANI:** Una duda, señora Mariem: ¿qué es esa bebida blanca que toman en la mesa de al lado? Me ha parecido ver que la comparten entre varios con un solo vaso.
+**46. DANI:** Una duda, señora Mariem: ¿qué es esa bebida blanca que toman en la mesa de al lado? Me ha parecido ver que la comparten entre varios con un solo vaso.
 *마리엠 여사님, 궁금한 게 있어요. 옆 탁자에서 마시는 저 하얀 음료는 뭐예요? 여러 명이 컵 하나로 나눠 마시는 것 같던데요.*
 
-**50. MARIEM:** Es leche de camella, fresca y un poco salada. Se bebe en grupo como signo de amistad. Si quiere probarla, le traigo un vaso solo para usted, que los turistas prefieren así.
+**47. MARIEM:** Es leche de camella, fresca y un poco salada. Se bebe en grupo como signo de amistad. Si quiere probarla, le traigo un vaso solo para usted, que los turistas prefieren así.
 *낙타 젖이에요. 신선하고 약간 짭짤하죠. 우정의 표시로 함께 마셔요. 맛보고 싶으시면 관광객들이 선호하는 대로 선생님 몫으로 컵 하나를 따로 가져다드릴게요.*
 
-**51. DANI:** Me encantaría, aunque sea para contárselo a mi madre. Mario, ¿tú también?
+**48. DANI:** Me encantaría, aunque sea para contárselo a mi madre. Mario, ¿tú también?
 *좋아요, 어머니께 이야기해 드리려고라도요. 마리오, 선배도요?*
 
-**52. MARIO:** Yo me quedo con el té. Mi estómago ya ha viajado bastante. Gracias, señora Mariem. Esta cena ha sido una pausa perfecta después de un día de despachos.
+**49. MARIO:** Yo me quedo con el té. Mi estómago ya ha viajado bastante. Gracias, señora Mariem. Esta cena ha sido una pausa perfecta después de un día de despachos.
 *저는 차로 할게요. 제 위는 이미 충분히 여행했어요. 고맙습니다, 마리엠 여사님. 이번 저녁은 사무실 하루를 보낸 뒤 완벽한 휴식이었습니다.*
 
-**53. MARIEM:** Siempre es un placer. Que descansen, que mañana el sol sale muy temprano.
+**50. MARIEM:** Siempre es un placer. Que descansen, que mañana el sol sale muy temprano.
 *언제나 기쁩니다. 푹 쉬세요. 내일은 해가 아주 일찍 나옵니다.*
+
+**51. DANI:** Mario, antes de que se me olvide: mi hermana me ha mandado una foto de mi sobrino con un dibujo del mar. Pone «Tío Dani en África». Está a rayas azules y tiene un barco con cara.
+*마리오, 잊기 전에요. 여동생이 조카가 바다를 그린 그림 사진을 보냈어요. "다니 삼촌 아프리카에서"라고 쓰여 있고, 파란 줄무늬에 얼굴 달린 배가 있어요.*
+
+**52. MARIO:** Es un dibujo muy fiel a la realidad: el barco con cara es el que nos espera mañana. ¿Qué edad tiene tu sobrino?
+*현실에 아주 충실한 그림이네. 얼굴 달린 배가 내일 우리를 기다리는 거야. 조카는 몇 살이야?*
+
+**53. DANI:** Cinco. Y ya sabe contar hasta cien, aunque se salta el sesenta. Mi hermana dice que es por solidaridad con el sesenta, que nadie lo quiere.
+*다섯 살이요. 100까지 셀 줄 아는데 60은 건너뛰어요. 여동생 말로는 아무도 60을 안 좋아해서 연대하는 거래요.*
 
 
 ---
@@ -239,61 +239,61 @@
 **65. MARIO:** Es la mejor norma de seguridad que he oído esta semana. Vamos.
 *이번 주에 들은 가장 좋은 안전 규칙입니다. 갑시다.*
 
-**66. MARIO:** (para sí) Veinte y veinticinco personas por turno de mañana, tres guardias de noche. Una noche con tres guardias es una noche muy silenciosa para quien sabe cuándo cambiar el candado.
-*(혼잣말) 오전 교대에 스무 명에서 스물다섯 명, 밤에 경비 세 명. 경비 세 명의 밤은 자물쇠를 언제 바꿔야 할지 아는 사람에게는 아주 조용한 밤이다.*
-
-**67. DANI:** ¿Has dicho algo, Mario?
-*뭐라고 하셨어요, 마리오?*
-
-**68. MARIO:** Nada, solo pensaba en voz alta. Anota que a las nueve y cinco hemos terminado el muelle tres.
-*아무것도. 그냥 소리 내어 생각했어. 9시 5분에 3번 부두를 마쳤다고 적어.*
-
 
 ---
 
 ## 장면 6 — 3번 부두, 현장 순회 (화요일 08:15)
 
-**69. MOULAYE:** Este es el muelle tres. Aquí atracan los buques de carga que vienen de Dakar y de Casablanca, tres o cuatro veces por semana. Descargan desde las seis de la mañana hasta el mediodía, porque después el calor ★hace imposible trabajar ★a pleno sol.
+**66. MOULAYE:** Este es el muelle tres. Aquí atracan los buques de carga que vienen de Dakar y de Casablanca, tres o cuatro veces por semana. Descargan desde las seis de la mañana hasta el mediodía, porque después el calor ★hace imposible trabajar ★a pleno sol.
 *여기가 3번 부두입니다. 다카르와 카사블랑카에서 오는 화물선이 주 3~4회 접안합니다. 오전 6시부터 정오까지 하역하는데, 그 뒤에는 더위 때문에 한낮의 해 아래서 일하기가 불가능하거든요.*
 
-**70. DANI:** ¿Y hoy hay algún barco? Me gustaría ver cómo se hace una descarga, aunque sea de lejos.
+**67. DANI:** ¿Y hoy hay algún barco? Me gustaría ver cómo se hace una descarga, aunque sea de lejos.
 *오늘은 배가 있나요? 멀리서라도 하역하는 방식을 보고 싶어요.*
 
-**71. MOULAYE:** Hoy no. El último llegó el sábado, y el próximo está previsto para el jueves. Pero puedo enseñarles el sitio donde se coloca la mercancía antes de pasar al almacén, que es una zona amarilla pintada en el suelo.
+**68. MOULAYE:** Hoy no. El último llegó el sábado, y el próximo está previsto para el jueves. Pero puedo enseñarles el sitio donde se coloca la mercancía antes de pasar al almacén, que es una zona amarilla pintada en el suelo.
 *오늘은 없습니다. 마지막 배는 토요일에 왔고 다음은 목요일 예정입니다. 하지만 창고로 가기 전에 화물을 놓는 곳을 보여 드릴 수 있습니다. 바닥에 노란색으로 칠한 구역이에요.*
 
-**72. MARIO:** Nos gustaría. ¿Y esa zona amarilla tiene alguna regla? ¿Quién puede entrar en ella?
+**69. MARIO:** Nos gustaría. ¿Y esa zona amarilla tiene alguna regla? ¿Quién puede entrar en ella?
 *보고 싶습니다. 그 노란 구역에는 규칙이 있습니까? 누가 들어갈 수 있나요?*
 
-**73. MOULAYE:** Solo los de mi equipo, con casco y chaleco. Y el que firma el parte de carga, que es el jefe de turno. Nadie más. Ni siquiera el director, que no se mancha los zapatos.
+**70. MOULAYE:** Solo los de mi equipo, con casco y chaleco. Y el que firma el parte de carga, que es el jefe de turno. Nadie más. Ni siquiera el director, que no se mancha los zapatos.
 *제 팀원만 안전모와 조끼를 쓰고 들어갑니다. 그리고 적재 보고서에 서명하는 교대 책임자도요. 그 외는 아무도 안 됩니다. 신발 더러워지는 걸 싫어하는 국장님도 안 됩니다.*
 
-**74. SIDI:** (con una media sonrisa) Moulaye, no hagas bromas sobre el director delante de dos invitados. Podrían apuntarlo en un informe.
+**71. SIDI:** (con una media sonrisa) Moulaye, no hagas bromas sobre el director delante de dos invitados. Podrían apuntarlo en un informe.
 *(반쯤 미소를 지으며) 몰라예, 손님 두 분 앞에서 국장님 농담은 하지 마. 보고서에 적으실 수도 있어.*
 
-**75. MOULAYE:** Si lo apuntan, que apunten también que es un gran director y que sus zapatos son muy elegantes.
+**72. MOULAYE:** Si lo apuntan, que apunten también que es un gran director y que sus zapatos son muy elegantes.
 *적으시려면 훌륭한 국장님이고 신발이 아주 우아하다는 것도 적으세요.*
 
-**76. DANI:** Lo dejo anotado con las dos partes. Moulaye, ¿qué es esa señal roja en la pared de ese edificio, con una flecha?
+**73. DANI:** Lo dejo anotado con las dos partes. Moulaye, ¿qué es esa señal roja en la pared de ese edificio, con una flecha?
 *두 가지 다 적어 둘게요. 몰라예 씨, 저 건물 벽의 화살표 달린 빨간 표지는 뭐예요?*
 
-**77. MOULAYE:** Marca el camino de evacuación. En caso de incendio, los trabajadores van hacia el norte, hacia el aparcamiento. Está pintado cada veinte metros, y una vez al mes hacemos un simulacro.
+**74. MOULAYE:** Marca el camino de evacuación. En caso de incendio, los trabajadores van hacia el norte, hacia el aparcamiento. Está pintado cada veinte metros, y una vez al mes hacemos un simulacro.
 *대피로 표시입니다. 화재가 나면 작업자들은 북쪽 주차장으로 갑니다. 20미터마다 칠해져 있고 한 달에 한 번 훈련을 합니다.*
 
-**78. MARIO:** Eso es muy bueno. ¿Puedo preguntarle cuánta gente trabaja en este muelle por turno? No me interesan los nombres, solo el número.
+**75. MARIO:** Eso es muy bueno. ¿Puedo preguntarle cuánta gente trabaja en este muelle por turno? No me interesan los nombres, solo el número.
 *아주 좋군요. 이 부두에서 교대마다 몇 명이 일하는지 여쭤도 될까요? 이름은 필요 없고 숫자만요.*
 
-**79. MOULAYE:** En el turno de mañana, entre veinte y veinticinco. En el de tarde, menos, porque con el calor se trabaja ★por turnos cortos. De noche, solo hay tres guardias.
+**76. MOULAYE:** En el turno de mañana, entre veinte y veinticinco. En el de tarde, menos, porque con el calor se trabaja ★por turnos cortos. De noche, solo hay tres guardias.
 *오전 교대에는 스무 명에서 스물다섯 명이고, 오후에는 더 적습니다. 더위 때문에 짧은 교대로 일하거든요. 밤에는 경비 세 명뿐입니다.*
 
-**80. DANI:** Gracias. Mario, mira: la zona amarilla está en perfecto estado y hay una línea blanca que la separa de los almacenes. ¿La anoto?
+**77. DANI:** Gracias. Mario, mira: la zona amarilla está en perfecto estado y hay una línea blanca que la separa de los almacenes. ¿La anoto?
 *감사합니다. 마리오, 보세요. 노란 구역은 상태가 아주 좋고 창고와 구분하는 흰 선이 있어요. 적을까요?*
 
-**81. MARIO:** Sí, y escribe también la hora: ocho y cuarenta. Cada observación lleva una hora, para que luego podamos comparar con los papeles.
+**78. MARIO:** Sí, y escribe también la hora: ocho y cuarenta. Cada observación lleva una hora, para que luego podamos comparar con los papeles.
 *그래, 시각도 적어. 8시 40분. 모든 관찰에는 시각을 붙여야 나중에 서류와 비교할 수 있어.*
 
-**82. SIDI:** Creo que tenemos tiempo antes de que apriete el calor. Les propongo ir ya a los almacenes, que están al otro lado de la explanada. Beban un poco de agua antes, por favor.
+**79. SIDI:** Creo que tenemos tiempo antes de que apriete el calor. Les propongo ir ya a los almacenes, que están al otro lado de la explanada. Beban un poco de agua antes, por favor.
 *더위가 심해지기 전에 시간이 있는 것 같습니다. 건너편 광장 쪽에 있는 창고들로 가시죠. 그 전에 물을 조금 마셔 주세요.*
+
+**80. MARIO:** (para sí) Entre veinte y veinticinco personas por turno de mañana, tres guardias de noche. Una noche con tres guardias es una noche muy silenciosa para quien sabe cuándo cambiar el candado.
+*(혼잣말) 오전 교대에 스무 명에서 스물다섯 명, 밤에 경비 세 명. 경비 세 명의 밤은 자물쇠를 언제 바꿔야 할지 아는 사람에게는 아주 조용한 밤이다.*
+
+**81. DANI:** ¿Has dicho algo, Mario?
+*뭐라고 하셨어요, 마리오?*
+
+**82. MARIO:** Nada, solo pensaba en voz alta. Anota que a las nueve y cinco hemos terminado el muelle tres.
+*아무것도. 그냥 소리 내어 생각했어. 9시 5분에 3번 부두를 마쳤다고 적어.*
 
 
 ---
@@ -392,61 +392,61 @@
 **111. SIDI:** Terminemos aquí. Les propongo volver a mi oficina, que tiene aire acondicionado, y allí les explico el sistema de llaves con calma. Y si el director está de buen humor, igual consigo algo más que una explicación.
 *여기서 마무리하지요. 에어컨이 있는 제 사무실로 돌아가서 열쇠 체계를 차분히 설명드리겠습니다. 국장님 기분이 좋으시면 설명 이상을 얻어 낼 수도 있고요.*
 
-**112. SIDI:** Les advierto también que, si algo les resulta extraño en la copia, no me lo comenten a mí. Escríbanlo en su informe y envíenlo a la oficina de enlace de Rabat. Yo cumplo con enseñar el papel, no con interpretarlo.
-*사본에서 이상한 점이 있어도 저에게 말씀하지 마세요. 보고서에 적어 라바트 연락관 사무소에 보내세요. 저는 서류를 보여 드릴 의무를 이행하지, 해석하지는 않습니다.*
-
-**113. MARIO:** Una postura prudente y respetable. Lo haremos así: solo hechos, solo con papel, y con copia del acta para su oficina y para la oficina de Rabat.
-*신중하고 존중할 만한 입장입니다. 그렇게 하겠습니다. 사실만, 서류와 함께, 그리고 귀 사무소와 라바트 사무소에 회의록 사본을 보내서요.*
-
 
 ---
 
 ## 장면 9 — 항 관리 사무소 (화요일 15:30)
 
-**114. SIDI:** Les ruego que se sienten. Ya he hablado con mi director, que ha firmado una autorización limitada. Puedo explicarles cómo funciona el registro de llaves, y mañana por la mañana les entregaré una copia de las hojas de un período determinado, siempre que ustedes las pidan por escrito.
+**112. SIDI:** Les ruego que se sienten. Ya he hablado con mi director, que ha firmado una autorización limitada. Puedo explicarles cómo funciona el registro de llaves, y mañana por la mañana les entregaré una copia de las hojas de un período determinado, siempre que ustedes las pidan por escrito.
 *앉아 주세요. 국장님과 이야기했고 제한적 허가에 서명하셨습니다. 열쇠 대장이 어떻게 작동하는지 설명드릴 수 있고, 내일 아침 특정 기간 쪽들의 사본을 서면 요청하시는 조건으로 드리겠습니다.*
 
-**115. MARIO:** Será un honor. Dani ya ha preparado la solicitud: indica el almacén, el período de seis meses y el motivo, que es contrastar fechas con un registro de otro país. No pedimos nombres de trabajadores, solo iniciales y horas.
+**113. MARIO:** Será un honor. Dani ya ha preparado la solicitud: indica el almacén, el período de seis meses y el motivo, que es contrastar fechas con un registro de otro país. No pedimos nombres de trabajadores, solo iniciales y horas.
 *영광입니다. 다니가 이미 요청서를 준비했습니다. 창고, 6개월 기간, 그리고 다른 나라 기록과 날짜를 대조한다는 사유가 적혀 있습니다. 노동자 이름은 요청하지 않고 약호와 시각만 요청합니다.*
 
-**116. SIDI:** Con iniciales y horas es suficiente, y es mucho más prudente. Les explico el sistema: en la caseta de control hay un registro de llaves. Cada vez que alguien retira una llave de un almacén, firma una línea con su inicial, la fecha y la hora. Cuando la devuelve, anota la hora de vuelta.
+**114. SIDI:** Con iniciales y horas es suficiente, y es mucho más prudente. Les explico el sistema: en la caseta de control hay un registro de llaves. Cada vez que alguien retira una llave de un almacén, firma una línea con su inicial, la fecha y la hora. Cuando la devuelve, anota la hora de vuelta.
 *약호와 시각이면 충분하고 훨씬 신중합니다. 체계를 설명드리지요. 관제 초소에 열쇠 대장이 있습니다. 누가 창고 열쇠를 꺼낼 때마다 약호, 날짜, 시각으로 한 줄에 서명합니다. 반납할 때는 돌아온 시각을 적고요.*
 
-**117. DANI:** ¿Y con qué tinta se firma? Se lo pregunto porque nosotros hemos visto registros que cambiaban de color según quién los llevaba.
+**115. DANI:** ¿Y con qué tinta se firma? Se lo pregunto porque nosotros hemos visto registros que cambiaban de color según quién los llevaba.
 *서명은 어떤 잉크로 하나요? 저희가 본 대장 중에는 쓰는 사람에 따라 색이 달라지는 게 있어서요.*
 
-**118. SIDI:** Con tinta azul, siempre. Es una norma de mi oficina desde hace mucho tiempo: los registros en tinta azul, las observaciones en tinta negra. Así se ve de un vistazo qué es firma y qué es comentario.
+**116. SIDI:** Con tinta azul, siempre. Es una norma de mi oficina desde hace mucho tiempo: los registros en tinta azul, las observaciones en tinta negra. Así se ve de un vistazo qué es firma y qué es comentario.
 *항상 푸른 잉크입니다. 제 사무소의 오래된 규칙이에요. 대장은 푸른 잉크, 관찰 의견은 검은 잉크로요. 그래야 한눈에 서명인지 의견인지 보입니다.*
 
-**119. MARIO:** Una norma excelente. ¿Y cuántas líneas tiene el registro del almacén cuatro en un semestre? ¿Una idea aproximada?
+**117. MARIO:** Una norma excelente. ¿Y cuántas líneas tiene el registro del almacén cuatro en un semestre? ¿Una idea aproximada?
 *훌륭한 규칙입니다. 4번 창고 대장은 반 년에 몇 줄쯤 됩니까? 대략적인 수치라도요?*
 
-**120. SIDI:** Alrededor de cincuenta. Es un almacén poco usado: un par de veces al mes, a veces más. Por eso me llamó la atención la semana pasada, cuando repasaba las hojas para prepararles la copia.
+**118. SIDI:** Alrededor de cincuenta. Es un almacén poco usado: un par de veces al mes, a veces más. Por eso me llamó la atención la semana pasada, cuando repasaba las hojas para prepararles la copia.
 *50줄쯤입니다. 사용이 적은 창고라 한 달에 두어 번, 가끔 더 쓰지요. 그래서 지난주 사본을 준비하려고 쪽들을 훑다가 눈에 띄었습니다.*
 
-**121. DANI:** ¿Qué le llamó la atención?
+**119. DANI:** ¿Qué le llamó la atención?
 *무엇이 눈에 띄었습니까?*
 
-**122. SIDI:** Hay una inicial que se repite con una hora muy temprana, antes de que llegue ningún turno. No quiero adelantarles nada porque no sé qué significa y puede tener una explicación muy sencilla. Pero prefiero que lo vean ustedes con sus propios ojos cuando tengan la copia.
+**120. SIDI:** Hay una inicial que se repite con una hora muy temprana, antes de que llegue ningún turno. No quiero adelantarles nada porque no sé qué significa y puede tener una explicación muy sencilla. Pero prefiero que lo vean ustedes con sus propios ojos cuando tengan la copia.
 *어느 교대도 오기 전의 아주 이른 시각에 반복되는 약호가 하나 있습니다. 무슨 뜻인지 몰라서 미리 말씀드리고 싶지 않고, 아주 단순한 설명이 있을 수도 있어요. 사본을 받으신 뒤 직접 눈으로 보시길 바랍니다.*
 
-**123. MARIO:** Se lo agradezco, señor Mokhtar. Y me parece una actitud muy honesta: no inventar una explicación antes de tener el papel.
+**121. MARIO:** Se lo agradezco, señor Mokhtar. Y me parece una actitud muy honesta: no inventar una explicación antes de tener el papel.
 *감사합니다, 모크타르 씨. 서류가 있기 전에 설명을 지어내지 않는 아주 정직한 태도라고 생각합니다.*
 
-**124. SIDI:** La experiencia me ha enseñado que un funcionario que habla antes de leer termina disculpándose después. Mañana a primera hora tendré la copia. La entrego en mano, con un acta de entrega firmada por los tres.
+**122. SIDI:** La experiencia me ha enseñado que un funcionario que habla antes de leer termina disculpándose después. Mañana a primera hora tendré la copia. La entrego en mano, con un acta de entrega firmada por los tres.
 *읽기 전에 말하는 공무원은 나중에 사과하게 된다는 걸 경험으로 배웠습니다. 내일 이른 아침에 사본을 준비해 두겠습니다. 세 사람이 서명하는 인수 조서와 함께 직접 건네드립니다.*
 
-**125. DANI:** ¿Podemos pasar por aquí mañana a las ocho? Si nos retrasamos, nos avisa el hotel.
+**123. DANI:** ¿Podemos pasar por aquí mañana a las ocho? Si nos retrasamos, nos avisa el hotel.
 *내일 8시에 이곳으로 와도 될까요? 늦으면 호텔에서 알려 드릴게요.*
 
-**126. SIDI:** Mejor yo les llevo el paquete al hotel Sahel mañana temprano, para ahorrarles el calor del trayecto. Así yo también salgo de la oficina antes de que mi jefe cambie de opinión.
+**124. SIDI:** Mejor yo les llevo el paquete al hotel Sahel mañana temprano, para ahorrarles el calor del trayecto. Así yo también salgo de la oficina antes de que mi jefe cambie de opinión.
 *내일 이른 아침에 제가 호텔 사헬로 꾸러미를 가져다드리는 게 낫겠습니다. 이동 중 더위를 덜어 드릴 수 있고, 국장님이 마음을 바꾸기 전에 저도 사무실에서 나올 수 있으니까요.*
 
-**127. MARIO:** Una última cosa, señor Mokhtar. Mañana, cuando nos traiga el paquete, ¿podría traer también la hoja de salida de ayer de la caseta? No para copiarla, sino para comprobar que firmamos bien.
+**125. MARIO:** Una última cosa, señor Mokhtar. Mañana, cuando nos traiga el paquete, ¿podría traer también la hoja de entrada de hoy de la caseta? No para copiarla, sino para comprobar que firmamos bien.
 *마지막으로 하나, 모크타르 씨. 내일 꾸러미를 가져오실 때 어제 초소의 퇴장 서류도 가져와 주실 수 있을까요? 베끼려는 게 아니라 저희 서명이 제대로 되었는지 확인하려고요.*
 
-**128. SIDI:** Con gusto. En mi oficina nadie firma nada sin comprobar que la firma existe. Es nuestra única superstición.
+**126. SIDI:** Con gusto. En mi oficina nadie firma nada sin comprobar que la firma existe. Es nuestra única superstición.
 *기꺼이요. 제 사무실에서는 서명이 존재하는지 확인하지 않고는 아무도 서명하지 않습니다. 저희의 유일한 미신이지요.*
+
+**127. SIDI:** Les advierto también que, si algo les resulta extraño en la copia, no me lo comenten a mí. Escríbanlo en su informe y envíenlo a la oficina de enlace de Rabat. Yo cumplo con enseñar el papel, no con interpretarlo.
+*사본에서 이상한 점이 있어도 저에게 말씀하지 마세요. 보고서에 적어 라바트 연락관 사무소에 보내세요. 저는 서류를 보여 드릴 의무를 이행하지, 해석하지는 않습니다.*
+
+**128. MARIO:** Una postura prudente y respetable. Lo haremos así: solo hechos, solo con papel, y con copia del acta para su oficina y para la oficina de Rabat.
+*신중하고 존중할 만한 입장입니다. 그렇게 하겠습니다. 사실만, 서류와 함께, 그리고 귀 사무소와 라바트 사무소에 회의록 사본을 보내서요.*
 
 
 ---
@@ -495,11 +495,11 @@
 | 6 | zona restringida | 제한 구역 | 20 |
 | 7 | lista de comprobación | 점검표 | 27 |
 | 8 | cada cosa a su tiempo | 모든 일은 때가 있다 | 36 |
-| 9 | sobremesa | 식후 담소 | 47 |
+| 9 | sobremesa | 식후 담소 | 44 |
 | 10 | libro de visitas | 방문객 장부 | 56 |
 | 11 | en fila india | 일렬로 | 63 |
-| 12 | a pleno sol | 한낮의 땡볕 아래 | 69 |
-| 13 | por turnos | 교대로 | 79 |
+| 12 | a pleno sol | 한낮의 땡볕 아래 | 66 |
+| 13 | por turnos | 교대로 | 76 |
 | 14 | extremar las precauciones | 각별히 조심하다 | 95 |
 | 15 | cruzar los dedos | 행운을 빌다 | 109 |
 | 16 | tormenta de arena | 모래 폭풍 | 110 |

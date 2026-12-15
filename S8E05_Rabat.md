@@ -2,7 +2,7 @@
 ## Rabat (라바트)
 
 - 난이도: B2 (국제 협력 요청·외교 예절 장면) + A2~B1 (일상 장면: 소형 택시)
-- 분량: 137턴 / 10장면 / 핵심 표현 22개 (★ 표시)
+- 분량: 137턴 / 10장면 / 핵심 표현 21개 (★ 표시)
 - 이번 화 첩보 기술: **국제 협력 요청 절차** — 요청은 누가(권한), 무엇을(특정한 문서), 어떤 근거로(협약), 어떤 조건에서(자료 보호·상호주의), 어느 경로로(연락관 채널) 하는지를 한 장에 쓴다. 사전 비공식 협의로 상대의 한계를 먼저 알고, 접수 확인서와 회신 기한을 받아 기록한다
 - 일상 대화 장면: 장면 2(소형 택시)
 - 주의: 모든 인물·기관·협정은 허구. 이주민·증인은 존엄하게 다루며 폭력·학대 묘사 없음. 서류·기록 추적 중심.
@@ -413,7 +413,7 @@
 **119. MARIO:** Se lo agradezco. Mi jefe tendrá una copia esta noche, y le diré que nuestro recibo lleva sello, hora y firma. Se alegrará mucho.
 *감사합니다. 팀장님이 오늘 밤 사본을 받을 것이고 우리 영수증에 도장, 시각, 서명이 있다고 말씀드리겠습니다. 아주 기뻐하실 겁니다.*
 
-**120. IDRISSI:** Les pido que tramiten el oficio ★a la mayor brevedad por su canal; yo, desde esta oficina, me comprometo a dar las primeras respuestas dentro del plazo que hemos hablado.
+**120. IDRISSI:** Les pido que tramiten el oficio a la mayor brevedad por su canal; yo, desde esta oficina, me comprometo a dar las primeras respuestas dentro del plazo que hemos hablado.
 *공문을 여러분 채널로 최대한 빨리 처리해 주시기를 부탁드립니다. 저는 이 사무소에서 논의한 기한 안에 첫 회신을 드리겠습니다.*
 
 **121. DANI:** Entonces nosotros ★quedamos a la espera de su primera respuesta y mientras tanto preparamos la visita a Casablanca.
@@ -471,7 +471,7 @@
 **137. IDRISSI:** Todavía no puedo decírtelo. Solo te pido que cuando abras la carpeta cuentes las hojas dos veces. Una hoja no te la puedo dar, Mario, y quizá, cuando entiendas por qué, tú tampoco querrás pedírmela.
 *아직은 말할 수 없습니다. 폴더를 열 때 쪽수를 두 번 세어 달라는 부탁만 드립니다. 한 장은 드릴 수 없습니다, 마리오. 그리고 이유를 알게 되면 당신도 요청하고 싶지 않을지 모릅니다.*
 
-## 핵심 표현 (22개)
+## 핵심 표현 (21개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -492,11 +492,10 @@
 | 15 | plazo de respuesta | 회신 기한 | 106 |
 | 16 | dar traslado | 전달(송부)하다 | 110 |
 | 17 | acusar recibo | 접수를 확인해 주다 | 118 |
-| 18 | a la mayor brevedad | 가능한 한 빨리 | 120 |
-| 19 | quedar a la espera | 기다리다(회신을 기다리다) | 121 |
-| 20 | de común acuerdo | 합의하여 | 122 |
-| 21 | no está en mi mano | 내 권한 밖이다 | 135 |
-| 22 | queda fuera de mi competencia | 내 소관이 아니다 | 135 |
+| 18 | quedar a la espera | 기다리다(회신을 기다리다) | 121 |
+| 19 | de común acuerdo | 합의하여 | 122 |
+| 20 | no está en mi mano | 내 권한 밖이다 | 135 |
+| 21 | queda fuera de mi competencia | 내 소관이 아니다 | 135 |
 
 ## 에피소드 말미 반전
 이드리시는 마리오가 요청한 모든 문서에 응하겠다고 약속하지만 마지막에 조용히 덧붙인다. "한 장은 못 드립니다." 어느 한 장이 왜 건넬 수 없는지, 그 한 장에 무엇이 적혀 있는지는 아직 말하지 않았다. 다음 화에서 마리오와 다니는 이드리시가 열어 준 문서 목록을 들고 카사블랑카 공항으로 가 중남미발 환승 승객 기록을 대조한다.

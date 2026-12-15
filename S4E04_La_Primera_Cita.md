@@ -81,7 +81,7 @@
 
 ## 장면 2 — 마드리드, 마리오의 집 (월요일 22:10)
 
-**18. MARTA:** (전화) Oye, mamá me ha contado que mañana tienes «una cita». Tu primera cita en tres años. ¿Quién es la afortunada?
+**18. MARTA:** (teléfono) Oye, mamá me ha contado que mañana tienes «una cita». Tu primera cita en tres años. ¿Quién es la afortunada?
 *(전화) 있잖아, 엄마가 그러던데 내일 "약속"이 있다며. 삼 년 만의 첫 약속이래. 행운의 주인공이 누구야?*
 
 **19. MARIO:** No es una cita, Marta. Es una comida de trabajo con un señor de cincuenta y tantos años que se llama Adrián.
@@ -454,7 +454,7 @@
 
 ## 장면 10 — 마드리드, 마리오의 집 (화요일 23:40)
 
-**129. CARMEN:** (전화) Hijo, Marta me ha dicho que has tenido una comida con un señor muy elegante. ¿Es de buena familia?
+**129. CARMEN:** (teléfono) Hijo, Marta me ha dicho que has tenido una comida con un señor muy elegante. ¿Es de buena familia?
 *(전화) 얘야, 마르타가 그러는데 아주 우아한 신사분이랑 점심했다며. 좋은 집안 분이니?*
 
 **130. MARIO:** Mamá, es un trabajo. Y no, no sé de qué familia es. Solo sé que le gustan las croquetas de jamón.

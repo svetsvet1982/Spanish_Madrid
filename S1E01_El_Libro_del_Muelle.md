@@ -74,7 +74,7 @@
 
 ## 장면 2 — 마드리드, 마리오의 집 (같은 날 23:15)
 
-**15. MARTA:** (전화) ¿Todavía despierto? Mamá dice que hoy hablaste con un señor mayor.
+**15. MARTA:** (teléfono) ¿Todavía despierto? Mamá dice que hoy hablaste con un señor mayor.
 *(전화) 아직 안 자? 엄마가 오늘 어떤 노신사랑 얘기했다던데.*
 
 **16. MARIO:** Mamá habla demasiado. Es un conocido de la parroquia.

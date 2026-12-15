@@ -190,7 +190,7 @@
 
 ## 장면 4 — 마드리드, 라바피에스 광장 카페 (같은 날 11:40)
 
-**52. DANI:** (전화) ¿Has visto algo? Te noto la voz de quien ha pasado media hora en una cola con paraguas.
+**52. DANI:** (teléfono) ¿Has visto algo? Te noto la voz de quien ha pasado media hora en una cola con paraguas.
 *(전화) 뭐 좀 봤어요? 우산 들고 30분 줄 서 있던 사람 목소리인데요.*
 
 **53. MARIO:** He visto más de lo que pensaba. Mientras esperaba, entraron seis personas, una por una, con un intervalo de cuatro minutos, y todas pidieron el terminal siete. Cada una llevaba un sobre blanco, y la última, que parecía sacada de un anuncio de seguros, llevaba demasiada tranquilidad.
@@ -229,7 +229,7 @@
 
 > 🕵️ 첩보 기술(이어서): 같은 패턴을 여러 각도에서 확인한다 — 창구의 현장, 기록의 숫자, 그리고 업체 쪽 사람의 말.
 
-**63. CAMILO:** (전화) ¿★Qué más, parce? Habla Camilo, de la oficina de Cabo Verde. Me dejaron un mensaje de que usted quería información sobre envíos para sus proveedores.
+**63. CAMILO:** (teléfono) ¿★Qué más, parce? Habla Camilo, de la oficina de Cabo Verde. Me dejaron un mensaje de que usted quería información sobre envíos para sus proveedores.
 *(전화) 어떻게 지내요, 친구? 카보 베르데 사무소의 카밀로입니다. 공급업체들에게 송금하는 일에 대해 알고 싶으시다고 메시지를 남기셨다던데요.*
 
 **64. MARIO:** Buenas tardes, don Camilo. Sí, tengo un negocio pequeño de importación, y mis socios en Colombia me piden que les mande dinero cada semana. Quisiera saber cuánto cobran y cómo lo hacen para que no se me complique con la factura.
@@ -263,7 +263,7 @@
 
 ## 장면 6 — 마드리드, 마리오의 집 (수요일 22:10)
 
-**73. MARTA:** (전화) Mario, ¿estás vivo? Mamá me ha preguntado tres veces si has cenado y le he dicho que sí para que no se preocupe.
+**73. MARTA:** (teléfono) Mario, ¿estás vivo? Mamá me ha preguntado tres veces si has cenado y le he dicho que sí para que no se preocupe.
 *(전화) 마리오, 살아 있어? 엄마가 저녁 먹었냐고 세 번 물어서 걱정 안 하시게 그렇다고 했어.*
 
 **74. MARIO:** Estoy vivo y he cenado: una tortilla de ayer y un yogur. Dile a mamá que, si quiere, mañana le mando una foto de la nevera.
@@ -454,7 +454,7 @@
 
 ## 장면 11 — 마드리드, 라몬과의 전화 (토요일 21:00)
 
-**130. RAMÓN:** (전화) Dime, Mario. Me ha dicho Dani que habéis encontrado una repetición que no le gusta a nadie.
+**130. RAMÓN:** (teléfono) Dime, Mario. Me ha dicho Dani que habéis encontrado una repetición que no le gusta a nadie.
 *(전화) 말해 봐, 마리오. 다니가 아무도 마음에 들어 하지 않는 반복을 찾았다고 하더군.*
 
 **131. MARIO:** Doce veces el mismo nombre en un mismo martes, Ramón. Y el domicilio es el de una sociedad de la gestoría Romero. No hay otra explicación que una identidad fabricada o prestada.

@@ -418,7 +418,7 @@
 
 ## 장면 10 — 마드리드, 마리오의 집 (12월 14일 일요일 20:30)
 
-**120. PACO:** (전화) ¡Mario, sobrino! ¡Ha llegado el paquete, antes de lo previsto! Los turrones son una maravilla y la bufanda de tu madre es tan larga que me envuelvo dos veces. Todo el barrio se ha enterado.
+**120. PACO:** (teléfono) ¡Mario, sobrino! ¡Ha llegado el paquete, antes de lo previsto! Los turrones son una maravilla y la bufanda de tu madre es tan larga que me envuelvo dos veces. Todo el barrio se ha enterado.
 *(전화) 마리오, 조카야! 소포가 예정보다 일찍 도착했다! 투론은 기가 막히고 네 엄마 목도리는 너무 길어서 두 번 감긴다. 온 동네가 알았어. *
 
 **121. MARIO:** Lo sabía, tío. Un día, le dije a la señora de correos que usted gritaría, y se ha cumplido la profecía. Menos mal que el vino llegó entero.
@@ -437,7 +437,7 @@
 
 ## 장면 11 — 마드리드, 마리오의 집 (12월 15일 월요일 08:50)
 
-**125. PATRICIA:** (전화) Señor Ibáñez, soy Patricia Romero. Perdone que le llame antes de lo acordado, pero ha ocurrido algo que me obliga a pedirle que retrase su visita, y no sé a quién más recurrir.
+**125. PATRICIA:** (teléfono) Señor Ibáñez, soy Patricia Romero. Perdone que le llame antes de lo acordado, pero ha ocurrido algo que me obliga a pedirle que retrase su visita, y no sé a quién más recurrir.
 *(전화) 이바녜스 씨, 파트리시아 로메로입니다. 약속보다 일찍 전화드려 죄송해요, 방문을 미뤄 달라고 부탁해야 할 일이 생겼는데 달리 누구에게 부탁할지 모르겠어요.*
 
 **126. MARIO:** Dígame, y tómese el tiempo que necesite. ¿Se encuentra bien? Tiene la voz distinta.

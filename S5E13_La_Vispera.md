@@ -394,7 +394,7 @@
 
 ## 장면 9 — 마드리드, 마리오의 집 (같은 날 23:50)
 
-**110. MARTA:** (전화) ¿Ya estás en casa? Mamá me ha pedido que te llame y compruebe que has cenado. Dime que has cenado.
+**110. MARTA:** (teléfono) ¿Ya estás en casa? Mamá me ha pedido que te llame y compruebe que has cenado. Dime que has cenado.
 *(전화) 벌써 집이야? 엄마가 전화해서 저녁 먹었는지 확인하래. 먹었다고 해 줘.*
 
 **111. MARIO:** He cenado. Una sopa de sobre y media tostada. Es poco, pero es cena.

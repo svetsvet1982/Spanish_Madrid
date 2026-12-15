@@ -235,7 +235,7 @@
 
 ## 장면 5 — 마드리드, 마리오의 사무실에서 통화 (목요일 09:10)
 
-**64. VALDÉS:** (전화) Martín, buenos días. Perdona que te llame tan temprano, pero soy de los que piensan mejor antes del desayuno. ¿Has podido ojear mis archivos?
+**64. VALDÉS:** (teléfono) Martín, buenos días. Perdona que te llame tan temprano, pero soy de los que piensan mejor antes del desayuno. ¿Has podido ojear mis archivos?
 *(전화) 마르틴, 좋은 아침. 일찍 전화해서 미안해요. 저는 아침 식사 전에 생각이 더 잘 되는 사람이라서요. 제 파일 훑어볼 시간 있었나요?*
 
 **65. MARIO:** Los he leído con calma. Me ha gustado mucho la estructura: se nota que has pensado el relato antes que las cifras.
@@ -358,7 +358,7 @@
 
 ## 장면 8 — 마드리드, 마리오의 집 (목요일 21:30)
 
-**100. MARTA:** (전화) ¿Sigues vivo? Mamá dice que llevas dos días sin llamarla, y eso en su idioma significa que estás enterrado en papeles.
+**100. MARTA:** (teléfono) ¿Sigues vivo? Mamá dice que llevas dos días sin llamarla, y eso en su idioma significa que estás enterrado en papeles.
 *(전화) 아직 살아 있어? 엄마가 이틀째 전화를 안 했다고 하는데, 엄마 말로는 서류에 파묻혔다는 뜻이래.*
 
 **101. MARIO:** Sí, estoy enterrado, pero vivo. Estoy ★haciendo números hasta en sueños. Ayer soñé que un sándwich costaba sesenta y dos millones.

@@ -319,7 +319,7 @@
 
 ## 장면 7 — 마드리드, 마리오의 집 (같은 날 22:10)
 
-**91. CARMEN:** (전화) Mario, ¿has comprado el décimo? Tu tía Pili dice que si no compras tú, ella compra por ti, y luego no vamos a oír otra cosa.
+**91. CARMEN:** (teléfono) Mario, ¿has comprado el décimo? Tu tía Pili dice que si no compras tú, ella compra por ti, y luego no vamos a oír otra cosa.
 *(전화) 마리오, 복권 샀니? 필리 이모가 네가 안 사면 대신 사겠다고 하는데, 그럼 그 얘기만 듣게 될 거야.*
 
 **92. MARIO:** Sí, mamá, lo he comprado hoy. Acaba en cinco. Una señora de la cola me dijo que le daba buena espina.

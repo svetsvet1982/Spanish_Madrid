@@ -418,62 +418,62 @@
 
 ## 장면 10 — 마드리드, 마리오의 집 (같은 날 23:50)
 
-**120. PACO:** (전화) Mario, sobrino, que me ha dicho tu madre que ha llegado un paquete de Cádiz con un regalo. ¿Lo has recibido ya?
+**120. PACO:** (teléfono) Mario, sobrino, que me ha dicho tu madre que ha llegado un paquete de Cádiz con un regalo. ¿Lo has recibido ya?
 *(전화) 마리오, 조카, 네 엄마가 그러는데 카디스에서 선물 상자가 하나 갔다더라. 벌써 받았니?*
 
 **121. MARIO:** Acabo de abrirlo, tío. Hay una botella de aceite y una caja de mantecados. Gracias, pero no tenías por qué.
 *방금 열었어요, 삼촌. 올리브유 한 병이랑 만테카도 상자요. 고맙지만 안 그러셔도 됐는데.*
 
-**122. PACO:** (전화) ¡Cómo que no tenía por qué! Un Ibáñez que se va de Cádiz sin aceite en la maleta no es un Ibáñez. Y los mantecados, que son del horno de mi cuñada, no los vendas.
+**122. PACO:** (teléfono) ¡Cómo que no tenía por qué! Un Ibáñez que se va de Cádiz sin aceite en la maleta no es un Ibáñez. Y los mantecados, que son del horno de mi cuñada, no los vendas.
 *(전화) 안 그래도 되다니! 올리브유 없이 카디스를 떠나는 이바녜스는 이바녜스가 아니야. 그리고 만테카도는 내 처제 화덕에서 구운 거니까 팔지 마라.*
 
 **123. MARIO:** Los voy a guardar para Nochebuena. Por cierto, te he comprado un delantal con un chiste. Vas a odiarme.
 *성탄 전야에 쓰려고 아껴 둘게요. 그건 그렇고 농담이 적힌 앞치마를 샀어요. 삼촌이 싫어하실 거예요.*
 
-**124. PACO:** (전화) ¿Un chiste? Seguro que es sobre mi barriga. Ya te digo yo que me lo pondré con orgullo. Oye, ¿y tú? ¿Qué tal ese trabajo tan raro tuyo?
+**124. PACO:** (teléfono) ¿Un chiste? Seguro que es sobre mi barriga. Ya te digo yo que me lo pondré con orgullo. Oye, ¿y tú? ¿Qué tal ese trabajo tan raro tuyo?
 *(전화) 농담? 분명 내 배에 대한 거겠지. 자랑스럽게 입을 거야. 그런데 너는? 그 이상한 일은 어떠냐?*
 
 **125. MARIO:** Bien, tío. Hoy he ido a una fiesta de trabajo donde todo el mundo hablaba de sí mismo con mucha seguridad.
 *잘돼요, 삼촌. 오늘 회사 모임에 갔는데 다들 자기 얘기를 아주 자신 있게 하더라고요.*
 
-**126. PACO:** (전화) En Cádiz decimos que quien habla mucho de lo que tiene es porque lo está pidiendo prestado. Cuídate de los que se presentan con tanto brillo.
+**126. PACO:** (teléfono) En Cádiz decimos que quien habla mucho de lo que tiene es porque lo está pidiendo prestado. Cuídate de los que se presentan con tanto brillo.
 *(전화) 카디스에선 가진 걸 많이 떠드는 사람은 그걸 빌려 온 거라고 해. 그렇게 반짝이며 나타나는 사람들을 조심해라.*
 
 **127. MARIO:** Lo tendré en cuenta, tío. Buenas noches, y felices fiestas.
 *명심할게요, 삼촌. 잘 자요, 즐거운 연휴 보내요.*
 
-**128. PACO:** (전화) ¡Y tú! Y compra un buen décimo, que a los gaditanos nos toca todo menos el Gordo.
+**128. PACO:** (teléfono) ¡Y tú! Y compra un buen décimo, que a los gaditanos nos toca todo menos el Gordo.
 *(전화) 너도! 그리고 좋은 복권을 사거라, 카디스 사람들은 1등만 빼고 다 당첨되니까.*
 
 ---
 
 ## 장면 11 — 마드리드, 마리오의 집 (12월 11일 금요일 08:05)
 
-**129. CUESTA:** (전화) Buenos días, Mario. Perdone que le llame tan temprano; soy de los que piensan que los negocios se hacen antes de que la gente se ponga de mal humor.
+**129. CUESTA:** (teléfono) Buenos días, Mario. Perdone que le llame tan temprano; soy de los que piensan que los negocios se hacen antes de que la gente se ponga de mal humor.
 *(전화) 좋은 아침입니다, 마리오 씨. 이른 시간에 전화해서 미안합니다. 사업은 사람들이 기분이 나빠지기 전에 하는 거라고 생각하는 사람이라서요.*
 
 **130. MARIO:** Señor Cuesta, qué sorpresa. ¿Cómo ha conseguido mi número? Creo que anoche solo le di la tarjeta de la empresa.
 *쿠에스타 씨, 뜻밖이네요. 제 번호를 어떻게 아셨어요? 어젯밤엔 회사 명함만 드린 것 같은데요.*
 
-**131. CUESTA:** (전화) En mi mundo los números se encuentran solos. No se preocupe, no hay nada raro: lo escribió usted en el reverso de la tarjeta, junto a una pequeña nota, ¿no lo recuerda?
+**131. CUESTA:** (teléfono) En mi mundo los números se encuentran solos. No se preocupe, no hay nada raro: lo escribió usted en el reverso de la tarjeta, junto a una pequeña nota, ¿no lo recuerda?
 *(전화) 제 세계에선 번호가 알아서 찾아와요. 걱정 마세요, 이상한 건 없어요. 명함 뒷면에 작은 메모와 함께 적으셨잖아요, 기억 안 나세요?*
 
 **132. MARIO:** Tiene usted mejor memoria que yo. En fin, ¿en qué puedo ayudarle?
 *저보다 기억력이 좋으시네요. 어쨌든 무엇을 도와드릴까요?*
 
-**133. CUESTA:** (전화) Quiero invitarlo a almorzar el lunes a las dos. En un sitio tranquilo, con buena carta y sin oídos. Hay un par de personas que me gustaría que conociera, y creo que usted les va a gustar.
+**133. CUESTA:** (teléfono) Quiero invitarlo a almorzar el lunes a las dos. En un sitio tranquilo, con buena carta y sin oídos. Hay un par de personas que me gustaría que conociera, y creo que usted les va a gustar.
 *(전화) 월요일 두 시에 점심을 대접하고 싶어요. 조용하고 메뉴가 좋고 귀가 없는 곳에서요. 소개하고 싶은 분이 두어 명 있는데 아마 마음에 들어 하실 겁니다.*
 
 **134. MARIO:** Muy amable, pero tendré que consultarlo con mi socio. ¿Puedo confirmarle por la tarde?
 *정말 친절하시지만 동업자와 상의해야 해요. 오후에 확인해 드려도 될까요?*
 
-**135. CUESTA:** (전화) Naturalmente. Aunque le advierto que la mesa que reservo es solo para tres, y las mesas buenas no esperan a nadie. Hágame caso, que de eso entiendo.
+**135. CUESTA:** (teléfono) Naturalmente. Aunque le advierto que la mesa que reservo es solo para tres, y las mesas buenas no esperan a nadie. Hágame caso, que de eso entiendo.
 *(전화) 물론이죠. 다만 제가 예약한 테이블은 세 명뿐이고, 좋은 테이블은 아무도 기다려 주지 않는다는 걸 알려 드립니다. 제 말을 믿으세요, 이건 제가 잘 알아요.*
 
 **136. MARIO:** Lo tengo en cuenta, señor Cuesta. Le llamo antes de las cinco.
 *명심하겠습니다, 쿠에스타 씨. 다섯 시 전에 전화드리겠습니다.*
 
-**137. CUESTA:** (전화) Perfecto. Y llámeme Hernán, que entre amigos el apellido sobra.
+**137. CUESTA:** (teléfono) Perfecto. Y llámeme Hernán, que entre amigos el apellido sobra.
 *(전화) 좋아요. 그리고 에르난이라고 부르세요, 친구 사이에 성은 필요 없죠.*
 
 **138. MARIO:** (solo) Hace menos de doce horas me ha conocido y ya somos amigos. Cuando un pez gordo te invita antes de que tú preguntes, la pregunta es quién ha pescado a quién.

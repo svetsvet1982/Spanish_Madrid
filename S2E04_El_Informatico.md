@@ -388,7 +388,7 @@
 
 ## 장면 7 — 바르셀로나, 호텔 방 (월요일 22:30)
 
-**114. MARTA:** (전화) ¿Qué tal Barcelona? Mamá pregunta si comes bien.
+**114. MARTA:** (teléfono) ¿Qué tal Barcelona? Mamá pregunta si comes bien.
 *(전화) 바르셀로나는 어때? 엄마가 잘 먹냐고 물어.*
 
 **115. MARIO:** Hoy he comido un menú con sopa, pollo y crema catalana. Estoy como un rey.

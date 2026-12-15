@@ -74,7 +74,7 @@
 
 ## 장면 2 — 마드리드, 마리오의 집 (월요일 22:00)
 
-**16. CARMEN:** (전화) Mario, ¿ya tienes la maleta hecha? Marta me ha dicho que te vas de viaje de trabajo a un país donde llueve todos los días.
+**16. CARMEN:** (teléfono) Mario, ¿ya tienes la maleta hecha? Marta me ha dicho que te vas de viaje de trabajo a un país donde llueve todos los días.
 *(전화) 마리오, 짐 쌌니? 마르타가 그러는데 매일 비 오는 나라로 출장 간다며.*
 
 **17. MARIO:** A Bélgica, mamá. Pero solo estoy tres días y la ropa de abrigo ya está dentro.

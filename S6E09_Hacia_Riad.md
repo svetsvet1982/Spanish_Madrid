@@ -203,7 +203,7 @@
 
 > 🕵️ 첩보 기술(이어서): 첫 통화 — 위장 신분으로 약속을 잡을 때, 상대의 정중한 시험 질문을 이야기의 일관성으로 받아 낸다.
 
-**54. SAMIR:** (전화) ¿Señor Ibarra? Le habla Samir Karam, desde Riad. Hernán me dijo que me llamaría y se lo agradezco. Perdone mi español, que lo aprendí en Madrid hace veinticinco años y se me ha ido quedando en la época de los pantalones de campana.
+**54. SAMIR:** (teléfono) ¿Señor Ibarra? Le habla Samir Karam, desde Riad. Hernán me dijo que me llamaría y se lo agradezco. Perdone mi español, que lo aprendí en Madrid hace veinticinco años y se me ha ido quedando en la época de los pantalones de campana.
 *(전화) 이바라 씨죠? 리야드의 사미르 카람입니다. 에르난이 전화하실 거라고 해서 감사합니다. 제 스페인어를 이해해 주세요. 25년 전 마드리드에서 배워서 나팔바지 시대에 머물러 있거든요.*
 
 **55. MARIO:** Su español es mejor que el mío, don Samir. Gracias por recibirme tan pronto; sé que diciembre es un mes complicado en todas partes.

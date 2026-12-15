@@ -350,16 +350,16 @@
 **99. OROZCO:** Uno de mis socios del norte que no entiende la diferencia horaria. Ya vuelvo.
 *시차를 이해 못 하는 북쪽 동업자예요. 금방 올게요.*
 
-**100. CAMILO:** (전화) Quihubo, parce, ¿cómo va ese cliente de Madrid? ¿Ya le puso el ojo al apartamento del cuarto? Mire que acá todo está chévere y la plata ya salió, solo falta que usted cierre la jugada.
+**100. CAMILO:** (teléfono) Quihubo, parce, ¿cómo va ese cliente de Madrid? ¿Ya le puso el ojo al apartamento del cuarto? Mire que acá todo está chévere y la plata ya salió, solo falta que usted cierre la jugada.
 *(전화) 어이, 친구, 마드리드 고객은 어때? 4층 아파트에 눈독 들였어? 여기선 다 잘 돼 있고 돈도 이미 나갔어, 자네가 마무리만 하면 돼.*
 
-**101. OROZCO:** (전화) Camilo, ahora no puedo hablar, estoy almorzando con ellos. Le devuelvo la llamada en una hora; usted tranquilo, que aquí todo ★va sobre ruedas.
+**101. OROZCO:** (teléfono) Camilo, ahora no puedo hablar, estoy almorzando con ellos. Le devuelvo la llamada en una hora; usted tranquilo, que aquí todo ★va sobre ruedas.
 *(전화) 카밀로, 지금 얘기 못 해, 그들과 점심 중이야. 한 시간 뒤에 전화할게. 걱정 마, 여긴 다 순조로워.*
 
-**102. DANI:** (낮게) ¿Has oído «la plata ya salió»? Y «el apartamento del cuarto». Se refiere a nuestro piso 4, el de los tres precios.
+**102. DANI:** (en voz baja) ¿Has oído «la plata ya salió»? Y «el apartamento del cuarto». Se refiere a nuestro piso 4, el de los tres precios.
 *(낮게) "돈이 이미 나갔다" 들었어요? 그리고 "4층 아파트". 우리가 본 가격 셋짜리 4층을 말하는 거예요.*
 
-**103. MARIO:** (낮게) Lo he oído. Que nadie levante la vista del plato. Y apunta en la servilleta, con letra pequeña, «Camilo, Bogotá, la plata salió». Después, la servilleta se queda en tu bolsillo.
+**103. MARIO:** (en voz baja) Lo he oído. Que nadie levante la vista del plato. Y apunta en la servilleta, con letra pequeña, «Camilo, Bogotá, la plata salió». Después, la servilleta se queda en tu bolsillo.
 *(낮게) 들었어. 아무도 접시에서 눈을 떼지 마. 그리고 냅킨에 작은 글씨로 "카밀로, 보고타, 돈 나갔다"라고 적어. 그다음 냅킨은 네 주머니에 두고.*
 
 **104. OROZCO:** Disculpen la interrupción, esas llamadas son una maldición de la vida moderna. ¿En qué estábamos? Ah, sí: en que van a ver cómo se hace la reserva sin ninguna complicación. Les pasaré hoy mismo el documento por correo.
@@ -418,7 +418,7 @@
 
 ## 장면 10 — 마르베야, 호텔 방 (같은 날 21:30)
 
-**120. RAMÓN:** (전화) Dime, y despacio, que hoy no he comido y mi paciencia vive de azúcar. ¿Qué tenemos?
+**120. RAMÓN:** (teléfono) Dime, y despacio, que hoy no he comido y mi paciencia vive de azúcar. ¿Qué tenemos?
 *(전화) 말해요, 천천히. 오늘 안 먹어서 인내심이 설탕으로 연명 중이거든요. 뭐가 있죠?*
 
 **121. MARIO:** Tenemos una cadena de precios en el edificio Poniente Beach que sube un 99 % en diez meses, tres sociedades con el mismo administrador, una funcionaria del registro que ha visto cómo el mismo hombre firma por todos, y una llamada que oí en una comida que habla de «plata que ya salió».
@@ -442,7 +442,7 @@
 **127. DANI:** El importe es 62.000 euros como señal, el diez por ciento de lo previsto. El IBAN empieza por ES y la entidad figura como... Un momento. El titular no es la inmobiliaria. Tampoco un abogado, ni una notaría. Pone: «Remesas Cabo Verde, S.L.».
 *금액은 계약금 6만 2천 유로, 예정가의 10%예요. IBAN은 ES로 시작하고 기관은... 잠깐만요. 명의자가 부동산이 아니에요. 변호사도 공증인도 아닙니다. "레메사스 카보 베르데 유한회사"라고 적혀 있어요.*
 
-**128. RAMÓN:** (전화) Repítelo, Dani. Despacio, y deletreando el último apellido de la razón social.
+**128. RAMÓN:** (teléfono) Repítelo, Dani. Despacio, y deletreando el último apellido de la razón social.
 *(전화) 다시 말해 봐요, 다니. 천천히, 상호의 마지막 단어를 철자로요.*
 
 **129. DANI:** Remesas Cabo Verde, Sociedad Limitada. Ce, a, be, o. Ve, e, erre, de, e. Es el mismo nombre que vimos en el informe de la red del grupo, la empresa de transferencias del grupo con los tentáculos en América Latina.

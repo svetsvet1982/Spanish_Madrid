@@ -243,31 +243,31 @@
 **67. MARIO:** Buenas tardes. Le llamo de una consultora de licitaciones. Tenemos un listado de empresas que compraron el pliego de la corbeta y luego no presentaron oferta. ¿Es usted el responsable de proyectos?
 *(전화) 안녕하세요. 입찰 컨설팅 회사에서 전화드립니다. 코르베타 입찰 조건서를 사 놓고 제안서를 내지 않은 회사 목록이 있어서요. 프로젝트 책임자 맞으신가요?*
 
-**68. TEODORO:** (전화) Soy el director técnico, sí. Pero la verdad es que no entiendo qué quiere de nosotros. Aquello pasó hace seis meses y no pensábamos volver sobre el asunto.
+**68. TEODORO:** (teléfono) Soy el director técnico, sí. Pero la verdad es que no entiendo qué quiere de nosotros. Aquello pasó hace seis meses y no pensábamos volver sobre el asunto.
 *(전화) 기술 이사 맞아요. 그런데 우리한테 뭘 원하시는지 모르겠네요. 육 개월 전 일이고 다시 거론할 생각이 없었어요.*
 
 **69. MARIO:** Entiendo su prudencia. Solo queremos saber si el plazo de diecisiete días les resultó realista, porque estamos preparando un informe para mejorar futuros procedimientos.
 *(전화) 신중하신 건 이해합니다. 17일 기한이 현실적이었는지만 알고 싶어요. 앞으로의 절차 개선을 위한 보고서를 준비 중이라서요.*
 
-**70. TEODORO:** (전화) ¿Realista? Con diecisiete días no se redacta ni el índice. Además, el pliego se publicó un viernes por la tarde y la sesión informativa fue un sábado. ¿Quién organiza una sesión informativa un sábado?
+**70. TEODORO:** (teléfono) ¿Realista? Con diecisiete días no se redacta ni el índice. Además, el pliego se publicó un viernes por la tarde y la sesión informativa fue un sábado. ¿Quién organiza una sesión informativa un sábado?
 *(전화) 현실적이냐고요? 17일로는 목차도 못 써요. 게다가 조건서는 금요일 오후에 공고됐고 설명회는 토요일이었어요. 누가 토요일에 설명회를 합니까?*
 
 **71. MARIO:** Eso mismo me pregunto yo. ¿Asistió alguien de su empresa?
 *(전화) 저도 그게 궁금해요. 귀사에서 누가 참석하셨나요?*
 
-**72. TEODORO:** (전화) Fui yo. Y recuerdo que éramos seis personas en la sala, cuatro de ellas sentadas juntas y con la misma carpeta azul. No hicieron una sola pregunta.
+**72. TEODORO:** (teléfono) Fui yo. Y recuerdo que éramos seis personas en la sala, cuatro de ellas sentadas juntas y con la misma carpeta azul. No hicieron una sola pregunta.
 *(전화) 접니다. 방에 여섯 명이 있었는데 그중 넷이 한데 앉아 같은 파란 폴더를 들고 있었어요. 질문은 하나도 안 했고요.*
 
 **73. MARIO:** ¿Una carpeta azul? ¿Tenía algún logotipo?
 *(전화) 파란 폴더요? 로고가 있었나요?*
 
-**74. TEODORO:** (전화) Ninguno. Eso fue lo que me llamó la atención: una carpeta sin logotipo en una sala donde todos queremos que nos vean.
+**74. TEODORO:** (teléfono) Ninguno. Eso fue lo que me llamó la atención: una carpeta sin logotipo en una sala donde todos queremos que nos vean.
 *(전화) 없었어요. 그게 눈에 띄었죠. 다들 눈에 띄고 싶어 하는 방에서 로고 없는 폴더라니.*
 
 **75. MARIO:** Muchas gracias, señor Teodoro. Su información ha sido más útil de lo que imagina, y le prometo discreción.
 *(전화) 감사합니다, 테오도로 씨. 상상 이상으로 큰 도움이 됐고, 비밀은 지키겠습니다.*
 
-**76. TEODORO:** (전화) No sé qué es lo que investigan, pero si esto sale a la luz, quiero que se sepa que mi empresa no tuvo nada que ver. Cuídense.
+**76. TEODORO:** (teléfono) No sé qué es lo que investigan, pero si esto sale a la luz, quiero que se sepa que mi empresa no tuvo nada que ver. Cuídense.
 *(전화) 뭘 조사하시는지는 모르지만, 이게 드러난다면 우리 회사는 아무 상관 없었다는 걸 알려 주세요. 조심하세요.*
 
 ---
@@ -394,31 +394,31 @@
 
 ## 장면 9 — 마드리드, 마리오의 집 (같은 날 21:30)
 
-**113. FEDERICO:** (전화) Mario, soy tu padre. Dime una cosa: ¿tú sabes cambiar el canal de la televisión? Tu madre ha tocado algo y ahora solo sale una pantalla azul.
+**113. FEDERICO:** (teléfono) Mario, soy tu padre. Dime una cosa: ¿tú sabes cambiar el canal de la televisión? Tu madre ha tocado algo y ahora solo sale una pantalla azul.
 *(전화) 마리오, 아버지다. 하나 물어보자. 텔레비전 채널 바꿀 줄 아니? 네 엄마가 뭘 건드렸는데 이제 파란 화면만 나온다.*
 
 **114. MARIO:** Papá, cógete el mando y pulsa el botón que dice «fuente» o «entrada». Es un botón pequeño, arriba a la derecha.
 *아버지, 리모컨 잡고 "소스"나 "입력"이라고 쓰인 버튼을 누르세요. 오른쪽 위에 있는 작은 버튼이에요.*
 
-**115. FEDERICO:** (전화) ¿Arriba a la derecha? Aquí hay tantos botones que parece la cabina de un avión. A ver... ya está. ¡Ha salido el fútbol!
+**115. FEDERICO:** (teléfono) ¿Arriba a la derecha? Aquí hay tantos botones que parece la cabina de un avión. A ver... ya está. ¡Ha salido el fútbol!
 *(전화) 오른쪽 위? 버튼이 너무 많아서 비행기 조종석 같구나. 어디... 됐다. 축구가 나온다!*
 
 **116. MARIO:** Pues ya está solucionado. ¿Algo más?
 *그럼 해결됐네요. 다른 건요?*
 
-**117. FEDERICO:** (전화) Sí. Tu madre quiere que este año vayamos al mercadillo de la Plaza Mayor. Yo le he dicho que no hace falta pagar tres euros por una castaña.
+**117. FEDERICO:** (teléfono) Sí. Tu madre quiere que este año vayamos al mercadillo de la Plaza Mayor. Yo le he dicho que no hace falta pagar tres euros por una castaña.
 *(전화) 있지. 네 엄마는 올해 마요르 광장 성탄 시장에 가고 싶어 해. 밤 하나에 삼 유로를 낼 필요는 없다고 했다.*
 
 **118. MARIO:** Papá, los mercadillos no se visitan por las castañas, sino por el ambiente.
 *아버지, 성탄 시장은 밤 때문이 아니라 분위기 때문에 가는 거예요.*
 
-**119. FEDERICO:** (전화) Ambiente, ambiente... La última vez me costó treinta euros y volví resfriado. Mira, tú que sabes de cuentas: ¿tú crees que merece la pena?
+**119. FEDERICO:** (teléfono) Ambiente, ambiente... La última vez me costó treinta euros y volví resfriado. Mira, tú que sabes de cuentas: ¿tú crees que merece la pena?
 *(전화) 분위기, 분위기... 지난번엔 삼십 유로 쓰고 감기 걸려서 왔어. 숫자 잘 아는 네가 보기엔 그럴 가치가 있니?*
 
 **120. MARIO:** Depende de lo que se compre. Si lo que se compra es una tarde con mamá, el precio es bastante razonable.
 *뭘 사느냐에 달렸죠. 엄마와 함께하는 오후를 산다면 가격은 꽤 합리적이에요.*
 
-**121. FEDERICO:** (전화) Qué listo eres. Está bien, iremos. Pero tú invitas a los churros, que para eso trabajas de lo tuyo.
+**121. FEDERICO:** (teléfono) Qué listo eres. Está bien, iremos. Pero tú invitas a los churros, que para eso trabajas de lo tuyo.
 *(전화) 똑똑하구나. 좋아, 가자. 하지만 추로스는 네가 사라, 네 일 하느라 번 돈이 있으니까.*
 
 **122. MARIO:** Hecho. Dile a mamá que no se olvide el abrigo.

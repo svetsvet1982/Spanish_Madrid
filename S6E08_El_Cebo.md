@@ -292,7 +292,7 @@
 
 ## 장면 7 — 마드리드, 마리오의 집 (같은 날 21:30)
 
-**82. CARMEN:** (전화) Mario, hijo, ¿has cenado? Te llamo porque he hablado con la vecina del tercero y me ha dicho que el bacalao ya está a la venta. Si no lo compramos hoy, mañana lo agotan.
+**82. CARMEN:** (teléfono) Mario, hijo, ¿has cenado? Te llamo porque he hablado con la vecina del tercero y me ha dicho que el bacalao ya está a la venta. Si no lo compramos hoy, mañana lo agotan.
 *(전화) 마리오, 아들아, 저녁 먹었니? 3층 이웃과 얘기했는데 대구가 벌써 나왔대. 오늘 안 사면 내일은 동난단다.*
 
 **83. MARIO:** Mamá, que son más de las nueve y media y todavía queda una semana para Nochebuena. Compra el bacalao mañana y déjalo ★a remojo desde el jueves.
@@ -454,7 +454,7 @@
 
 ## 장면 11 — 마드리드, 세라노 거리 (같은 날 13:45)
 
-**130. CUESTA:** (전화) Mario, amigo mío, qué alegría oír tu voz. ¿Estás en la calle? Se oye un tráfico de fin del mundo.
+**130. CUESTA:** (teléfono) Mario, amigo mío, qué alegría oír tu voz. ¿Estás en la calle? Se oye un tráfico de fin del mundo.
 *(전화) 마리오, 내 친구, 목소리를 들으니 반갑군. 길이야? 세상 끝난 듯한 교통 소리가 들리는데.*
 
 **131. MARIO:** Estoy fuera de la oficina, don Hernán, resolviendo unos asuntos de Navidad. Gracias de nuevo por la cesta, aunque no sé si debería aceptar un regalo tan generoso.

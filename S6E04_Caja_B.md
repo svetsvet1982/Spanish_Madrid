@@ -238,7 +238,7 @@
 
 ## 장면 5 — 마드리드, CNI 사무실, 마리오의 책상 (12월 10일 수요일 09:20)
 
-**67. MARIO:** (전화) Buenos días, ¿hablo con la señora Gallardo, de la dirección de control de financiación? Le llamo de parte de un servicio de la administración que no puedo nombrar, y quisiera pedirle un favor puramente técnico.
+**67. MARIO:** (teléfono) Buenos días, ¿hablo con la señora Gallardo, de la dirección de control de financiación? Le llamo de parte de un servicio de la administración que no puedo nombrar, y quisiera pedirle un favor puramente técnico.
 *(전화) 좋은 아침입니다, 정당재정 통제국의 가야르도 씨 맞으십니까? 이름을 밝힐 수 없는 행정 기관을 대신해 전화드리고, 순수하게 기술적인 부탁을 드리고 싶습니다.*
 
 **68. ELVIRA:** Buenos días. Si me dice que no puede nombrar el servicio, ya me imagino de cuál se trata. Dígame qué necesita y yo le diré si puedo dárselo sin que me cueste el puesto.
@@ -447,7 +447,7 @@
 
 ## 장면 10 — 마드리드, 마리오의 집 (같은 날 22:10)
 
-**130. CARMEN:** (전화) Mario, hijo, ¿has cenado algo caliente o solo galletas? Tu hermana dice que últimamente solo comes de pie.
+**130. CARMEN:** (teléfono) Mario, hijo, ¿has cenado algo caliente o solo galletas? Tu hermana dice que últimamente solo comes de pie.
 *(전화) 마리오, 아들아, 따뜻한 걸 먹었니, 아니면 과자만 먹었니? 네 동생이 요즘 서서만 먹는다고 하더라.*
 
 **131. MARIO:** He cenado una sopa, mamá, de las que compras tú y me traes en un táper. Estaba muy buena. Oye, ¿tú tienes ya el décimo de Navidad?

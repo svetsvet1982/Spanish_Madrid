@@ -119,11 +119,11 @@
 **29. MARIO:** Primero, un ★lugar concurrido. Con mucha gente nadie hace tonterías.
 *첫째, 사람이 붐비는 곳. 사람이 많으면 아무도 어리석은 짓을 안 해.*
 
-**30. DANI:** Segundo, ★que tenga dos salidas.
-*둘째, 출구가 둘 있을 것.*
+**30. DANI:** Segundo, necesitamos un sitio ★que tenga dos salidas por si hay problemas.
+*둘째, 문제가 생길 때를 대비해 출구가 두 개 ★있는 곳이어야 합니다.*
 
-**31. MARIO:** Tercero, ningún ★punto ciego: que veamos la puerta desde la mesa.
-*셋째, 사각지대가 없을 것. 탁자에서 문이 보여야 해.*
+**31. MARIO:** Y tercero, no puede haber ningún ★punto ciego: tenemos que ver la puerta desde la mesa.
+*셋째, ★사각지대가 없어야 하니 테이블에서 문이 보여야 합니다.*
 
 **32. DANI:** ¿Y si el sitio ya es de Karim?
 *그 장소가 이미 카림의 것이라면요?*
@@ -159,8 +159,8 @@
 **41. MARIO:** Ni la anterior. Sigue contando las puertas.
 *앞의 길도 없었지. 문을 계속 세어 봐.*
 
-**42. DANI:** Una azul, una verde, una con gato.
-*파란 문, 초록 문, 고양이가 있는 문.*
+**42. DANI:** Hemos pasado una puerta azul, una verde y otra con un gato sentado delante.
+*파란 문, 초록 문, 그리고 고양이가 앉아 있는 문을 지나왔어요.*
 
 **43. MARIO:** Bien. La puerta con gato es nuestra referencia.
 *좋아. 고양이 문이 우리 기준점이야.*
@@ -183,8 +183,8 @@
 **49. MARIO:** Mejor. Y tiene puerta a la calle y otra al patio.
 *더 좋네. 거리 쪽 문과 안뜰 쪽 문이 있어.*
 
-**50. DANI:** Dos salidas. Nuestro primer candidato.
-*출구 둘. 첫 후보네요.*
+**50. DANI:** Tiene dos salidas, así que es nuestro primer candidato.
+*출구가 두 개니까 첫 번째 후보네요.*
 
 **51. MARIO:** Pero la cocina es un ★punto ciego. Segundo candidato.
 *그런데 주방이 사각지대야. 두 번째 후보로 하자.*
@@ -220,14 +220,14 @@
 **60. MARIO:** ★¿Cuál es su mejor precio?
 *최저가가 얼마입니까?*
 
-**61. HASSAN:** Doscientos cincuenta. Y un té gratis.
-*이백오십. 그리고 차는 공짜입니다.*
+**61. HASSAN:** Le bajo el precio a doscientos cincuenta dirhams, y además le regalo un té.
+*250디르함으로 깎아 드리고, 차도 한 잔 공짜로 드리지요.*
 
-**62. MARIO:** Podemos ★regatear con té o sin té. Ciento cincuenta.
-*차를 마시면서든 아니든 흥정할 수 있죠. 백오십.*
+**62. MARIO:** Podemos ★regatear con té o sin té, y mi oferta es ciento cincuenta dirhams.
+*차를 마시면서든 아니든 ★흥정할 수 있죠. 제 제안은 150디르함입니다.*
 
-**63. HASSAN:** Ciento cincuenta es insulto. Doscientos veinte.
-*백오십은 모욕이에요. 이백이십.*
+**63. HASSAN:** Ciento cincuenta es un insulto; no puedo bajar de doscientos veinte.
+*150은 모욕이에요. 220 아래로는 내려갈 수 없습니다.*
 
 **64. MARIO:** Si quiere venderla hoy, tiene que ★rebajar el precio.
 *오늘 팔고 싶으시면 값을 깎으셔야죠.*
@@ -235,8 +235,8 @@
 **65. HASSAN:** Si le vendo barato, mis hijos no comen.
 *싸게 팔면 제 아이들이 굶어요.*
 
-**66. MARIO:** Y si no la vendo, tampoco comerán. Ciento ochenta.
-*안 팔아도 마찬가지로 굶겠죠. 백팔십.*
+**66. MARIO:** Y si usted no la vende hoy, tampoco comerán, así que le ofrezco ciento ochenta.
+*그리고 오늘 못 파시면 그 아이들도 못 먹겠죠. 그러니 180을 제안합니다.*
 
 **67. HASSAN:** Ciento noventa y se la envuelvo con cariño.
 *백구십에 정성껏 포장해 드리죠.*

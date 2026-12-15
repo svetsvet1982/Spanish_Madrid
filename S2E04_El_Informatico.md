@@ -196,8 +196,8 @@
 **53. ORIOL:** Yo tomo la escalivada de primero y el bacalao de segundo.
 *저는 첫 접시로 에스칼리바다, 둘째 접시로 대구 요리요.*
 
-**54. MARIO:** Para mí, la sopa y el pollo con alcachofas.
-*저는 수프와 아티초크를 곁들인 닭요리요.*
+**54. MARIO:** Yo quiero la sopa de primero y, de segundo, el pollo con alcachofas.
+*저는 첫 코스로 수프를, 두 번째로 아티초크를 곁들인 닭고기를 먹겠습니다.*
 
 **55. CAMARERO:** ¿Y para beber?
 *음료는요?*
@@ -220,14 +220,14 @@
 **61. ORIOL:** Pues en este puerto hay muchos. Pero a mí no me pagan por preguntar.
 *그럼 이 항구엔 많죠. 하지만 저는 질문하라고 월급 받는 게 아니에요.*
 
-**62. CAMARERO:** Aquí tienen. La sopa, el bacalao... Que aproveche.
-*여기 있습니다. 수프, 대구... 맛있게 드세요.*
+**62. CAMARERO:** Aquí tienen: les traigo la sopa y el bacalao que pidieron. Que aproveche.
+*여기 있습니다. 주문하신 수프와 대구 요리를 가져왔습니다. 맛있게 드세요.*
 
 **63. MARIO:** Gracias. ¿Y ★qué hay de postre?
 *고맙습니다. 그런데 후식은 뭐가 있죠?*
 
-**64. CAMARERO:** Crema catalana, flan o fruta del tiempo.
-*크레마 카탈라나, 플랑, 아니면 제철 과일이요.*
+**64. CAMARERO:** De postre tenemos crema catalana, flan o fruta del tiempo, lo que prefieran.
+*디저트로는 크레마 카탈라나, 플랑, 제철 과일이 있으니 원하시는 걸로 드세요.*
 
 **65. ORIOL:** Crema catalana, siempre. Es la mejor del barrio.
 *크레마 카탈라나죠, 늘. 동네 최고예요.*

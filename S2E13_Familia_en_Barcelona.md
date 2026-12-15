@@ -77,11 +77,11 @@
 **15. DANI:** El mismo. Quien te sigue sabe dónde duermes. Y ahora sabrá que viene tu familia.
 *그거예요. 선배를 따라다니는 사람은 어디서 자는지 알아요. 이제 가족이 온다는 것도 알겠죠.*
 
-**16. MARIO:** Entonces el plan es sencillo: tres reglas. Primera, nadie dice mi trabajo.
-*그럼 계획은 간단해. 규칙 세 개. 첫째, 아무도 내 일을 말하지 않는다.*
+**16. MARIO:** Entonces el plan es sencillo: tres reglas. Primera, nadie en el grupo puede mencionar a qué me dedico.
+*그럼 계획은 간단해. 규칙 세 가지야. 첫째, 일행 중 아무도 내 직업을 말하면 안 돼.*
 
-**17. DANI:** Segunda, nada de fotos con el puerto de fondo.
-*둘째, 항구가 배경인 사진은 안 된다.*
+**17. DANI:** Segunda, no se hace ninguna foto con el puerto de fondo.
+*둘째, 항구를 배경으로 하는 사진은 한 장도 찍지 않는 거야.*
 
 **18. MARIO:** Tercera, a las seis mi madre está en el tren de vuelta, ni un minuto más.
 *셋째, 여섯 시에는 어머니가 돌아가는 기차에 타 계셔야 해, 일 분도 넘기면 안 돼.*

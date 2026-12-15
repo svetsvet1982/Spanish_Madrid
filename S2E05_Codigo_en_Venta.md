@@ -134,8 +134,8 @@
 **34. DANI:** Pues necesitas una historia sólida: tienes que saber cómo te llamas, para qué empresa trabajas, qué carga buscas y por qué tienes tanta prisa.
 *그럼 탄탄한 이야기가 필요해요. 이름이 뭔지, 어느 회사에서 일하는지, 어떤 화물을 찾는지, 왜 그렇게 서두르는지 알고 있어야 하죠.*
 
-**35. MARIO:** Martín Ibarra. Empresa de logística de Sagunto. Carga: componentes electrónicos.
-*마르틴 이바라. 사군토의 물류회사. 화물은 전자 부품.*
+**35. MARIO:** Me llamo Martín Ibarra, trabajo para una empresa de logística de Sagunto y busco transportar componentes electrónicos.
+*제 이름은 마르틴 이바라이고, 사군토의 물류 회사에서 일하며 전자 부품을 운송하려 합니다.*
 
 **36. DANI:** Demasiado cercano a la realidad. Cambia «componentes» por «repuestos».
 *현실과 너무 가까워요. "부품" 대신 "예비 부품"으로 바꿔요.*

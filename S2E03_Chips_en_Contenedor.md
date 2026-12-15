@@ -22,8 +22,8 @@
 
 ## 장면 1 — 바르셀로나, 호텔 407호 (수요일 07:30)
 
-**1. MARIO:** (solo) Un correo de Meritxell: «Autorización de nivel tres, hoy, con acompañante».
-*(혼잣말) 메리첼의 메일: "3등급 허가, 오늘, 동행 조건."*
+**1. MARIO:** (solo) Un correo de Meritxell: «Tiene autorización de nivel tres para hoy, pero debe ir con acompañante».
+*(혼잣말) 메리첼의 메일이다. «오늘 3단계 출입 허가가 났으니 동행자와 함께 가셔야 합니다».*
 
 **2. MARIO:** (solo) Ayer pedí acceso. Hoy ya lo tengo. O la administración va rápida, o alguien tiene prisa.
 *(혼잣말) 어제 요청했는데 오늘 허가가 났다. 행정이 빠른 건지, 누가 서두르는 건지.*
@@ -277,11 +277,11 @@
 **76. MARIO:** (solo) Los contenedores dos, tres y cuatro también están todos dentro del margen, así que sigo adelante.
 *(혼잣말) 2, 3, 4번 컨테이너도 모두 오차 범위 안이라서 계속 진행한다.*
 
-**77. MARIO:** (solo) Ocho, nueve: ★no coincide con el albarán, pero la diferencia es el cuatro por ciento. Aceptable.
-*(혼잣말) 8, 9번: 인도 증서와 맞지 않지만 차이는 사 퍼센트다. 허용 범위.*
+**77. MARIO:** (solo) En el ocho y en el nueve el peso ★no coincide con el albarán, pero la diferencia es solo del cuatro por ciento, así que es aceptable.
+*(혼잣말) 8번과 9번은 무게가 송장과 맞지 않지만 차이가 4퍼센트뿐이라 허용 범위다.*
 
-**78. MARIO:** (solo) Del diez al treinta, todo normal. Cargas de fruta, madera y ropa.
-*(혼잣말) 10번부터 30번까지 정상. 과일, 목재, 의류 화물이다.*
+**78. MARIO:** (solo) Del diez al treinta todo es normal, y son cargas de fruta, madera y ropa que no llaman la atención.
+*(혼잣말) 10번부터 30번까지는 모두 정상이고, 과일, 목재, 옷 같은 눈에 띄지 않는 화물이다.*
 
 **79. MARIO:** (solo) Una pega: la mayoría de la carga «plástica» no tiene ni una sola alerta.
 *(혼잣말) 걸리는 점 하나: "플라스틱" 화물 대부분은 경고가 한 번도 없다.*

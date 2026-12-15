@@ -136,11 +136,11 @@
 
 > 🕵️ 첩보 기술: **해상 관찰 기록** — 시간·배 이름·방향·불빛 상태를 표로 적어 두고, 반복되는 움직임에서 패턴을 찾는다.
 
-**36. MARIO:** (solo) Cuaderno nuevo. Fecha: sábado. Hora: dieciocho treinta. Lugar: ★a pie de muelle, lado este.
-*(혼자) 새 노트. 날짜 토요일. 시각 18시 30분. 장소 부두 바로 옆, 동쪽.*
+**36. MARIO:** (solo) Abro un cuaderno nuevo y anoto que hoy es sábado, que son las dieciocho treinta y que estoy ★a pie de muelle, en el lado este.
+*(혼자) 새 공책을 펴고 오늘이 토요일이고 18시 30분이며 부두 동쪽 ★바로 옆에 있다고 적는다.*
 
-**37. MARIO:** (solo) Barcos amarrados: catorce. Seis pesqueros, cuatro de recreo y cuatro sin nombre visible.
-*(혼자) 정박 선박 열네 척. 어선 여섯, 레저용 넷, 이름이 안 보이는 것 넷.*
+**37. MARIO:** (solo) Hay catorce barcos amarrados: seis son pesqueros, cuatro son de recreo y los otros cuatro no tienen nombre visible.
+*(혼자) 정박한 배는 열네 척이다. 여섯 척은 어선, 네 척은 유람선이고 나머지 네 척은 이름이 보이지 않는다.*
 
 **38. MARIO:** (solo) Uno de los sin nombre tiene motor nuevo. Dos motores. Demasiado potentes para pescar.
 *(혼자) 이름 없는 배 하나는 엔진이 새것이다. 엔진이 둘. 고기잡이엔 너무 강하다.*
@@ -185,11 +185,11 @@
 **50. MARIO:** (solo) Desde la ventana veo todo el muelle. Me quedo para ★hacer guardia con los prismáticos hasta la una.
 *(혼자) 창문에서 부두가 다 보인다. 새벽 한 시까지 쌍안경으로 망을 본다.*
 
-**51. MARIO:** (solo) Veintitrés cuarenta: ★ni un alma en el muelle. Solo el viento y las cuerdas golpeando.
-*(혼자) 23시 40분, 부두에 인기척 하나 없다. 바람과 줄 부딪히는 소리뿐.*
+**51. MARIO:** (solo) A las veintitrés cuarenta ★ni un alma pisa el muelle; solo se oyen el viento y las cuerdas golpeando.
+*(혼자) 23시 40분, 부두에는 ★사람 그림자 하나 없고 바람 소리와 줄이 부딪히는 소리만 들린다.*
 
-**52. MARIO:** (solo) Veintitrés cincuenta y cinco: una linterna. Dos hombres. Cargan cajas en el barco de los dos motores.
-*(혼자) 23시 55분, 손전등 하나. 남자 둘. 모터 둘 달린 배에 상자를 싣는다.*
+**52. MARIO:** (solo) A las veintitrés cincuenta y cinco aparece una linterna y dos hombres empiezan a cargar cajas en el barco de los dos motores.
+*(혼자) 23시 55분, 손전등 불빛이 나타나고 두 남자가 엔진 두 개짜리 배에 상자를 싣기 시작한다.*
 
 **53. MARIO:** (solo) Cero horas diez: el barco ★zarpa. Sale despacio, y apaga los faros.
 *(혼자) 0시 10분, 배가 출항한다. 천천히 나가면서 전조등을 끈다.*
@@ -197,8 +197,8 @@
 **54. MARIO:** (solo) Navega ★con las luces apagadas. Ninguna razón buena para eso.
 *(혼자) 불을 끈 채 항해한다. 좋은 이유일 리 없다.*
 
-**55. MARIO:** (solo) ★Rumbo a Marruecos, hacia el sur. Distancia a Tánger: unas dos horas con buen mar.
-*(혼자) 남쪽 방향으로, 모로코 쪽. 탕헤르까지 날씨가 좋으면 두 시간쯤.*
+**55. MARIO:** (solo) El barco lleva ★rumbo a Marruecos, hacia el sur, y con buen mar tardaría unas dos horas en llegar a Tánger.
+*(혼자) 배는 남쪽 모로코를 ★향해 가고 있으며, 바다가 좋으면 탕헤르까지 두 시간쯤 걸린다.*
 
 **56. MARIO:** (solo) Pero hoy el mar está revuelto. Con ★mar gruesa, solo un marinero muy bueno sale así.
 *(혼자) 그런데 오늘은 바다가 거칠다. 높은 파도인데 이렇게 나가는 건 아주 능숙한 뱃사람뿐이다.*
@@ -215,8 +215,8 @@
 **60. MARIO:** (solo) Si vuelve antes del amanecer, hay un ritmo. Si no vuelve, hay otra pregunta.
 *(혼자) 동트기 전에 돌아오면 일정한 리듬이 있는 거다. 안 돌아오면 다른 질문이 생긴다.*
 
-**61. MARIO:** (solo) Cuatro y cuarenta: vuelve. Menos de cuatro horas. Ida y vuelta a Tánger y a casa.
-*(혼자) 4시 40분, 돌아온다. 네 시간 안쪽이다. 탕헤르 왕복 후 귀항.*
+**61. MARIO:** (solo) A las cuatro y cuarenta el barco vuelve, así que ha tardado menos de cuatro horas en ir a Tánger y regresar a casa.
+*(혼자) 4시 40분에 배가 돌아온다. 탕헤르까지 갔다가 돌아오는 데 네 시간도 걸리지 않았다.*
 
 ---
 
@@ -338,8 +338,8 @@
 **97. MARIO:** ¿Y qué hacemos allí?
 *거기서 뭘 합니까?*
 
-**98. JUAN:** Esperar. Mirar el mar. A veces pasan delfines.
-*기다리고, 바다를 보죠. 가끔 돌고래가 지나가요.*
+**98. JUAN:** Vamos a esperar y a mirar el mar, y con suerte a veces pasan delfines.
+*기다리면서 바다를 바라볼 겁니다. 운이 좋으면 가끔 돌고래가 지나가죠.*
 
 **99. MARIO:** Qué paz. Casi me olvido del trabajo.
 *평화롭네요. 일을 거의 잊겠어요.*

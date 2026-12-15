@@ -132,8 +132,8 @@
 
 > 🕵️ 첩보 기술: **역감시** — 걸음을 일정하게 유지하고 진열창 유리에 비친 뒤쪽을 읽는다. 그다음 갑자기 길 건너편으로 옮겨 해서 따라 움직이는 사람이 있는지 본다.
 
-**34. MARIO:** (solo) ★Escaparate de una tienda de sombreros. Qué ironía. Reflejo: detrás, a veinte metros, el sombrero gris.
-*(혼잣말) 모자 가게 진열창이라니 아이러니군. 반사된 모습: 뒤 이십 미터에 회색 모자.*
+**34. MARIO:** (solo) Me paro ante el ★escaparate de una tienda de sombreros, qué ironía, y en el reflejo veo que, a veinte metros detrás de mí, viene el sombrero gris.
+*(혼잣말) 모자 가게 ★쇼윈도 앞에 멈춰 선다. 아이러니하다. 유리에 비친 모습에서 스무 미터 뒤에 회색 모자가 따라오는 게 보인다.*
 
 **35. MARIO:** (solo) Me ajusto los zapatos y me agacho para mirar atrás. Cuento hasta cinco, y el sombrero se queda quieto delante de una farmacia.
 *(혼잣말) 신발을 고치는 척 몸을 숙여 뒤를 살핀다. 다섯까지 세는 동안 모자 쓴 남자는 약국 앞에서 가만히 서 있다.*
@@ -187,8 +187,8 @@
 **50. MARIO:** Quiero ir de tapas. ¿Qué me recomienda...? Perdón, ¿qué es lo más típico de aquí?
 *타파스로 할게요. 뭘 추천... 아니, 여기서 가장 전형적인 게 뭔가요?*
 
-**51. CAMARERO:** ★Una tapa de tortilla, croquetas de jamón y pimientos de Padrón.
-*토르티야 한 접시, 하몬 크로켓, 파드론 고추요.*
+**51. CAMARERO:** Le recomiendo ★una tapa de tortilla, croquetas de jamón y pimientos de Padrón, que es lo que más piden aquí.
+*★토르티야 타파와 하몽 크로켓, 파드론 고추를 추천해요. 여기서 가장 많이 찾는 거예요.*
 
 **52. MARIO:** Todo, y una caña.
 *전부 주시고, 맥주 한 잔요.*
@@ -248,8 +248,8 @@
 **69. CAMARERO:** No le he visto. Buen viaje... a donde sea.
 *못 봤습니다. 좋은 여행 되세요... 어디든요.*
 
-**70. MARIO:** (solo) Callejón. Oscuro, húmedo. No me gusta, pero tiene algo bueno: un callejón sin salida para él, no para mí.
-*(혼잣말) 골목. 어둡고 축축하다. 맘에 안 들지만 좋은 점이 있어. 그에게만 막다른 골목이고 나에게는 아니야.*
+**70. MARIO:** (solo) Estoy en un callejón oscuro y húmedo. No me gusta, pero tiene algo bueno: un callejón sin salida para él, no para mí.
+*(혼잣말) 어둡고 축축한 골목에 있다. 마음에 들진 않지만 좋은 점이 하나 있다. 그에게는 막다른 골목이지, 나에게는 아니다.*
 
 **71. MARIO:** (solo) Me escondo detrás de un contenedor y espero sin hacer ruido. Voy contando los segundos hasta que se van.
 *(혼잣말) 쓰레기 컨테이너 뒤에 숨어 소리 없이 기다린다. 그들이 떠날 때까지 초를 센다.*
@@ -303,8 +303,8 @@
 **86. MARIO:** No. Con dos se hace ruido. Quiero ver con quién habla.
 *아니. 둘이면 소란이 커져. 누구와 얘기하는지 보고 싶어.*
 
-**87. MARIO:** (solo) Chaqueta se para en un portal. Mira el móvil. Marca.
-*(혼잣말) 점퍼가 현관 앞에 멈춘다. 휴대폰을 본다. 번호를 누른다.*
+**87. MARIO:** (solo) La chaqueta se para en un portal, mira el móvil y marca un número.
+*(혼잣말) 재킷 남자가 한 현관 앞에 멈춰 서서 휴대폰을 보더니 번호를 누른다.*
 
 **88. MARIO:** (solo) Me pego a la pared, en la sombra de un balcón. Estoy a quince metros. Aguzo el oído.
 *(혼잣말) 발코니 그림자 속 벽에 붙는다. 십오 미터 거리. 귀를 기울인다.*
@@ -364,8 +364,8 @@
 **105. DANI:** Mario, ¿qué dijeron?
 *마리오, 뭐라고 했죠?*
 
-**106. MARIO:** «Sin ruido». Y «el jefe». Y «mañana lo vuelvo a intentar».
-*"소란 없이". 그리고 "보스". 그리고 "내일 다시 시도하겠다".*
+**106. MARIO:** Dijeron «sin ruido», dijeron «el jefe» y dijeron que mañana lo vuelven a intentar.
+*그들은 «조용히»라고 했고, «보스»라고 했고, 내일 다시 시도하겠다고 했어.*
 
 **107. DANI:** Entonces no te vas a quedar en el hotel. Te vamos a cambiar de habitación.
 *그럼 호텔에 있으면 안 돼요. 방을 바꿀게요.*
@@ -438,8 +438,8 @@
 **127. MARIO:** Mejor todavía. Núria, ¿puede decirme quién entró ayer en el vestíbulo con casco de moto?
 *더 좋네요. 누리아, 어제 오토바이 헬멧 쓰고 로비에 온 사람이 누군지 말해 줄 수 있어요?*
 
-**128. NÚRIA:** Solo lo vi un segundo. Delgado, guantes negros, zapatillas rojas.
-*잠깐만 봤어요. 마르고, 검은 장갑, 빨간 운동화였어요.*
+**128. NÚRIA:** Solo lo vi un segundo: era un chico delgado, llevaba guantes negros y unas zapatillas rojas.
+*잠깐밖에 못 봤어요. 마른 청년이었고 검은 장갑을 끼고 빨간 운동화를 신고 있었어요.*
 
 **129. MARIO:** Zapatillas rojas. Gracias, es un dato útil.
 *빨간 운동화라. 고마워요, 유용한 정보예요.*

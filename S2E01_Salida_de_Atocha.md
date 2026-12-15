@@ -195,8 +195,8 @@
 **52. MARIO:** (solo) Primera regla: entrar por una puerta y salir por otra.
 *(혼잣말) 첫째 규칙: 한 문으로 들어가 다른 문으로 나간다.*
 
-**53. MARIO:** (solo) Segunda: poner una marca en la ★maleta de mano. Un pelo sobre el cierre, un clip en el sobre.
-*(혼잣말) 둘째: 손가방에 표식을 둔다. 지퍼에 머리카락 하나, 봉투에 클립 하나.*
+**53. MARIO:** (solo) Segunda: poner una marca en la ★maleta de mano; por ejemplo, un pelo sobre el cierre y un clip dentro del sobre, para saber si alguien la abre.
+*(혼잣말) 둘째: 손가방에 표식을 남긴다. 예를 들면 지퍼 위에 머리카락 한 가닥, 봉투 안에 클립 하나를 두어서 누가 열었는지 알 수 있게 한다.*
 
 **54. MARIO:** (solo) Tercera: mirar el reflejo de los escaparates.
 *(혼잣말) 셋째: 쇼윈도에 비친 모습을 본다.*
@@ -338,11 +338,11 @@
 
 > 🕵️ 첩보 기술: **이동 중 루틴 관리** — 정해진 간격마다 표식을 확인하되, 행동은 늘 같은 리듬으로 보이게 한다.
 
-**95. MARIO:** (solo) Las diez y diez. ★Cada cierto tiempo, una comprobación. La primera: Pelo sobre el cierre: sigue ahí.
-*(혼잣말) 열 시 십 분. 일정 간격마다 하는 확인, 첫 번째. 지퍼 위 머리카락, 그대로 있다.*
+**95. MARIO:** (solo) Las diez y diez. ★Cada cierto tiempo, hago una comprobación, y en la primera veo que el pelo sobre el cierre sigue ahí.
+*(혼잣말) 열 시 십 분. 일정 간격마다 확인을 하는데, 첫 번째로 지퍼 위의 머리카락이 아직 그대로 있는 걸 본다.*
 
-**96. MARIO:** (solo) Clip en el sobre: sigue... pero girado. Yo lo puse hacia la derecha.
-*(혼잣말) 봉투의 클립은 있는데... 돌아가 있다. 내가 오른쪽으로 놓았는데.*
+**96. MARIO:** (solo) El clip del sobre sigue ahí... pero está girado, y yo lo puse hacia la derecha.
+*(혼잣말) 봉투의 클립은 아직 있는데... 돌아가 있다. 내가 오른쪽으로 놓았는데.*
 
 **97. MARIO:** (solo) Calma. Puede ser el movimiento del tren.
 *(혼잣말) 진정하자. 열차가 흔들려서일 수 있어.*

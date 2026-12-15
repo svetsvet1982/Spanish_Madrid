@@ -345,8 +345,8 @@
 **97. MERITXELL:** Hágalo en papel con membrete. Y ponga la fecha, la hora y los números de expediente que necesita.
 *로고가 있는 종이로 하세요. 날짜, 시각, 그리고 필요한 사건 번호를 적으세요.*
 
-**98. MARIO:** Expedientes, de enero a la fecha. ¿Le parece bien?
-*사건 번호는 1월부터 현재까지로요. 괜찮을까요?*
+**98. MARIO:** Pediré los expedientes desde enero hasta hoy, ¿le parece bien?
+*1월부터 오늘까지의 사건 파일을 요청하겠습니다. 괜찮으시겠습니까?*
 
 **99. MERITXELL:** Bastante. No pida demasiado; las listas largas llaman la atención.
 *괜찮아요. 너무 많이 요구하진 마세요. 긴 목록은 눈에 띄거든요.*

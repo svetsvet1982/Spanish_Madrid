@@ -281,8 +281,8 @@
 **79. MARIO:** Parece que quiere ★dar a entender algo, señor Benani.
 *뭔가를 넌지시 알리고 싶으신 것 같군요, 베나니 씨.*
 
-**80. KARIM:** Yo solo hablo del tiempo. Del clima... de los barcos.
-*저는 날씨 얘기만 합니다. 기후... 배 얘기요.*
+**80. KARIM:** Yo solo hablo del tiempo, del clima y, si acaso, de los barcos.
+*저는 그저 날씨 이야기를 할 뿐입니다. 기후, 그리고 어쩌면 배 이야기도요.*
 
 **81. MARIO:** Entonces hablemos de barcos. No quiero ★irme por las ramas.
 *그럼 배 얘기를 하죠. 딴소리로 빠지고 싶지 않습니다.*

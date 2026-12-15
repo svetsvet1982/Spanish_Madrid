@@ -142,8 +142,8 @@
 **37. MARIO:** ¿Y el contrato es con la empresa de seguridad del puerto?
 *그럼 항만 보안업체와의 계약인가요?*
 
-**38. MERITXELL:** Con Escut Segur, Sociedad Limitada. En castellano, «Escudo Seguro». Guardias, cámaras y sistemas informáticos.
-*에스쿠트 세구르 유한회사요. 스페인어로 "안전한 방패"죠. 경비, 카메라, 전산 시스템을 맡아요.*
+**38. MERITXELL:** Con Escut Segur, Sociedad Limitada. En castellano, «Escudo Seguro», y se dedica a ofrecer guardias, cámaras y sistemas informáticos.
+*에스쿠트 세구르 유한회사입니다. 스페인어로 «안전한 방패»이고, 경비원과 카메라, 전산 시스템을 제공하는 회사예요.*
 
 **39. MARIO:** ¿Puedo ver una copia?
 *사본을 볼 수 있을까요?*
@@ -236,8 +236,8 @@
 **65. DANI:** Claro. Dame media hora. ¿Con qué empiezo?
 *물론이죠. 삼십 분만 줘요. 뭐부터 할까요?*
 
-**66. MARIO:** Con ★el Registro Mercantil: fecha de constitución, capital y administrador.
-*상업 등기부부터. 설립일, 자본금, 이사.*
+**66. MARIO:** Empieza con ★el Registro Mercantil y averigua cuándo se constituyó la empresa, con qué capital y quién la administra.
+*★상업 등기소부터 시작해서 회사가 언제 설립됐는지, 자본금이 얼마인지, 누가 관리하는지 알아봐.*
 
 **67. DANI:** Ya lo estoy abriendo. Mientras, ¿has recibido mi mensaje de ayer sobre el sobre certificado?
 *지금 열고 있어요. 그 사이에, 어제 등기 봉투에 대한 제 메시지 받았어요?*
@@ -386,8 +386,8 @@
 
 ## 장면 8 — 바르셀로나, 길가 벤치 (수요일 10:40)
 
-**112. MARIO:** (solo) Contrato de ocho millones, capital de tres mil, administrador fantasma y una sede de cartón.
-*(혼잣말) 팔백만 유로 계약, 삼천 유로 자본금, 유령 이사, 그리고 종이로 만든 본사.*
+**112. MARIO:** (solo) Un contrato de ocho millones lo ha firmado una empresa con capital de tres mil euros, un administrador fantasma y una sede de cartón.
+*(혼잣말) 800만 유로짜리 계약을 자본금 3천 유로에 유령 관리인, 껍데기뿐인 사무실을 가진 회사가 따냈다.*
 
 **113. MARIO:** (teléfono) Dani, la dirección es solo un buzón de alquiler, el número cuarenta y siete, y no hay nada más detrás: ni oficina ni personal.
 *(전화) 다니, 주소는 그냥 임대 사서함, 47번이고 그 뒤에는 아무것도 없어. 사무실도 직원도 없다고.*

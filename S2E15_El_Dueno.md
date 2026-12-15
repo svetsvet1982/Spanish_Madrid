@@ -451,14 +451,14 @@
 
 ## 장면 9 — 바르셀로나, 호텔 방 (일요일 23:40)
 
-**132. MARIO:** (solo, mirando el puerto desde la ventana) Escut Segur. Faro del Sur. Grupo El Faro. Un solo dueño para vigilar, para vender y para cobrar.
-*(혼자, 창밖으로 항구를 보며) 에스쿠트 세구르. 파로 델 수르. 엘 파로 그룹. 감시하고, 팔고, 돈 받는 걸 한 주인이 해.*
+**132. MARIO:** (solo, mirando el puerto desde la ventana) Escut Segur pertenece a Faro del Sur, y Faro del Sur al Grupo El Faro: un solo dueño para vigilar, para vender y para cobrar.
+*(혼자, 창밖으로 항구를 보며) 에스쿠트 세구르는 파로 델 수르 소유이고, 파로 델 수르는 엘 파로 그룹 소유다. 감시하고, 팔고, 돈을 받는 주인이 하나뿐이다.*
 
 **133. MARIO:** (solo) Y una jefa que no ha dicho «no fui yo».
 *(혼자) 그리고 "내가 아니야"라고 말하지 않은 상사.*
 
-**134. MARIO:** (solo) Tres copias, tres sitios. Una familia que come cocido sin saber lo cerca que pasa todo.
-*(혼자) 사본 세 개, 장소 세 곳. 모든 일이 얼마나 가까이서 벌어지는지 모른 채 코시도를 먹는 가족.*
+**134. MARIO:** (solo) Hay tres copias en tres sitios distintos, y una familia que come cocido sin saber lo cerca que pasa todo.
+*(혼자) 사본은 세 군데에 세 부가 있고, 가족은 모든 일이 얼마나 가까이서 벌어지는지 모른 채 코시도를 먹는다.*
 
 **135. DANI:** (mensaje) Los billetes marcados han aparecido en un bar de Badalona. Lo pagó un hombre con chaleco de Escut Segur.
 *(메시지) 표시된 지폐가 바달로나의 한 바에서 나왔어요. 에스쿠트 세구르 조끼를 입은 남자가 냈어요.*

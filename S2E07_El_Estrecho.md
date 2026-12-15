@@ -137,8 +137,8 @@
 **34. MARIO:** ¿Y todo ese equipaje?
 *저 짐은 다 뭔가요?*
 
-**35. MARINERO:** Cajas, sacos, televisores... Los que van y vienen cada semana.
-*상자, 자루, 텔레비전... 매주 오가는 분들 거예요.*
+**35. MARINERO:** Llevan cajas, sacos y televisores, y son los mismos que van y vienen cada semana.
+*상자, 자루, 텔레비전 같은 걸 싣고 가는데, 매주 오가는 같은 사람들이에요.*
 
 **36. MARIO:** Cada semana. Qué interesante.
 *매주라. 흥미롭군요.*
@@ -413,8 +413,8 @@
 **118. ADUANERO:** ¿Alguna maleta para abrir?
 *열어 볼 가방이 있나요?*
 
-**119. MARIO:** Solo esta. Ropa, un portátil y un catálogo.
-*이것뿐입니다. 옷, 노트북, 카탈로그요.*
+**119. MARIO:** Solo esta, y dentro solo llevo ropa, un portátil y un catálogo.
+*이것뿐이고, 안에는 옷과 노트북, 카탈로그만 들어 있습니다.*
 
 **120. ADUANERO:** ¿Un catálogo de qué?
 *무슨 카탈로그죠?*

@@ -95,8 +95,8 @@
 **23. DANI:** Si compra algo en cualquier tienda, lo veremos.
 *가게에서 뭘 사든 우리가 볼 수 있겠네요.*
 
-**24. MARIO:** Exacto. Tú serás el camionero. Casco, chaleco y cara de aburrido.
-*맞아. 너는 트럭 운전사 역이다. 헬멧, 조끼, 그리고 지루한 얼굴.*
+**24. MARIO:** Exacto. Tú serás el camionero: llevarás casco y chaleco, y pondrás cara de aburrido.
+*맞아. 너는 트럭 운전사 역할이야. 헬멧과 조끼를 착용하고 지루한 표정을 짓는 거지.*
 
 **25. DANI:** Eso me sale natural.
 *그건 자연스럽게 나와요.*
@@ -279,8 +279,8 @@
 **79. VENDEDOR:** Primero dime: ¿qué llevas en ese contenedor? Yo no pregunto por el contenido, pero me gusta saber con quién trabajo.
 *먼저 말해. 그 컨테이너에 뭘 싣고 있지? 내용물은 안 묻지만, 누구랑 일하는지는 알고 싶거든.*
 
-**80. MARIO:** Piezas. Plástico. Es lo que dice el papel.
-*부품. 플라스틱. 서류에 쓰인 대로.*
+**80. MARIO:** Llevo piezas de plástico, que es lo que dice el papel.
+*플라스틱 부품을 싣고 있어. 서류에 그렇게 적혀 있으니까.*
 
 **81. VENDEDOR:** (sonríe) Siempre es plástico. Todo el mundo vende plástico.
 *(웃는다) 늘 플라스틱이지. 다들 플라스틱을 판다니까.*

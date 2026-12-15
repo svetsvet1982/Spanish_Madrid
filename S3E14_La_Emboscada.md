@@ -24,8 +24,8 @@
 
 ## 장면 1 — 🕐 D-Day 05:45 · 마드리드 외곽, 컨벤션센터 지휘 차량 (금요일)
 
-**1. ESCUDERO:** Cinco y cuarenta y cinco. Silencio de radio hasta que yo diga lo contrario.
-*5시 45분입니다. 제가 달리 말할 때까지 무전은 침묵합니다.*
+**1. ESCUDERO:** Son las cinco y cuarenta y cinco. Silencio de radio hasta que yo diga lo contrario.
+*5시 45분이다. 내가 달리 말할 때까지 무전 침묵.*
 
 **2. MARIO:** Pasamos la noche en vela y todavía no ha llegado la ficha del hostal de Toledo.
 *밤을 새웠는데 톨레도 호스텔 기록은 아직 안 왔습니다.*
@@ -45,8 +45,8 @@
 **7. DANI:** Entendido. Las unidades de las rampas están en posición desde las cinco y media.
 *알겠습니다. 경사로 조는 5시 반부터 위치에 있습니다.*
 
-**8. ESCUDERO:** Bien. Los indicativos son estos: Alfa, el garaje; Bravo, el vestíbulo; Charlie, la cocina.
-*좋아요. 호출부호는 이렇습니다. 알파는 주차장, 브라보는 로비, 찰리는 주방.*
+**8. ESCUDERO:** Bien. Los indicativos serán estos: Alfa es el garaje, Bravo es el vestíbulo y Charlie es la cocina.
+*좋아. 호출부호는 이렇게 한다. 알파는 차고, 브라보는 로비, 찰리는 주방이다.*
 
 **9. MARIO:** Yo soy Bravo. Dani, tú eres Alfa.
 *저는 브라보입니다. 다니, 너는 알파야.*
@@ -167,14 +167,14 @@
 **43. ESCUDERO:** Centro a todas las unidades. Informen. Cambio.
 *중앙이 전 부대에 알린다. 보고하라. 이상.*
 
-**44. DANI:** Alfa, garaje: sin novedad. Los dos accesos cerrados y vigilados.
-*알파, 주차장 이상 없음. 출입로 두 곳 모두 폐쇄 및 감시 중.*
+**44. DANI:** Aquí Alfa, en el garaje: sin novedad. Los dos accesos están cerrados y vigilados.
+*여기는 알파, 차고. 이상 없습니다. 두 출입구는 닫혀 있고 감시 중입니다.*
 
 **45. MARIO:** Bravo, vestíbulo: ★sin novedad. Las cámaras funcionan, y las puertas también.
 *브라보, 로비 이상 없음. 카메라도 문도 정상 작동합니다.*
 
-**46. MORENO:** Charlie, cocina: sin novedad. Los camareros ya están dentro. Veintiocho nombres, veintiocho caras.
-*찰리, 주방 이상 없음. 종업원들은 이미 안에 있습니다. 스물여덟 명, 스물여덟 얼굴.*
+**46. MORENO:** Aquí Charlie, en la cocina: sin novedad. Los camareros ya están dentro y hemos comprobado a los veintiocho, nombre por nombre y cara por cara.
+*여기는 찰리, 주방. 이상 없습니다. 웨이터들이 이미 안에 있고, 스물여덟 명 모두 이름과 얼굴을 하나하나 확인했습니다.*
 
 **47. ESCUDERO:** ¿Veintiocho caras? El suplente ya no es un suplente.
 *스물여덟 얼굴이요? 대체 인원이 이제 대체가 아니군요.*
@@ -243,8 +243,8 @@
 **67. MARIO:** Bravo a todos: ★falsa alarma. Es una violonchelista con acreditación.
 *브라보가 전원에게. 오경보입니다. 출입증을 가진 첼리스트입니다.*
 
-**68. ESCUDERO:** Recibido. Anótalo en el registro: nueve y veinte, violonchelo, falsa alarma.
-*수신했습니다. 기록에 적으세요. 9시 20분, 첼로, 오경보.*
+**68. ESCUDERO:** Recibido. Anótalo en el registro: a las nueve y veinte hubo una falsa alarma por un violonchelo.
+*수신. 기록에 적어 둬. 9시 20분에 첼로 때문에 오경보가 있었다고.*
 
 **69. DANI:** Anotado. Mi corazón ha hecho doble turno.
 *적었습니다. 제 심장이 야근했네요.*
@@ -259,14 +259,14 @@
 **71. NADIR:** Bonjour, Mario. Aquí estoy, con catorce personas y una maleta de nervios.
 *봉주르, 마리오. 저 왔습니다. 열네 명과 긴장이 든 가방 하나를 데리고.*
 
-**72. MARIO:** Bienvenido, Nadir. Todo está listo: sala, puertas y horario.
-*환영합니다, 나디르. 홀도 문도 시간표도 모두 준비됐습니다.*
+**72. MARIO:** Bienvenido, Nadir. Todo está listo: la sala, las puertas y el horario ya están preparados.
+*어서 오세요, 나디르. 모든 준비가 끝났어요. 홀도, 출입문도, 일정도 다 준비됐습니다.*
 
 **73. NADIR:** Veo vigilancia por todas partes, pero casi no se nota. Bravo.
 *사방에 경계가 있는데 거의 티가 안 나는군요. 훌륭합니다.*
 
-**74. MARIO:** Es la idea. Aquí tiene el itinerario: entrada, pasillo, sala, firma.
-*그게 목적이죠. 여기 동선입니다. 입구, 복도, 홀, 서명.*
+**74. MARIO:** Es la idea. Aquí tiene el itinerario: primero la entrada, luego el pasillo, después la sala y por último la firma.
+*그게 목적이죠. 이동 경로는 이렇습니다. 먼저 입구, 그다음 복도, 홀, 마지막으로 서명입니다.*
 
 **75. NADIR:** Perfecto. ¿Y el ministro español?
 *좋습니다. 스페인 장관은요?*
@@ -329,8 +329,8 @@
 **93. ESCUDERO:** El ascensor sube. Diez cincuenta y cuatro. Ya está en el piso.
 *엘리베이터가 올라갑니다. 10시 54분. 이제 층에 도착했습니다.*
 
-**94. MORENO:** Escalera: sin novedad. Ascensor: sin novedad.
-*계단 이상 없음. 엘리베이터 이상 없음.*
+**94. MORENO:** En la escalera no hay novedad, y en el ascensor tampoco.
+*계단은 이상 없고, 엘리베이터도 이상 없습니다.*
 
 **95. MARIO:** El ministro entra en la sala a las diez y cincuenta y siete.
 *장관이 10시 57분에 홀로 들어갑니다.*
@@ -357,8 +357,8 @@
 **101. DANI:** ¿Y ya está? ¿Sin ningún problema?
 *그걸로 끝인가요? 아무 문제 없이요?*
 
-**102. ESCUDERO:** Todavía no. Quedan las fotos y la salida. Once y diez, once y cuarenta.
-*아직 아닙니다. 사진과 퇴장이 남았습니다. 11시 10분, 11시 40분.*
+**102. ESCUDERO:** Todavía no. Quedan las fotos a las once y diez y la salida a las once y cuarenta.
+*아직 아니야. 11시 10분에 사진 촬영, 11시 40분에 퇴장이 남았어.*
 
 **103. MORENO:** Charlie: ahora entran los camareros con el cóctel. Sin novedad.
 *찰리, 이제 종업원들이 칵테일을 들고 입장합니다. 이상 없음.*
@@ -372,8 +372,8 @@
 **106. MARIO:** Nadie sospechoso. Veo ministros, intérpretes y fotógrafos. Y mucha corbata.
 *수상한 사람이 없습니다. 장관들, 통역사들, 사진기자들만 보입니다. 넥타이도 많고요.*
 
-**107. DANI:** Once y diez. Foto de familia.
-*11시 10분. 단체 사진.*
+**107. DANI:** Son las once y diez: empieza la foto de familia.
+*11시 10분입니다. 단체 사진 촬영이 시작됩니다.*
 
 **108. ESCUDERO:** Una foto con quince personas sonriendo y sesenta que no pestañean. Eso es esta mañana.
 *열다섯 명은 웃고 예순 명은 눈도 깜빡이지 않는 사진. 오늘 아침이 그렇습니다.*
@@ -384,8 +384,8 @@
 **110. ESCUDERO:** Es lo mejor que le puede pasar.
 *그게 그에게 일어날 수 있는 가장 좋은 일입니다.*
 
-**111. DANI:** Once y veinte. Todo igual. ¿Y si no viene?
-*11시 20분. 변화 없음. 안 오면요?*
+**111. DANI:** Son las once y veinte y todo sigue igual. ¿Y si no viene?
+*11시 20분인데 모든 게 그대로예요. 안 오면 어쩌죠?*
 
 **112. ESCUDERO:** Si no viene, es que ha cambiado de plan. Y eso me preocupa más que si viene.
 *안 온다면 계획을 바꿨다는 뜻입니다. 그게 오는 것보다 더 걱정스럽습니다.*
@@ -394,8 +394,8 @@
 
 ## 장면 9 — 🕐 D-Day 11:45 · 컨벤션센터 지휘 차량
 
-**113. ESCUDERO:** Once y cuarenta. La delegación sale. El ministro, también. Todo ha acabado.
-*11시 40분. 대표단이 나갑니다. 장관도요. 모든 게 끝났습니다.*
+**113. ESCUDERO:** Son las once y cuarenta. La delegación sale y el ministro también. Todo ha acabado.
+*11시 40분이다. 대표단이 나가고 장관도 나간다. 모든 게 끝났다.*
 
 **114. DANI:** ¿No ha venido nadie? ¿Nadie en absoluto?
 *아무도 안 왔나요? 정말 아무도요?*

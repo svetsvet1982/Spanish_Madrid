@@ -76,8 +76,8 @@
 **16. MARIO:** (solo) Aterrizamos con veinte minutos de retraso. A las 21:35 hora local, el vuelo ya estaba en tierra.
 *(혼잣말) 이십 분 늦게 착륙했다. 21시 35분 현지 시각이면 비행기는 이미 땅에 있었다.*
 
-**17. MARIO:** (solo) Doce horas antes estaba en Argel. Ahora Tánger. Lo mejor de este oficio es el catálogo de aeropuertos.
-*(혼잣말) 열두 시간 전엔 알제였다. 지금은 탕헤르. 이 직업의 최고 장점은 공항 목록이다.*
+**17. MARIO:** (solo) Hace doce horas estaba en Argel y ahora estoy en Tánger. Lo mejor de este oficio es el catálogo de aeropuertos.
+*(혼잣말) 열두 시간 전에는 알제에 있었는데 지금은 탕헤르다. 이 직업의 장점은 공항 카탈로그다.*
 
 **18. MARIO:** (solo) Hoy me toca llevar mi propio pasaporte, y no el de nadie más.
 *(혼잣말) 오늘은 남의 것이 아니라 내 여권을 들고 다닌다.*
@@ -103,8 +103,8 @@
 **23. MARIO:** ¿Y cuánto cuesta el ★trayecto?
 *그럼 요금은 얼마죠?*
 
-**24. TAXISTA:** Con taxímetro, unos doscientos cincuenta dírhams. Sin taxímetro, trescientos y amigos.
-*미터기로는 이백오십 디르함쯤이요. 미터기 없이는 삼백에 친구 하죠.*
+**24. TAXISTA:** Con taxímetro son unos doscientos cincuenta dírhams, y sin taxímetro, trescientos y amigos.
+*미터기를 켜면 250디르함쯤 되고, 미터기 없이 가면 300에 친구가 되는 거죠.*
 
 **25. MARIO:** Con taxímetro, por favor. Yo soy amigo de los recibos.
 *미터기로 부탁합니다. 저는 영수증의 친구예요.*
@@ -151,8 +151,8 @@
 **37. MARIO:** Sí, a nombre de Ibáñez, una noche. Quiero ★la llave de la habitación y un sitio para ★dejar el equipaje.
 *네, 이바녜스 이름으로 하루요. 방 열쇠와 짐을 둘 곳을 부탁합니다.*
 
-**38. RECEPCIONISTA:** Habitación 312. Tercer piso, con vistas al puerto. El ascensor está a la izquierda.
-*312호입니다. 삼층, 항구 전망이에요. 엘리베이터는 왼쪽에 있어요.*
+**38. RECEPCIONISTA:** Le toca la habitación 312, en el tercer piso, con vistas al puerto. El ascensor está a la izquierda.
+*312호입니다. 3층이고 항구가 보여요. 엘리베이터는 왼쪽에 있습니다.*
 
 **39. MARIO:** ¿El café del primer piso sigue abierto?
 *이층 카페는 아직 열려 있나요?*
@@ -217,8 +217,8 @@
 **57. CAMARERO:** Anotado. Si me necesita, estoy detrás de esa columna.
 *적어 뒀습니다. 필요하시면 저 기둥 뒤에 있어요.*
 
-**58. MARIO:** (solo) Las once menos dos. Karim tiene fama de llegar justo, ni antes ni después.
-*(혼잣말) 열한 시 이 분 전. 카림은 딱 맞춰 오기로 유명하다. 일찍도 늦게도 아니게.*
+**58. MARIO:** (solo) Son las once menos dos. Karim tiene fama de llegar justo, ni antes ni después.
+*(혼잣말) 열한 시 이 분 전이다. 카림은 딱 맞춰 오기로 유명하다. 일찍도 늦게도 아니다.*
 
 **59. KARIM:** Buenas noches, amigo Ibáñez. Las once en punto. Se lo dije al camarero.
 *안녕하세요, 이바녜스 씨. 열한 시 정각입니다. 종업원에게도 말해 뒀지요.*
@@ -251,8 +251,8 @@
 **67. KARIM:** Nunca lo dijo. Pidió una cosa sencilla: ★hacer de intermediario en un envío.
 *말한 적 없어요. 단순한 걸 부탁했죠. 한 건의 발송에서 중개인 역할을 해 달라는.*
 
-**68. MARIO:** ¿Cómo era? Altura, edad, voz.
-*어떻게 생겼죠? 키, 나이, 목소리.*
+**68. MARIO:** ¿Cómo era? Dígame su altura aproximada, su edad y cómo era su voz.
+*어떻게 생겼던가요? 대략적인 키와 나이, 목소리가 어땠는지 말해 주세요.*
 
 **69. KARIM:** Cuarenta y tantos, medio mundo en la cara. Hablaba español sin acento, pero escribía con letra de otro idioma.
 *사십 대 어디쯤, 여러 곳을 겪은 얼굴이었어요. 억양 없는 스페인어를 했지만 글씨는 다른 언어 같았죠.*
@@ -388,8 +388,8 @@
 **110. KARIM:** Entregado el doce, a las 17:30. Dos días después de que el paquete cruzara el estrecho.
 *12일 17시 30분에 배달됐어요. 소포가 해협을 건넌 지 이틀 뒤에요.*
 
-**111. MARIO:** Doce de julio, 17:30... una hora y trece minutos después de que López Hidalgo pasara el control del aeropuerto.
-*7월 12일 17시 30분... 로페스 이달고가 공항 심사를 통과한 지 한 시간 십삼 분 뒤네요.*
+**111. MARIO:** Entregaron el paquete el doce de julio a las 17:30, una hora y trece minutos después de que López Hidalgo pasara el control del aeropuerto.
+*7월 12일 17:30에 소포를 전달했군요. 로페스 이달고가 공항 검색대를 통과하고 한 시간 십삼 분 뒤입니다.*
 
 **112. KARIM:** Yo no sé nada de pasajeros ni de aeropuertos. Yo muevo cajas.
 *저는 승객도 공항도 몰라요. 상자를 옮길 뿐입니다.*
@@ -407,8 +407,8 @@
 **115. MARIO:** ¿Ese chico tiene nombre?
 *그 청년은 이름이 있나요?*
 
-**116. KARIM:** Bilal. Veinte años. Ya está en otro trabajo y no querrá hablar.
-*빌랄. 스무 살. 이미 다른 일을 하고 있고 말하고 싶지 않을 거예요.*
+**116. KARIM:** Se llama Bilal y tiene veinte años. Ya está en otro trabajo y no querrá hablar.
+*이름은 빌랄이고 스무 살이에요. 지금은 다른 일을 하고 있어서 말하려 하지 않을 거예요.*
 
 **117. MARIO:** Si lo necesito, ¿cómo lo encuentro?
 *필요하면 어떻게 찾죠?*
@@ -447,8 +447,8 @@
 
 ## 장면 10 — 🕐 D-5 23:58 · 아틀라스 호텔, 312호
 
-**128. MARIO:** (teléfono) Dani, apunta: Calle del Cantueso 14, 3.º B. Destinataria, Elena Ruiz.
-*(전화) 다니, 적어. 칸투에소 거리 14번지, 3층 B호. 수취인 엘레나 루이스.*
+**128. MARIO:** (teléfono) Dani, apunta la dirección: es la calle del Cantueso, número 14, 3.º B, y la destinataria es Elena Ruiz.
+*(전화) 다니, 주소를 적어. 칸투에소 거리 14번지 3층 B호이고, 수취인은 엘레나 루이스야.*
 
 **129. DANI:** Lo tengo. A las ocho abro el registro de alquileres de esa zona.
 *받았어요. 여덟 시에 그 지역 임대 기록을 열게요.*
@@ -477,8 +477,8 @@
 **137. RAMÓN:** Vuelva en el primer vuelo. El plazo ya no es de días, es de horas.
 *첫 비행기로 돌아와. 이제 기한은 날이 아니라 시간 단위야.*
 
-**138. MARIO:** (solo) Cinco días. Ciento veinte horas. Una dirección y una firma.
-*(혼잣말) 닷새. 백이십 시간. 주소 하나와 서명 하나.*
+**138. MARIO:** (solo) Me quedan cinco días, o sea, ciento veinte horas, y solo tengo una dirección y una firma.
+*(혼잣말) 닷새, 그러니까 백이십 시간이 남았는데 내게는 주소 하나와 서명 하나뿐이다.*
 
 **139. MARIO:** (solo) Hay un paquete cerrado en una casa de las afueras. Y un hombre que ya la conoce.
 *(혼잣말) 외곽의 집에 봉인된 소포가 있다. 그리고 그 집을 이미 아는 남자가 있다.*

@@ -31,8 +31,8 @@
 **3. AGENTE:** ¿Cuántos días se queda?
 *며칠 머무십니까?*
 
-**4. MARIO:** Tres días. Vuelo de regreso el sábado.
-*사흘입니다. 토요일에 돌아가는 비행기입니다.*
+**4. MARIO:** Me quedo tres días, y tengo el vuelo de regreso el sábado.
+*사흘 머물고, 귀국 항공편은 토요일입니다.*
 
 **5. AGENTE:** Muy bien. Que le vaya bien, señor Ibáñez.
 *좋습니다. 즐거운 시간 보내세요, 이바녜스 씨.*
@@ -101,8 +101,8 @@
 **25. MARIO:** Dice bien. ¿Cuánto cuesta el trayecto hasta Hydra?
 *맞는 말이네요. 이드라까지 요금이 얼마입니까?*
 
-**26. TAXISTA:** Mil doscientos dinares. Con el camino largo, mil quinientos.
-*1,200디나르입니다. 돌아가니까 1,500이고요.*
+**26. TAXISTA:** El trayecto cuesta mil doscientos dinares, pero si va por el camino largo son mil quinientos.
+*가는 데 1,200디나르인데, 먼 길로 가면 1,500디나르입니다.*
 
 **27. NADIR:** Mil doscientos, como dijimos al subir. Mi amigo es extranjero, pero yo no.
 *1,200입니다. 탈 때 말한 대로요. 제 친구는 외국인이지만 저는 아니에요.*
@@ -245,8 +245,8 @@
 **69. MARIO:** Entonces ¿qué puedes enseñarme?
 *그럼 뭘 보여 줄 수 있어?*
 
-**70. NADIR:** Fechas, horas, números de caja. Nada de nombres. Es como un mapa sin los nombres de las calles.
-*날짜, 시각, 금고 번호. 이름은 없어. 거리 이름이 없는 지도 같은 거지.*
+**70. NADIR:** Puedo enseñarte fechas, horas y números de caja, pero ningún nombre. Es como un mapa sin los nombres de las calles.
+*날짜, 시간, 금고 번호는 보여줄 수 있어. 하지만 이름은 하나도 안 돼. 거리 이름 없는 지도 같지.*
 
 **71. MARIO:** Un mapa sin calles sirve para saber dónde está el río.
 *거리 이름이 없는 지도도 강이 어디 있는지는 알려 주지.*
@@ -438,11 +438,11 @@
 **128. MARIO:** Mi jefe dice que cada papel tiene que tener otro papel que lo explique.
 *제 상사는 모든 서류에는 그걸 설명하는 다른 서류가 있어야 한다고 합니다.*
 
-**129. RECEPCIONISTA:** Aquí tiene. Hora de recepción: 21:58. Que descanse.
-*여기 있습니다. 접수 시각 21시 58분입니다. 푹 쉬십시오.*
+**129. RECEPCIONISTA:** Aquí tiene. Anoto la hora de recepción: las 21:58. Que descanse.
+*여기 있습니다. 접수 시각은 21:58로 적었습니다. 편히 쉬세요.*
 
-**130. MARIO:** (solo) Una hoja con un número: 4-1-9. Y una frase: «mañana, a las diez, por la puerta de atrás».
-*(혼잣말) 숫자 하나가 적힌 종이. 4-1-9. 그리고 문장 하나. "내일 열 시, 뒷문으로."*
+**130. MARIO:** (solo) Dentro hay una hoja con un número, el 4-1-9, y una frase: «mañana, a las diez, por la puerta de atrás».
+*(혼잣말) 안에는 숫자 4-1-9가 적힌 종이와 한 문장이 있다. «내일 열 시, 뒷문으로».*
 
 **131. MARIO:** (solo) Nadir dijo que no estaría cerca. Entonces, ¿quién me cita por la puerta de atrás?
 *(혼잣말) 나디르는 근처에 없겠다고 했다. 그럼 누가 나를 뒷문으로 부르는 거지?*

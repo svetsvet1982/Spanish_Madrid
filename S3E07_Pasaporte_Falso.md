@@ -70,8 +70,8 @@
 **15. RAMÓN:** (teléfono) Ibáñez, ¿novedades? Quiero números, no sensaciones.
 *(전화) 이바녜스, 새로운 건? 느낌이 아니라 숫자를 원해.*
 
-**16. MARIO:** Una copia de pasaporte, dos fechas y un perito a las nueve, jefe.
-*여권 사본 한 장, 날짜 두 개, 아홉 시에 감정관 한 명입니다, 팀장님.*
+**16. MARIO:** Tengo una copia de pasaporte y dos fechas, y a las nueve veré a un perito, jefe.
+*여권 사본 한 장과 날짜 두 개가 있고, 아홉 시에 감정사를 만납니다, 팀장님.*
 
 **17. RAMÓN:** Bien. A las diez me llamas y me dices qué cuadra y qué no.
 *좋아. 열 시에 전화해서 뭐가 맞고 뭐가 안 맞는지 말해.*
@@ -138,8 +138,8 @@
 **35. MARIO:** Ese es el ★sello de entrada de Argelia, ¿no?
 *이게 알제리의 입국 도장이죠?*
 
-**36. FARID:** Sí. Entrada: seis de julio. Y este otro es la salida: diez de julio.
-*네. 입국 7월 6일. 그리고 이쪽은 출국 7월 10일입니다.*
+**36. FARID:** Sí. Entró en el país el seis de julio y este otro sello marca su salida el diez de julio.
+*네. 7월 6일에 입국했고, 이 다른 도장은 7월 10일에 출국했다는 표시입니다.*
 
 **37. MARIO:** Cuatro días en Argel. Eso encaja con la historia de Tarik.
 *알제에 나흘. 타리크의 이야기와 맞네요.*
@@ -257,8 +257,8 @@
 **72. SALMA:** Se la muestro, pero no se la regalo. Ni una foto, solo ★apuntar.
 *보여는 드리지만 드리진 않아요. 사진은 안 되고, 메모만 하세요.*
 
-**73. MARIO:** Me vale. Primer cambio, el seis de julio. Último cambio, el... doce de julio.
-*충분해요. 첫 환전 7월 6일. 마지막 환전은... 7월 12일.*
+**73. MARIO:** Me vale. Su primer cambio fue el seis de julio y el último, el... doce de julio.
+*충분합니다. 첫 환전은 7월 6일이고 마지막 환전은... 7월 12일이군요.*
 
 **74. SALMA:** Y le di el ★cambio en dinares porque no tenía suelto. Me acuerdo del día porque llovió.
 *잔돈이 없어서 거스름돈을 디나르로 줬어요. 비가 와서 그날을 기억해요.*
@@ -434,14 +434,14 @@
 **125. RAMÓN:** Hágame un resumen en cinco frases. Sin adjetivos.
 *다섯 문장으로 요약해. 형용사 없이.*
 
-**126. MARIO:** Uno: el pasaporte tiene un número de control dudoso. Dos: el sello de salida es del diez.
-*하나, 여권의 확인용 숫자가 의심스럽습니다. 둘, 출국 도장은 10일자입니다.*
+**126. MARIO:** Primero, el pasaporte tiene un número de control dudoso. Segundo, el sello de salida es del diez.
+*첫째, 여권의 검증 번호가 의심스럽습니다. 둘째, 출국 도장은 10일자입니다.*
 
-**127. MARIO:** Tres: la casa de cambio lo registra el doce. Cuatro: el broker admite dos pasaportes.
-*셋, 환전소는 12일로 기록했습니다. 넷, 브로커가 여권이 둘이었다고 인정했습니다.*
+**127. MARIO:** Tercero, la casa de cambio lo registra el doce. Cuarto, el broker admite que hizo dos pasaportes.
+*셋째, 환전소는 12일에 그를 기록했습니다. 넷째, 브로커는 여권을 두 개 만들었다고 인정했습니다.*
 
-**128. MARIO:** Cinco: mañana a las seis y media tendré los registros de salida de tres días.
-*다섯, 내일 여섯 시 반에 사흘간의 출국 기록을 받습니다.*
+**128. MARIO:** Y quinto, mañana a las seis y media tendré los registros de salida de tres días.
+*그리고 다섯째, 내일 여섯 시 반에 사흘치 출국 기록을 받게 됩니다.*
 
 **129. RAMÓN:** No está mal. Una cosa: ¿cree que el segundo hombre ya está en España?
 *나쁘지 않군. 하나 묻지. 두 번째 남자가 이미 스페인에 있다고 보나?*
@@ -471,8 +471,8 @@
 
 ## 장면 10 — 🕐 D-6 22:30 · 알제, 호텔 객실
 
-**137. MARIO:** (solo) Pongo las dos fotocopias una al lado de otra. Diez de julio... doce de julio.
-*(혼잣말) 사본 두 장을 나란히 놓는다. 7월 10일... 7월 12일.*
+**137. MARIO:** (solo) Pongo las dos fotocopias una al lado de otra: el sello dice diez de julio y el libro de Salma dice doce de julio.
+*(혼잣말) 두 복사본을 나란히 놓는다. 도장은 7월 10일이라 하고 살마의 장부는 7월 12일이라 한다.*
 
 **138. MARIO:** (solo) Si el sello fuera honesto, el hombre que pagó el doce no estaría en ningún vuelo del diez.
 *(혼잣말) 도장이 정직하다면 12일에 돈을 낸 남자는 10일의 어떤 비행기에도 없어야 한다.*

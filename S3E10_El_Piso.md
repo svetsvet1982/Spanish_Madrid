@@ -76,8 +76,8 @@
 **17. MARIO:** Vengo de Tánger con una dirección. Calle del Olivar, número catorce, tercero C.
 *탕헤르에서 주소 하나를 가져왔습니다. 올리바르 거리 14번지, 3층 C호입니다.*
 
-**18. DANI:** Fuente del Pinar. Veintiocho kilómetros al noreste, un barrio de bloques nuevos.
-*푸엔테 델 피나르요. 북동쪽으로 28킬로미터, 새 아파트 단지입니다.*
+**18. DANI:** Se llama Fuente del Pinar y está a veintiocho kilómetros al noreste: es un barrio de bloques nuevos.
+*푸엔테 델 피나르이고, 북동쪽으로 28킬로미터 떨어진 새 아파트 단지예요.*
 
 **19. RAMÓN:** ¿Quién vive allí?
 *거기 누가 삽니까?*
@@ -88,11 +88,11 @@
 **21. RAMÓN:** Un piso vacío no es una prueba. Es una pregunta.
 *빈집은 증거가 아니라 질문일 뿐이야.*
 
-**22. DANI:** Pregunta número uno: ¿quién lo alquila? Número dos: ¿desde cuándo?
-*첫 번째 질문, 누가 빌렸나? 두 번째, 언제부터인가?*
+**22. DANI:** Primero tenemos que averiguar quién lo alquila, y segundo, desde cuándo.
+*첫째로 누가 임대하는지, 둘째로 언제부터인지 알아내야 합니다.*
 
-**23. RAMÓN:** Y número tres: ¿con qué papeles? Empezad por el registro de fianzas.
-*세 번째, 무슨 서류로? 보증금 등록부부터 시작해라.*
+**23. RAMÓN:** Y tercero, con qué papeles lo hizo. Empezad por el registro de fianzas.
+*셋째로 어떤 서류로 했는지도요. 보증금 등록부부터 시작하세요.*
 
 **24. MARIO:** En este país, quien alquila una casa deja la fianza en un registro. Y ese registro guarda la fecha.
 *이 나라에서는 집을 빌리면 보증금을 등록부에 맡깁니다. 그리고 그 등록부에 날짜가 남죠.*
@@ -124,8 +124,8 @@
 
 > 🕵️ 첩보 기술: **임대 계약 추적** — 사람이 아니라 날짜를 쫓는다. 계약일, 보증금 예치일, 공과금 개통일이 한 줄로 이어지면 집의 주인 아닌 '사용 기간'이 드러난다.
 
-**32. DANI:** Aquí está. El registro de fianzas de la comunidad. Calle del Olivar, catorce, tercero C.
-*여기 있습니다. 지역 보증금 등록부요. 올리바르 거리 14번지 3층 C호입니다.*
+**32. DANI:** Aquí está el registro de fianzas de la comunidad. Corresponde a la calle del Olivar, número catorce, tercero C.
+*자치주 보증금 등록부가 여기 있습니다. 올리바르 거리 14번지 3층 C호에 해당합니다.*
 
 **33. MARIO:** ¿Qué fecha de depósito figura?
 *예치 날짜가 어떻게 되어 있나요?*
@@ -179,8 +179,8 @@
 **48. VALERIA:** ¿Cuál? Hago unos veinte al mes.
 *어느 건이죠? 한 달에 스무 건쯤 하는데요.*
 
-**49. MARIO:** Calle del Olivar, catorce, tercero C. Arrendatario, Damián Arocha.
-*올리바르 거리 14번지 3층 C호입니다. 임차인은 다미안 아로카.*
+**49. MARIO:** Buscamos información sobre un piso de la calle del Olivar, número catorce, tercero C, cuyo arrendatario es Damián Arocha.
+*올리바르 거리 14번지 3층 C호의 정보를 찾고 있어요. 임차인은 다미안 아로차입니다.*
 
 **50. VALERIA:** Ah, el señor Arocha. Educado, con gafas, hablaba poco. Pagó ★a tocateja.
 *아, 아로카 씨. 예의 바르고 안경 쓰고 말수가 적었어요. 현금으로 한 번에 냈죠.*
@@ -231,14 +231,14 @@
 
 ## 장면 5 — 🕐 D-4 12:40 · 푸엔테 델 피나르, 교외 식당 (월요일)
 
-**65. CAMARERO:** Menú del día: lentejas o ensalada, luego pollo o merluza. Postre, flan o fruta.
-*오늘의 메뉴는 렌틸콩이나 샐러드, 그다음 닭고기나 대구요리예요. 디저트는 플랑이나 과일입니다.*
+**65. CAMARERO:** El menú del día es lentejas o ensalada de primero, pollo o merluza de segundo, y de postre hay flan o fruta.
+*오늘의 메뉴는 첫 코스로 렌틸콩이나 샐러드, 두 번째로 닭고기나 대구, 후식으로 플란이나 과일이 있어요.*
 
-**66. DANI:** Lentejas y pollo. Y flan.
-*렌틸콩에 닭고기, 그리고 플랑이요.*
+**66. DANI:** Yo tomaré lentejas, pollo y, de postre, flan.
+*저는 렌틸콩과 닭고기를 먹고, 후식으로 플란을 먹을게요.*
 
-**67. MARIO:** Ensalada y merluza. ¿Qué tal está el vino de la casa?
-*샐러드와 대구요. 하우스 와인은 어떻습니까?*
+**67. MARIO:** Yo tomaré ensalada y merluza. ¿Qué tal está el vino de la casa?
+*나는 샐러드와 대구를 먹을게요. 하우스 와인은 어때요?*
 
 **68. CAMARERO:** ★Ni fu ni fa, pero es barato.
 *그저 그렇지만 싸요.*
@@ -280,8 +280,8 @@
 
 ## 장면 6 — 🕐 D-4 14:00 · 푸엔테 델 피나르, 올리바르 거리 14번지 (월요일)
 
-**80. MARIO:** El edificio tiene seis plantas y doce viviendas. Fachada blanca, ventanas cuadradas.
-*건물은 육 층에 열두 세대야. 흰 외벽에 네모난 창문.*
+**80. MARIO:** El edificio tiene seis plantas y doce viviendas, con una fachada blanca y ventanas cuadradas.
+*건물은 6층에 열두 세대이고, 외벽은 흰색에 창문은 네모납니다.*
 
 **81. DANI:** El tercero C da a la calle. Hay una persiana a medio bajar.
 *3층 C호는 길 쪽입니다. 블라인드가 반쯤 내려와 있어요.*
@@ -341,14 +341,14 @@
 **98. MARIO:** Dieciocho días después del contrato de alquiler. Siempre llega tarde la luz.
 *임대 계약보다 사흘 전... 아니, 미안, 십팔 일 뒤군.*
 
-**99. DANI:** El contrato de alquiler es del veintinueve de junio. El de la luz, diecisiete de julio. Hay dieciocho días.
-*임대 계약은 6월 29일, 전기는 7월 17일입니다. 십구 일 차이예요.*
+**99. DANI:** El contrato de alquiler es del veintinueve de junio y el de la luz se dio de alta el diecisiete de julio, así que hay dieciocho días de diferencia.
+*임대 계약은 6월 29일이고 전기 계약은 7월 17일에 개시됐으니 18일 차이가 납니다.*
 
 **100. MARIO:** Dieciocho. Luego dices que los números son aburridos. Lo importante: el titular es el mismo.
 *십구 일이야. 숫자가 지루하다더니. 중요한 건 명의자가 같다는 거지.*
 
-**101. DANI:** Titular, Damián Arocha. Pago de la primera factura, domiciliada en una cuenta que se abrió el quince de julio.
-*명의는 다미안 아로카입니다. 첫 청구서는 7월 15일에 개설된 계좌로 자동이체 돼 있어요.*
+**101. DANI:** El titular es Damián Arocha, y la primera factura se paga con domiciliación en una cuenta que se abrió el quince de julio.
+*명의자는 다미안 아로차이고, 첫 고지서는 7월 15일에 개설된 계좌로 자동이체됩니다.*
 
 **102. MARIO:** Una cuenta nueva solo para luz. Cada trámite lleva tres o cuatro días de paciencia.
 *전기 때문에 새 계좌를 만든 거군. 절차마다 사나흘의 인내가 들어가 있어.*
@@ -387,14 +387,14 @@
 **112. MARIO:** Léame las fechas, jefe.
 *날짜를 읽어 주십시오, 팀장님.*
 
-**113. RAMÓN:** Veinte de julio, visita a una refinería. Veintiuno, reunión con empresarios. Veintidós, cena oficial.
-*7월 20일 정유 시설 방문. 21일 기업인 회동. 22일 공식 만찬.*
+**113. RAMÓN:** El veinte de julio visita una refinería, el veintiuno se reúne con empresarios y el veintidós asiste a una cena oficial.
+*7월 20일에는 정유 공장을 방문하고, 21일에는 기업인들과 회의하고, 22일에는 공식 만찬에 참석합니다.*
 
-**114. DANI:** Veintitrés, entrevista de televisión. Veinticuatro, la firma.
-*23일 방송 인터뷰. 24일 서명식입니다.*
+**114. DANI:** El veintitrés da una entrevista de televisión y el veinticuatro es la firma.
+*23일에는 텔레비전 인터뷰가 있고 24일이 서명식입니다.*
 
-**115. RAMÓN:** Veinticinco, regreso a su circunscripción. Lunes a sábado. Cinco días de agenda pública.
-*25일 지역구 복귀. 월요일부터 토요일까지, 닷새간의 공개 일정이야.*
+**115. RAMÓN:** El veinticinco regresa a su circunscripción. En total son cinco días de agenda pública, de lunes a sábado.
+*25일에는 지역구로 돌아갑니다. 월요일부터 토요일까지, 공개 일정은 모두 닷새입니다.*
 
 **116. MARIO:** Contrato de alquiler: del veinte al veinticinco de julio. Coincide hasta el último día.
 *임대 계약은 7월 20일부터 25일까지입니다. 마지막 날까지 일치해요.*
@@ -430,8 +430,8 @@
 
 ## 장면 9 — 🕐 D-4 21:30 · 마드리드, 마리오의 집과 계단 (월요일)
 
-**126. MARIO:** (solo) Veinte, veintiuno, veintidós, veintitrés, veinticuatro. Cinco fechas, cinco huecos.
-*(혼잣말) 이십, 이십일, 이십이, 이십삼, 이십사. 날짜 다섯 개, 빈칸 다섯 개.*
+**126. MARIO:** (solo) Cuento las fechas del veinte al veinticuatro: son cinco fechas y cinco huecos en el contrato.
+*(혼잣말) 20일부터 24일까지 날짜를 센다. 날짜 다섯 개에 계약서의 빈칸 다섯 개다.*
 
 **127. MARIO:** Alguien ha leído la agenda pública del ministro y ha pedido una casa que dure exactamente lo mismo.
 *누가 장관의 공개 일정을 읽고 정확히 같은 기간의 집을 구했어.*
@@ -463,8 +463,8 @@
 **136. DANI:** (mensaje de voz) Mario, el perito confirma: dos firmas distintas imitando la misma mano. Hay dos personas.
 *(음성 메시지) 마리오, 감정사가 확인했어요. 같은 필체를 흉내 낸 서로 다른 서명 둘이에요. 사람이 둘이에요.*
 
-**137. MARIO:** Dos personas, un piso, cinco días. Mañana a las seis estaré enfrente.
-*사람 둘, 집 한 채, 닷새. 내일 여섯 시에 맞은편에 있겠다.*
+**137. MARIO:** Entonces son dos personas, un piso y cinco días. Mañana a las seis estaré enfrente.
+*그러니까 두 사람, 집 한 채, 닷새군요. 내일 여섯 시에 맞은편에 가 있겠습니다.*
 
 **138. MARIO:** (solo) Si Arévalo no es el único que tiene agenda, entonces ¿quién más tiene fecha en este calendario?
 *(혼잣말) 아레발로만 일정이 있는 게 아니라면, 이 달력에 날짜가 걸린 사람이 또 누구지?*

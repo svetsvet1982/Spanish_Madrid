@@ -442,8 +442,8 @@
 **129. DANI:** (mensaje) Mario, me acaban de pasar la copia del recibo 4-1-9. Lleva una hora y una firma.
 *(메시지) 마리오, 영수증 4-1-9 사본이 방금 왔어요. 시각 하나와 서명 하나가 있습니다.*
 
-**130. MARIO:** (solo) Hora de emisión: 17:05 del catorce de junio. La misma hora que la operación de Bab El Oued. Cuadra.
-*(혼잣말) 발행 시각 6월 14일 17시 05분. 밥 엘 우에드 거래와 같은 시각이다. 맞아떨어진다.*
+**130. MARIO:** (solo) La hora de emisión es las 17:05 del catorce de junio, la misma hora que la operación de Bab El Oued. Cuadra.
+*(혼잣말) 발급 시각은 6월 14일 17:05로, 밥 엘 우에드의 거래와 같은 시각이다. 맞아떨어진다.*
 
 **131. MARIO:** (solo) Pero la firma es la del cajero de la casa de cambio... y no la de Salma. ¿Quién firmó entonces?
 *(혼잣말) 그런데 서명은 환전소 직원 것이고... 살마의 것이 아니다. 그럼 누가 서명한 거지?*

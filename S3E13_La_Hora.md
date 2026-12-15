@@ -38,8 +38,8 @@
 **5. ESCUDERO:** Las siete y tres. Usamos el reloj de la sala. Un minuto de diferencia mañana puede ser un problema.
 *7시 3분입니다. 작전실 시계를 씁니다. 내일은 1분 차이가 문제가 될 수 있어요.*
 
-**6. MARIO:** Entendido. Reloj de la sala, hora oficial.
-*알겠습니다. 작전실 시계가 공식 시각입니다.*
+**6. MARIO:** Entendido: el reloj de la sala marca la hora oficial para todos.
+*알겠습니다. 상황실 시계가 모두에게 공식 시간입니다.*
 
 **7. ESCUDERO:** Segunda regla: nadie improvisa. Todo lo que pase mañana tiene que estar en este papel, ★al minuto.
 *둘째 규칙입니다. 아무도 즉흥으로 하지 않습니다. 내일 일어날 모든 일은 이 종이에 분 단위로 적혀 있어야 합니다.*
@@ -120,20 +120,20 @@
 **29. ESCUDERO:** Os reparto la tabla definitiva. Leedla ahora, línea por línea.
 *확정 표를 나눠 줍니다. 지금 한 줄 한 줄 읽으세요.*
 
-**30. DANI:** Seis y cero cero: primeros relevos en rampas. Seis y media: revisión de la cocina.
-*6시 00분 경사로 첫 교대. 6시 반 주방 점검.*
+**30. DANI:** La tabla dice que a las seis en punto hacen los primeros relevos en las rampas y que a las seis y media se revisa la cocina.
+*표에는 6시 정각에 램프 첫 교대가 있고, 6시 반에 주방을 점검한다고 되어 있어요.*
 
-**31. MARIO:** Siete y diez: llegada de los camareros. Ocho: llegada del equipo de sonido.
-*7시 10분 종업원 도착. 8시 음향팀 도착.*
+**31. MARIO:** A las siete y diez llegan los camareros y a las ocho llega el equipo de sonido.
+*7시 10분에 웨이터들이 도착하고 8시에 음향팀이 도착해.*
 
-**32. ESCUDERO:** Nueve y media: comprobación de acreditaciones. Diez y cuarto: delegación argelina por el norte.
-*9시 반 출입증 확인. 10시 15분 알제리 대표단 북문.*
+**32. ESCUDERO:** A las nueve y media comprobamos las acreditaciones y a las diez y cuarto llega la delegación argelina por el norte.
+*9시 반에 출입증을 확인하고, 10시 15분에 알제리 대표단이 북문으로 들어온다.*
 
-**33. MARIO:** Diez y cuarenta: delegación española. Diez y cincuenta: ministro por el garaje.
-*10시 40분 스페인 대표단. 10시 50분 장관 주차장 도착.*
+**33. MARIO:** A las diez y cuarenta entra la delegación española y a las diez y cincuenta, el ministro por el garaje.
+*10시 40분에 스페인 대표단이 들어오고, 10시 50분에 장관이 차고로 들어옵니다.*
 
-**34. DANI:** Once en punto: firma. Once y diez: fotos de familia. Once y cuarenta: salida.
-*11시 정각 서명. 11시 10분 단체 사진. 11시 40분 퇴장.*
+**34. DANI:** A las once en punto es la firma, a las once y diez son las fotos de familia y a las once y cuarenta es la salida.
+*11시 정각이 서명이고, 11시 10분이 단체 사진, 11시 40분이 퇴장입니다.*
 
 **35. ESCUDERO:** Ahora lo importante: no hay ninguna hora vacía. Todo minuto tiene un responsable.
 *이제 중요한 점입니다. 비어 있는 시각은 없습니다. 모든 분마다 책임자가 있어요.*
@@ -178,8 +178,8 @@
 **47. NADIR:** El avión sale de Argel hoy a las diecisiete cuarenta y llega a Barajas a las veinte y diez, hora de Madrid.
 *비행기는 오늘 17시 40분에 알제를 떠나 마드리드 시각으로 20시 10분에 바라하스에 도착합니다.*
 
-**48. MARIO:** Veinte y diez. ¿Cuántas personas viajan?
-*20시 10분이군요. 몇 명이 옵니까?*
+**48. MARIO:** Entonces aterriza a las veinte y diez. ¿Cuántas personas viajan?
+*그럼 20시 10분에 착륙하는군요. 몇 명이 옵니까?*
 
 **49. NADIR:** Catorce, contando conmigo. Yo no sabía que iba a ir, pero mi jefe cambió de idea esta mañana.
 *저를 포함해 열네 명입니다. 제가 갈 줄은 몰랐는데, 상관이 오늘 아침에 마음을 바꿨어요.*
@@ -218,8 +218,8 @@
 **59. DANI:** Qué serio estás hoy. ¿Has dormido?
 *오늘 되게 진지하네요. 잤어요?*
 
-**60. MARIO:** Tres horas. Pero no es por el trabajo. Es el número que me da vueltas: veintiocho horas.
-*세 시간요. 일 때문만은 아니에요. 머릿속에서 도는 숫자가 있어서요. 스물여덟 시간.*
+**60. MARIO:** He dormido tres horas, pero no es por el trabajo. Es el número que me da vueltas en la cabeza: las veintiocho horas.
+*세 시간 잤어. 그런데 일 때문이 아니야. 머릿속에서 맴도는 숫자 때문이지. 스물여덟 시간.*
 
 **61. DANI:** Ahora son veintiuna y media. Y mañana a esta hora ya sabremos si hemos acertado.
 *이제 스물한 시간 반이에요. 그리고 내일 이 시간이면 우리가 맞았는지 알게 되겠죠.*
@@ -230,8 +230,8 @@
 **63. MARIO:** Gracias. Oye, Dani, ¿quién va a ser el ★turno de relevo en la rampa sur?
 *고마워요. 저기, 다니, 남쪽 경사로 교대조는 누구예요?*
 
-**64. DANI:** Pérez y Arribas. Entran a las diez, cuando salen los primeros.
-*페레스와 아리바스요. 첫 조가 나가는 10시에 들어갑니다.*
+**64. DANI:** Pérez y Arribas son los del relevo, y entran a las diez, cuando salen los primeros.
+*페레스와 아리바스가 교대조이고, 첫 조가 나가는 열 시에 들어와요.*
 
 **65. MARIO:** Pérez lleva tres noches sin dormir. Mejor ponemos a otro.
 *페레스는 사흘째 못 잤어요. 다른 사람으로 바꿉시다.*
@@ -261,8 +261,8 @@
 **72. ESCUDERO:** Bien. ¿Y cuánto ★margen de maniobra tenemos en cada punto?
 *좋습니다. 각 지점에서 우리가 쓸 수 있는 여유는 얼마나 됩니까?*
 
-**73. MARIO:** En el garaje, cuatro minutos. En el vestíbulo, seis. En la sala principal, casi ninguno.
-*주차장에서는 4분, 로비에서는 6분입니다. 대강당에서는 거의 없습니다.*
+**73. MARIO:** En el garaje tenemos cuatro minutos de margen, en el vestíbulo tenemos seis y en la sala principal casi no tenemos ninguno.
+*차고에서는 4분, 로비에서는 6분의 여유가 있고, 주 회의실에서는 거의 없습니다.*
 
 **74. ESCUDERO:** Entonces el Chacal, si viene, intentará el garaje o el vestíbulo. Nunca la sala.
 *그러면 엘 차칼이 온다면 주차장이나 로비를 노릴 겁니다. 대강당은 아닐 거예요.*
@@ -304,8 +304,8 @@
 **85. DANI:** Lo sé. Quiero repasar con usted las del lunes, martes y miércoles.
 *압니다. 월, 화, 수요일 것을 같이 점검하고 싶습니다.*
 
-**86. MATÍAS:** Un momento, abro el archivo. Lunes: cuarenta y una fichas. Martes: treinta y ocho. Miércoles: cuarenta y cuatro.
-*잠깐만요, 파일을 열게요. 월요일 41건, 화요일 38건, 수요일 44건입니다.*
+**86. MATÍAS:** Un momento, abro el archivo. El lunes llegaron cuarenta y una fichas, el martes treinta y ocho y el miércoles cuarenta y cuatro.
+*잠시만요, 파일을 열게요. 월요일에는 마흔한 장, 화요일에는 서른여덟 장, 수요일에는 마흔네 장이 도착했습니다.*
 
 **87. DANI:** Yo tengo las mismas cifras en mi lista. Perfecto.
 *제 목록에도 같은 숫자가 있습니다. 완벽하네요.*
@@ -341,11 +341,11 @@
 **96. ESCUDERO:** Todos a sus puestos. Esto es un ensayo, pero lo hacemos como si fuera mañana.
 *전원 위치로. 리허설이지만 내일인 것처럼 합니다.*
 
-**97. DANI:** Rampa norte, lista. Rampa sur, lista. Garaje, lista.
-*북쪽 경사로 준비됨. 남쪽 경사로 준비됨. 주차장 준비됨.*
+**97. DANI:** Informo de que la rampa norte y la rampa sur están listas, y el garaje también.
+*북쪽 램프와 남쪽 램프 준비 완료, 차고도 준비 완료입니다.*
 
-**98. MARIO:** Puerta de carga, lista. Cocina, en la hora de entrada, lista.
-*하역구 준비됨. 주방, 입장 시각에 맞춰 준비됨.*
+**98. MARIO:** La puerta de carga está lista, y la cocina también lo está para la hora de entrada.
+*하역문도 준비됐고, 주방도 입장 시간에 맞춰 준비됐습니다.*
 
 **99. ESCUDERO:** Pues ★ocupad vuestros puestos y que nadie se mueva hasta que yo diga.
 *그럼 각자 위치를 지키고 내가 말할 때까지 아무도 움직이지 마세요.*

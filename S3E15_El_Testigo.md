@@ -38,8 +38,8 @@
 **4. MARIO:** Léela en voz alta, línea por línea.
 *소리 내어 한 줄씩 읽어요.*
 
-**5. DANI:** Habitación seis. Huésped: Damián Aroca. Entrada: veintitrés de julio. Salida: veintiséis de julio.
-*6호실. 투숙객 다미안 아로카. 입실 7월 23일. 퇴실 7월 26일.*
+**5. DANI:** Habitación seis. El huésped es Damián Aroca, que entró el veintitrés de julio y sale el veintiséis de julio.
+*6번 방. 투숙객은 다미안 아로카이고, 7월 23일에 입실해서 7월 26일에 퇴실합니다.*
 
 **6. MARIO:** Damián Aroca. El pasaporte falso que encontramos en Argel.
 *다미안 아로카. 알제에서 찾은 위조 여권의 이름이죠.*
@@ -74,17 +74,17 @@
 
 > 🕵️ 첩보 기술: **기록의 마지막 대조** — 항공편, 임대 계약, 숙박 기록, 표적 후보의 일정을 한 장의 날짜표에 겹쳐 놓는다. 네 줄이 모두 같은 날에 겹치는 칸이 있다면, 거기가 표적과 접점이다.
 
-**15. DANI:** Carpeta uno: los vuelos. Aroca aterrizó en Barajas el veinte de julio, a las veintiuna y cinco.
-*서류철 1번, 항공편입니다. 아로카는 7월 20일 21시 5분에 바라하스에 착륙했어요.*
+**15. DANI:** En la carpeta uno están los vuelos: Aroca aterrizó en Barajas el veinte de julio, a las veintiuna y cinco.
+*1번 폴더에는 항공편이 있어요. 아로카는 7월 20일 21시 05분에 바라하스에 착륙했어요.*
 
-**16. MARIO:** Carpeta dos: el piso de la calle Olivar. Contrato del diez de julio al veinticuatro de julio.
-*서류철 2번, 올리바르 거리 아파트입니다. 계약은 7월 10일부터 7월 24일까지.*
+**16. MARIO:** La carpeta dos es el piso de la calle Olivar, con un contrato del diez de julio al veinticuatro de julio.
+*2번 폴더는 올리바르 거리의 집으로, 계약 기간은 7월 10일부터 7월 24일까지야.*
 
-**17. DANI:** Carpeta tres: el piso del tercero, cuatro portales más abajo. Se alquiló el dieciocho de julio, solo por seis días.
-*서류철 3번, 네 집 아래 3층 아파트입니다. 7월 18일에 6일 동안만 임대됐어요.*
+**17. DANI:** La carpeta tres es el piso del tercero, cuatro portales más abajo, que se alquiló el dieciocho de julio, solo por seis días.
+*3번 폴더는 네 집 아래의 3층 집인데, 7월 18일에 겨우 엿새 동안만 임대됐어요.*
 
-**18. MARIO:** Carpeta cuatro: el hostal de Toledo. Del veintitrés al veintiséis.
-*서류철 4번, 톨레도 호스텔입니다. 23일부터 26일까지.*
+**18. MARIO:** Y la carpeta cuatro es el hostal de Toledo, con una reserva del veintitrés al veintiséis.
+*그리고 4번 폴더는 톨레도의 호스텔로, 23일부터 26일까지 예약돼 있어.*
 
 **19. ESCUDERO:** Hay que ★cruzar los datos con el calendario del ministro, no solo con el de Aroca.
 *아로카 것만이 아니라 장관 일정과도 자료를 교차 대조해야 합니다.*
@@ -101,11 +101,11 @@
 **23. ESCUDERO:** Ahora empezamos a ★encajar las piezas. ¿Qué dice la columna de fechas?
 *이제 조각이 맞춰지기 시작하는군요. 날짜 칸은 뭐라고 합니까?*
 
-**24. MARIO:** Veinte de julio: llega. Del diez al veinticuatro: piso de Olivar, que nos mira. Dieciocho al veinticuatro: piso del tercero.
-*7월 20일 입국. 10일부터 24일 올리바르 아파트, 우리를 쳐다보게 하는 곳. 18일부터 24일 3층 아파트.*
+**24. MARIO:** Aroca llega el veinte de julio. El piso de Olivar, que nos mira, está alquilado del diez al veinticuatro, y el piso del tercero, del dieciocho al veinticuatro.
+*아로카는 7월 20일에 도착해. 우리를 지켜보는 올리바르의 집은 10일부터 24일까지, 3층 집은 18일부터 24일까지 임대돼 있어.*
 
-**25. DANI:** Y veintitrés al veintiséis: Toledo. Eso está ★más claro que el agua: todos los pisos acaban el veinticuatro, menos Toledo.
-*그리고 23일부터 26일은 톨레도. 불 보듯 뻔하네요. 모든 아파트가 24일에 끝나는데 톨레도만 아니에요.*
+**25. DANI:** Y Toledo va del veintitrés al veintiséis. Eso está ★más claro que el agua: todos los pisos acaban el veinticuatro, menos Toledo.
+*그리고 톨레도는 23일부터 26일까지예요. 물보다 더 분명하죠. 24일에 끝나지 않는 건 톨레도뿐이에요.*
 
 **26. MARIO:** Madrid era el decorado. Toledo es el final.
 *마드리드는 무대 장식이었고 톨레도가 결말이에요.*
@@ -328,8 +328,8 @@
 **92. RECEPCIONISTA:** Señor, el huésped de la habitación seis salió a las once y cuarenta. Dejó la llave y la cama hecha.
 *손님, 6호실 투숙객은 11시 40분에 나갔습니다. 열쇠를 두고 침대도 정리해 놓고요.*
 
-**93. DANI:** Once y cuarenta. Cuarenta minutos antes de que llegáramos.
-*11시 40분. 우리가 도착하기 40분 전이네요.*
+**93. DANI:** Entonces salió a las once y cuarenta, cuarenta minutos antes de que llegáramos.
+*그러니까 11시 40분에 나갔군요. 우리가 도착하기 사십 분 전에요.*
 
 **94. MARIO:** Alguien le ha ★dado el aviso, o él se lo ha dado a alguien.
 *누군가 그에게 경고를 줬거나, 그가 누군가에게 줬겠죠.*
@@ -436,8 +436,8 @@
 **124. MARIO:** Bien. Dani, escribe en la hoja de fechas lo que hemos averiguado hoy.
 *좋아요. 다니, 오늘 알아낸 걸 날짜표에 써요.*
 
-**125. DANI:** Escribo. El veintitrés llega Aroca a Toledo. El veinticuatro, el Palacio de Cristal. El veinticinco, él sale a las once y cuarenta.
-*씁니다. 23일 아로카가 톨레도에 도착. 24일 팔라시오 데 크리스탈. 25일 그는 11시 40분에 나갑니다.*
+**125. DANI:** Escribo. El veintitrés Aroca llega a Toledo, el veinticuatro es el Palacio de Cristal y el veinticinco sale a las once y cuarenta.
+*적을게요. 23일에 아로카가 톨레도에 도착하고, 24일이 크리스탈 궁이고, 25일에 그가 11시 40분에 나갑니다.*
 
 **126. MARIO:** Y alguien le avisó. Alguien que sabía a qué hora llegábamos a Toledo.
 *그리고 누군가 그에게 알렸어요. 우리가 톨레도에 몇 시에 도착하는지 아는 사람이.*

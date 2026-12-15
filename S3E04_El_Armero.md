@@ -150,8 +150,8 @@
 **39. MARIO:** Con cuatro me sobra. ¿Cuánto es todo?
 *네 개면 충분해요. 전부 얼마예요?*
 
-**40. TEODORO:** La bombilla, dos con cincuenta. Las bisagras, cuatro euros. ★Me sale por seis con cincuenta, ★con IVA incluido.
-*전구 2.5유로, 경첩 4유로. 합해서 6.5유로, 부가세 포함이야.*
+**40. TEODORO:** La bombilla cuesta dos con cincuenta y las bisagras, cuatro euros. ★Me sale por seis con cincuenta, ★con IVA incluido.
+*전구는 2.50, 경첩은 4유로예요. 부가세 포함해서 6.50이 됩니다.*
 
 **41. MARIO:** Perfecto. ¿Me da un tique?
 *좋아요. 영수증 주시겠어요?*
@@ -272,15 +272,15 @@
 **77. MARIO:** Llámame si oyes un nombre.
 *이름이 들리면 전화해.*
 
-**78. KARIM:** Un nombre, una fecha o un número de teléfono. Salam, Mario.
-*이름이든 날짜든 전화번호든. 살람, 마리오.*
+**78. KARIM:** Me sirve cualquier cosa que oigas: un nombre, una fecha o un número de teléfono. Salam, Mario.
+*네가 듣는 건 뭐든 도움이 돼. 이름이든 날짜든 전화번호든. 살람, 마리오.*
 
 ---
 
 ## 장면 6 — 🕐 D-9 17:40 · 마드리드, CNI 분석실
 
-**79. DANI:** He puesto las fechas en la pizarra. Pedido el ocho, recogida el nueve a las 10:15.
-*날짜를 칠판에 적어 놨어요. 주문 8일, 수령 9일 10시 15분.*
+**79. DANI:** He puesto las fechas en la pizarra: hicieron el pedido el ocho y recogieron el paquete el nueve a las 10:15.
+*날짜를 칠판에 적었어요. 8일에 주문했고 9일 10:15에 소포를 수령했습니다.*
 
 **80. MARIO:** ¿Y la entrega?
 *배송은?*
@@ -420,8 +420,8 @@
 
 ## 장면 9 — 🕐 D-9 22:10 · 마드리드, 마리오 아파트 거실
 
-**122. MARIO:** (solo) Tres kilos de diferencia, una firma que no es firma y un dinero que vuelve a Argel.
-*(혼잣말) 3킬로의 차이, 서명이 아닌 서명, 그리고 알제로 되돌아가는 돈.*
+**122. MARIO:** (solo) Hay tres kilos de diferencia, una firma que no es una firma y un dinero que vuelve a Argel.
+*(혼잣말) 3킬로그램 차이, 서명이 아닌 서명, 그리고 알제로 되돌아가는 돈이 있다.*
 
 **123. MARIO:** (solo) Cada papel apunta a un sitio distinto, pero todos pasan por la misma mesa.
 *(혼잣말) 서류마다 가리키는 곳은 다르지만 전부 같은 책상을 지나간다.*
@@ -441,14 +441,14 @@
 **128. DANI:** Y el segundo lo pagó otra cuenta. Esa cuenta recibió su dinero por la misma casa de cambio.
 *그리고 두 번째는 다른 계좌가 결제했습니다. 그 계좌도 같은 환전소로 돈을 받았어요.*
 
-**129. MARIO:** Doble pago, doble ruta, misma casa de cambio. Todo vuelve a Tánger.
-*이중 결제, 이중 경로, 같은 환전소. 모든 게 탕헤르로 돌아가는군.*
+**129. MARIO:** Hay dos pagos, dos rutas y una sola casa de cambio, así que todo vuelve a Tánger.
+*결제도 두 건, 경로도 둘인데 환전소는 하나뿐이니 모든 게 탕헤르로 되돌아가요.*
 
 **130. DANI:** Y de Tánger, según Karim, a Argel.
 *그리고 카림 말대로라면 탕헤르에서 알제로요.*
 
-**131. MARIO:** Mañana a las 07:55. Dani, no pierdas ningún papel.
-*내일 07시 55분이야. 다니, 서류 하나도 잃지 마.*
+**131. MARIO:** Mi vuelo sale mañana a las 07:55. Dani, no pierdas ningún papel.
+*내 비행기는 내일 07:55에 떠나. 다니, 서류는 하나도 잃어버리지 마.*
 
 ---
 

@@ -322,11 +322,11 @@
 **89. ESCUDERO:** Quiero un resumen en cinco líneas. Dani, empieza tú.
 *다섯 줄 요약이 필요하다. 다니, 자네부터.*
 
-**90. DANI:** Uno: aviso de Argel, recibido a las 07:10. Dos: fecha, 24 de julio a las 11:00. Tres: lugar, Palacio de Cristal.
-*하나, 알제의 경고, 07:10 수신. 둘, 날짜는 7월 24일 11시. 셋, 장소는 팔라시오 데 크리스탈.*
+**90. DANI:** Vale, el primer punto es que el aviso de Argel entró a las 07:10. El segundo es la fecha, el 24 de julio a las 11:00, y el tercero es el lugar, el Palacio de Cristal.
+*좋아요, 첫째로 알제의 경고는 07:10에 들어왔습니다. 둘째는 날짜로 7월 24일 11:00이고, 셋째는 장소로 크리스탈 궁입니다.*
 
-**91. MARIO:** Cuatro: objetivo, el ministro Arévalo. Cinco: ejecutor desconocido, alias El Chacal.
-*넷, 표적은 아레발로 장관. 다섯, 실행자는 미상, 별칭 엘 차칼.*
+**91. MARIO:** El cuarto punto es el objetivo, que es el ministro Arévalo, y el quinto es que el ejecutor sigue siendo desconocido y solo tenemos su alias, El Chacal.
+*넷째는 표적으로 아레발로 장관이고, 다섯째는 실행범이 아직 미상이라 별칭 엘 차칼밖에 없다는 점입니다.*
 
 **92. ESCUDERO:** Lo que falta es lo importante. ¿Cómo entra, cuándo entra y con qué nombre?
 *빠진 것이 중요한 거다. 어떻게 들어오고, 언제 들어오고, 어떤 이름으로 들어오나?*
@@ -340,11 +340,11 @@
 **95. DANI:** Empiezo con la lista de pasajeros de las dos últimas semanas.
 *최근 2주 승객 명단부터 시작할게요.*
 
-**96. ESCUDERO:** Mañana. Hoy es el día de ★hacer balance: qué sabemos, qué suponemos, qué ignoramos.
-*내일. 오늘은 정리하는 날이다. 아는 것, 추정하는 것, 모르는 것.*
+**96. ESCUDERO:** Mañana. Hoy es el día de ★hacer balance, así que vamos a repasar qué sabemos, qué suponemos y qué ignoramos todavía.
+*내일. 오늘은 상황을 점검하는 날이니, 우리가 아는 것, 추측하는 것, 아직 모르는 것을 정리해 봅시다.*
 
-**97. MARIO:** Sabemos tres cosas. Suponemos dos. Ignoramos casi todo.
-*아는 건 셋, 추정은 둘, 모르는 건 거의 전부입니다.*
+**97. MARIO:** Sabemos tres cosas con certeza, suponemos otras dos y todavía ignoramos casi todo.
+*확실히 아는 건 세 가지, 추측하는 건 두 가지, 모르는 건 거의 전부입니다.*
 
 **98. DANI:** ¿Informamos ya a la escolta del ministro?
 *벌써 장관 경호팀에 알릴까요?*
@@ -448,8 +448,8 @@
 **127. MARIO:** (solo) El correo de Nadir dice «según tres confirmaciones». Veamos las cabeceras.
 *(혼잣말) 나디르의 메일엔 "세 건의 확인에 따르면"이라고 돼 있어. 헤더를 보자.*
 
-**128. MARIO:** (solo) Primera confirmación: un contacto en Orán. Segunda: un cambista del puerto. Tercera: un transportista.
-*(혼잣말) 첫째 확인, 오랑의 연락책. 둘째, 항구의 환전상. 셋째, 운송업자.*
+**128. MARIO:** (solo) Según el texto, la primera confirmación viene de un contacto en Orán, la segunda de un cambista del puerto y la tercera de un transportista.
+*(혼잣말) 본문에 따르면 첫 번째 확인은 오랑의 연락책, 두 번째는 항구의 환전상, 세 번째는 운송업자에게서 나왔다.*
 
 **129. MARIO:** (solo) Los tres nombres van en la misma línea, con la misma hora de entrada. Las tres confirmaciones se escribieron en una sola tarde.
 *(혼잣말) 세 이름이 같은 줄에, 같은 입력 시각으로 들어 있어. 세 건의 확인이 하루 오후에 써진 거야.*

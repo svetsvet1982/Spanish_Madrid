@@ -205,8 +205,8 @@
 **56. MARIO:** ¿Cómo era? Describa su cara.
 *어떤 사람이었죠? 얼굴을 묘사해 주세요.*
 
-**57. BERTA:** Alto, pelo corto, gafas redondas. Hablaba muy bajito y siempre decía «gracias» dos veces.
-*키가 크고, 머리가 짧고, 동그란 안경이었어요. 아주 작게 말했고 늘 "감사합니다"를 두 번 했죠.*
+**57. BERTA:** Era alto, tenía el pelo corto y llevaba gafas redondas. Hablaba muy bajito y siempre decía «gracias» dos veces.
+*키가 크고 머리가 짧았고 둥근 안경을 썼어요. 아주 작게 말했고 항상 «gracias»를 두 번 했습니다.*
 
 **58. DANI:** ¿Recuerda si pidió algo especial?
 *특별히 요청한 게 있었는지 기억하세요?*
@@ -448,17 +448,17 @@
 
 ## 장면 10 — 🕐 D-10 22:00 · 마드리드, 마리오의 집
 
-**130. MARIO:** (solo) Las dos fichas, una al lado de la otra, con la lupa. Primera: la «D» con la raya larga.
-*(혼잣말) 카드 두 장을 나란히 놓고 돋보기로 본다. 첫 번째는 긴 줄이 달린 "D".*
+**130. MARIO:** (solo) Pongo las dos fichas una al lado de la otra, con la lupa. En la primera veo la «D» con la raya larga.
+*(혼잣말) 두 카드를 나란히 놓고 돋보기로 본다. 첫 번째 카드에는 긴 줄이 그어진 «D»가 보인다.*
 
 **131. MARIO:** (solo) La «z» de «López» tiene un gancho a la izquierda. Y el último trazo sube, no baja.
 *(혼잣말) "López"의 "z"엔 왼쪽에 갈고리가 있어. 마지막 획은 올라가고 내려가지 않아.*
 
-**132. MARIO:** (solo) Segunda ficha: la «z» no tiene gancho. El trazo final baja, redondo, firme.
-*(혼잣말) 두 번째 카드는 "z"에 갈고리가 없어. 마지막 획이 둥글고 단단하게 내려가.*
+**132. MARIO:** (solo) En la segunda ficha, la «z» no tiene gancho y el trazo final baja, redondo y firme.
+*(혼잣말) 두 번째 카드의 «z»에는 갈고리가 없고 마지막 획은 둥글고 단단하게 내려간다.*
 
-**133. MARIO:** (solo) El peso del bolígrafo también es otro: la primera, más fina; la segunda, más fuerte.
-*(혼잣말) 펜 누르는 힘도 달라. 첫 번째는 가늘고 두 번째는 세.*
+**133. MARIO:** (solo) Además, el peso del bolígrafo también es otro: en la primera ficha la línea es más fina y en la segunda es más fuerte.
+*(혼잣말) 게다가 볼펜의 필압도 다르다. 첫 번째 카드는 선이 더 가늘고 두 번째는 더 강하다.*
 
 **134. MARIO:** (solo) Las dos firmas dicen «Daniel López Hidalgo». Pero no las ha escrito la misma mano.
 *(혼잣말) 두 서명 모두 "다니엘 로페스 이달고"라고 읽혀. 하지만 같은 손으로 쓴 게 아니야.*

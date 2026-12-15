@@ -53,8 +53,8 @@
 **10. MARIO:** Por favor, empezamos por la hoja del diez de julio.
 *그럼 7월 10일 장부부터 보자.*
 
-**11. NADIR:** Aquí: vuelo de las 10:25, destino Valencia. Pasajero: Arroca, Damián.
-*여기: 10시 25분 발렌시아행. 승객: 아로카, 다미안.*
+**11. NADIR:** Aquí está: es el vuelo de las 10:25 con destino Valencia, y el pasajero es Arroca, Damián.
+*여기 있어. 10:25 발렌시아행 항공편이고, 승객은 아로카, 다미안이야.*
 
 **12. MARIO:** Es el pasaporte limpio. Sale el diez, como dice el sello.
 *깨끗한 여권이네. 10일에 나가, 도장대로.*
@@ -80,8 +80,8 @@
 **17. NADIR:** Te traigo también el ★horario de verano de la compañía. Tiene siete vuelos al día a España.
 *항공사 하계 시간표도 가져왔어. 스페인행이 하루 일곱 편이야.*
 
-**18. MARIO:** Dame el diez de julio: salida 10:25, ★llegada prevista a Valencia...
-*7월 10일 줘: 출발 10:25, 발렌시아 도착 예정이...*
+**18. MARIO:** Dame el diez de julio. El vuelo sale a las 10:25, ¿y cuál es la ★llegada prevista a Valencia?
+*7월 10일을 알려줘. 10:25에 출발하는데, 발렌시아 도착 예정 시각은 언제지?*
 
 **19. NADIR:** Las 12:45, ★hora local. Ojo: en verano España va una hora por delante de Argelia.
 *12시 45분, 현지 시각이야. 조심해, 여름에 스페인은 알제리보다 한 시간 빨라.*
@@ -98,8 +98,8 @@
 **23. NADIR:** Llegaría a Madrid a las 16:00 y pico. Pero eso ya es tu mundo, no el mío.
 *마드리드엔 16시 조금 넘어 도착하겠지. 하지만 그건 네 세계이지 내 세계는 아니야.*
 
-**24. MARIO:** Ahora el doce: salida 13:05, llegada prevista a Madrid a las 15:55, hora española.
-*이제 12일: 13시 05분 출발, 마드리드 도착 예정 스페인 시각 15시 55분.*
+**24. MARIO:** Ahora el doce: el vuelo sale a las 13:05 y la llegada prevista a Madrid es a las 15:55, hora española.
+*이제 12일. 13:05에 출발하고 마드리드 도착 예정은 스페인 시간으로 15:55야.*
 
 **25. NADIR:** ¿Y el hotel de Madrid?
 *마드리드 호텔은?*
@@ -198,8 +198,8 @@
 **53. MARIO:** Hecho. ¿Puedo pedir ★asiento de pasillo?
 *그렇게 하죠. 복도 쪽 좌석 가능할까요?*
 
-**54. EMPLEADA:** Le queda el 14C, pasillo, ya con ★tarjeta de embarque. La ★puerta de embarque es la 6.
-*14C가 남아 있어요, 복도석이고 탑승권 여기 있습니다. 탑승구는 6번이에요.*
+**54. EMPLEADA:** Le queda el 14C, que es de pasillo. Aquí tiene su ★tarjeta de embarque, y la ★puerta de embarque es la 6.
+*14C가 남았는데 통로 쪽입니다. 탑승권 여기 있고, 탑승구는 6번입니다.*
 
 **55. MARIO:** ¿A qué hora empieza el embarque?
 *탑승은 몇 시에 시작하죠?*
@@ -217,8 +217,8 @@
 
 ## 장면 5 — 🕐 D-5 10:20 · 알제, 탑승구 6
 
-**59. MARIO:** (solo) Diez y veinte. Todavía hay media hora para ver si algo se mueve en esta sala.
-*(혼잣말) 열 시 이십 분. 이 대기실에서 뭔가 움직이는지 볼 시간이 아직 삼십 분 있다.*
+**59. MARIO:** (solo) Son las diez y veinte, así que todavía queda media hora para ver si algo se mueve en esta sala.
+*(혼잣말) 열 시 이십 분이니, 이 대기실에서 뭔가 움직이는지 볼 시간이 아직 삼십 분 있다.*
 
 **60. PASAJERA:** Perdone, joven, ¿es este el vuelo de Madrid o el de Barcelona?
 *실례해요, 젊은이. 이게 마드리드행인가요, 바르셀로나행인가요?*
@@ -302,14 +302,14 @@
 
 ## 장면 7 — 🕐 D-5 11:40 · 기내, 구름 위
 
-**84. MARIO:** (solo) Hago el cuadro final en la libreta: dos columnas, dos hombres, tres horas.
-*(혼잣말) 수첩에 마지막 표를 그린다. 칸 둘, 남자 둘, 시간 셋.*
+**84. MARIO:** (solo) Hago el cuadro final en la libreta, con dos columnas, una por cada hombre, y tres horas clave.
+*(혼잣말) 수첩에 마지막 표를 그린다. 남자마다 한 칸씩 두 칸에, 핵심 시각 세 개를 적는다.*
 
-**85. MARIO:** (solo) Columna uno: Arroca, sale el diez, aterriza en Valencia a las 12:45 hora española.
-*(혼잣말) 첫째 칸: 아로카, 10일 출발, 스페인 시각 12시 10분 발렌시아 착륙.*
+**85. MARIO:** (solo) En la columna uno pongo a Arroca, que sale el diez y aterriza en Valencia a las 12:45, hora española.
+*(혼잣말) 첫 칸에는 아로카를 적는다. 10일에 출발해 스페인 시간 12:45에 발렌시아에 착륙한다.*
 
-**86. MARIO:** (solo) Columna dos: López Hidalgo, sale el doce, aterriza en Madrid a las 15:55 y a las 19:30 ya está en un hotel.
-*(혼잣말) 둘째 칸: 로페스 이달고, 12일 출발, 15시 55분 마드리드 착륙, 19시 30분엔 호텔에 있다.*
+**86. MARIO:** (solo) En la columna dos pongo a López Hidalgo, que sale el doce, aterriza en Madrid a las 15:55 y a las 19:30 ya está en un hotel.
+*(혼잣말) 둘째 칸에는 로페스 이달고를 적는다. 12일에 출발해 15:55에 마드리드에 착륙하고 19:30에는 이미 호텔에 있다.*
 
 **87. MARIO:** (solo) Y entre las dos fechas, el cambio de moneda de la casa del doce, con un tercer papel: «Arroca».
 *(혼잣말) 그리고 두 날짜 사이에 12일의 환전 기록이 있다. 세 번째 서류, 이름은 "아로카".*
@@ -323,8 +323,8 @@
 **90. MARIO:** (solo) La señora del cambio dijo «por la mañana, llovía». Entonces sí cuadra.
 *(혼잣말) 환전소 부인이 "오전이었고 비가 왔다"고 했다. 그럼 맞아떨어진다.*
 
-**91. MARIO:** (solo) Una sola persona: Arroca por la mañana, López Hidalgo por la tarde. Dos pasaportes, un cuerpo.
-*(혼잣말) 한 사람이다. 오전엔 아로카, 오후엔 로페스 이달고. 여권 둘, 몸 하나.*
+**91. MARIO:** (solo) Entonces hay una sola persona que es Arroca por la mañana y López Hidalgo por la tarde: dos pasaportes y un solo cuerpo.
+*(혼잣말) 그렇다면 오전에는 아로카, 오후에는 로페스 이달고인 사람이 한 명이다. 여권은 둘이고 몸은 하나다.*
 
 **92. MARIO:** (solo) Y el pasaporte limpio de Arroca salió el diez con otra persona, como señuelo.
 *(혼잣말) 그리고 깨끗한 아로카 여권은 10일에 다른 사람과 함께 나갔다. 미끼로.*
@@ -351,14 +351,14 @@
 **98. MARIO:** Con eso basta. Necesito ver los registros de llegada del doce de julio.
 *그거면 충분해요. 7월 12일 도착 기록을 봐야 해요.*
 
-**99. ISABEL:** Mmm, el doce... Algiers–Madrid, llegada 15:55. Hay una lista de ciento ochenta y dos pasajeros.
-*음, 12일... 알제발 마드리드행, 도착 15시 55분. 승객 182명 명단이 있어요.*
+**99. ISABEL:** Mmm, el doce... El vuelo de Argel llegó a Madrid a las 15:55 y llevaba una lista de ciento ochenta y dos pasajeros.
+*음, 12일이라... 알제발 항공편은 15:55에 마드리드에 도착했고 승객 명단은 182명이에요.*
 
 **100. MARIO:** Busque «López Hidalgo, Daniel».
 *"로페스 이달고, 다니엘"을 찾아 주세요.*
 
-**101. ISABEL:** Aquí está. Fila 22. Control número cuatro, pasó a las 16:17.
-*여기 있어요. 22열. 심사대 4번, 16시 17분에 통과했어요.*
+**101. ISABEL:** Aquí está, en la fila 22. Pasó por el control número cuatro a las 16:17.
+*여기 있네요, 22번째 줄에. 4번 검색대를 16:17에 통과했어요.*
 
 **102. MARIO:** ¿Hay imagen del control?
 *심사대 영상이 있나요?*
@@ -375,8 +375,8 @@
 **106. MARIO:** Un hombre que ensaya. ¿Qué respondió a las preguntas de entrada?
 *연습한 사람이군요. 입국 질문에는 뭐라고 답했나요?*
 
-**107. ISABEL:** «Negocios, cuatro días, hotel en el centro». Cada respuesta, sin una duda.
-*"업무, 나흘, 시내 호텔." 모든 대답이 망설임이 없었어요.*
+**107. ISABEL:** Dijo que venía por negocios, que se quedaba cuatro días y que tenía hotel en el centro. Cada respuesta, sin una duda.
+*사업차 왔고, 나흘 머물며, 시내에 호텔이 있다고 했어요. 대답마다 망설임이 없었죠.*
 
 **108. MARIO:** Cuatro días... desde el doce, eso da hasta el dieciséis. Estamos a diecinueve.
 *나흘... 12일부터면 16일까지네요. 오늘은 19일인데요.*
@@ -477,8 +477,8 @@
 
 ## 장면 11 — 🕐 D-5 18:40 · 바라하스 공항, 출국장
 
-**137. MARIO:** (solo) Una maleta ligera y una tarjeta de embarque más. La tercera en un día.
-*(혼잣말) 가벼운 가방 하나, 탑승권 한 장 더. 하루에 세 번째다.*
+**137. MARIO:** (solo) Llevo una maleta ligera y una tarjeta de embarque más, la tercera en un solo día.
+*(혼잣말) 가벼운 가방 하나와 탑승권 한 장이 더 생겼다. 하루에만 세 번째다.*
 
 **138. MARIO:** (solo) El hombre lleva siete días en España y no nos ha dado ni una señal.
 *(혼잣말) 남자는 칠 일째 스페인에 있는데 우리에게 신호 하나 주지 않았다.*

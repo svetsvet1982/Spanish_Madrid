@@ -60,8 +60,8 @@
 **13. MARIO:** Aceptado. Una cosa más: la matrícula de la noche del lunes.
 *알겠습니다. 하나 더요. 월요일 밤의 번호판입니다.*
 
-**14. RAMÓN:** Ya la he pasado. Coche de alquiler, contratado el sábado con tarjeta... prepago. Sin nombre.
-*이미 넘겼다. 렌터카, 토요일에 선불 카드로 계약. 이름이 없다.*
+**14. RAMÓN:** Ya la he pasado. Es un coche de alquiler, contratado el sábado con una tarjeta prepago y sin nombre.
+*이미 넘겼다. 토요일에 선불카드로 계약한 렌터카이고, 이름은 없다.*
 
 ---
 
@@ -99,8 +99,8 @@
 **24. RAMÓN:** ★Ni que decir tiene que los ministros siempre quieren saludar.
 *장관들은 늘 인사하고 싶어 한다는 건 말할 것도 없죠.*
 
-**25. BELTRÁN:** Después, rueda de prensa a las diez cuarenta y cinco. Quince minutos. Y la firma, a las once en punto.
-*그다음 열 시 사십오 분 기자회견, 십오 분. 그리고 열한 시 정각에 서명입니다.*
+**25. BELTRÁN:** Después hay una rueda de prensa a las diez cuarenta y cinco, que dura quince minutos, y la firma será a las once en punto.
+*그다음 10시 45분에 기자회견이 있고 십오 분 걸립니다. 서명은 11시 정각입니다.*
 
 **26. MARIO:** Entre la rueda de prensa y la firma, ¿está en una sala cerrada?
 *기자회견과 서명 사이에는 닫힌 방에 있습니까?*
@@ -111,8 +111,8 @@
 **28. DANI:** Y la salida, ¿cuándo?
 *퇴장은 언제입니까?*
 
-**29. BELTRÁN:** Doce y diez. Por la puerta norte. Esa es la parte que no se hace pública.
-*열두 시 십 분. 북문으로요. 그건 공개하지 않는 부분입니다.*
+**29. BELTRÁN:** La salida es a las doce y diez, por la puerta norte, y esa es la parte que no se hace pública.
+*퇴장은 12시 10분에 북문으로 하는데, 그 부분은 공개되지 않습니다.*
 
 **30. MARIO:** ★Hacemos hincapié en ese dato: la puerta norte no sale en ningún papel que haya circulado.
 *그 점을 강조합니다. 북문은 돌아다닌 서류 어디에도 나오지 않습니다.*
@@ -127,14 +127,14 @@
 **32. DANI:** Resumen: dos tramos públicos y uno privado. ¿Lo dibujo?
 *요약입니다. 공개 구간 둘, 비공개 구간 하나. 그려 볼까요?*
 
-**33. MARIO:** Dibújalo. Primera columna, lo que sale en la prensa. Segunda, lo que solo sabe la escolta.
-*그려 봐. 첫 열은 언론에 나오는 것, 둘째 열은 경호팀만 아는 것.*
+**33. MARIO:** Dibújalo con dos columnas: en la primera pones lo que sale en la prensa y en la segunda, lo que solo sabe la escolta.
+*두 칸으로 그려. 첫 칸에는 언론에 나오는 것, 둘째 칸에는 경호팀만 아는 것을 적어.*
 
-**34. DANI:** Llegada, diez cuarenta: pública. Rueda de prensa, diez cuarenta y cinco: pública.
-*도착 10:40 공개. 기자회견 10:45 공개.*
+**34. DANI:** Según mi resumen, la llegada a las diez cuarenta es pública y la rueda de prensa de las diez cuarenta y cinco también lo es.
+*제 요약으로는 10시 40분 도착은 공개이고, 10시 45분 기자회견도 공개입니다.*
 
-**35. MARIO:** Firma, once: pública. Salida, doce diez: privada. Puerta norte: privada.
-*서명 11:00 공개. 퇴장 12:10 비공개. 북문 비공개.*
+**35. MARIO:** La firma de las once también es pública, pero la salida de las doce diez y la puerta norte son privadas.
+*11시 서명도 공개지만, 12시 10분 퇴장과 북문은 비공개야.*
 
 **36. DANI:** O sea que quien conozca solo la parte pública tiene una ventana de noventa segundos.
 *그러니 공개된 부분만 아는 사람에게는 구십 초짜리 틈이 있는 거네요.*
@@ -151,14 +151,14 @@
 **40. DANI:** ¿Quién decide la puerta norte?
 *북문은 누가 정합니까?*
 
-**41. MARIO:** Beltrán. Y su jefe de gabinete. Y quien lea el documento de esta noche.
-*벨트란, 그리고 비서실장. 그리고 오늘 밤 문서를 읽는 사람이고.*
+**41. MARIO:** Lo decide Beltrán, su jefe de gabinete y cualquiera que lea el documento de esta noche.
+*벨트란과 그녀의 비서실장, 그리고 오늘 밤 그 문서를 읽는 사람이면 누구든 알게 되지.*
 
 **42. DANI:** ¿Cuántas personas leen el documento?
 *문서를 읽는 사람이 몇 명이죠?*
 
-**43. MARIO:** Nueve, según ella. Nueve nombres. Quiero esa lista.
-*그녀 말로는 아홉 명이야. 아홉 개의 이름. 그 명단이 필요해.*
+**43. MARIO:** Nueve personas, según ella, y quiero los nueve nombres.
+*그녀 말로는 아홉 명이야. 그 아홉 명의 이름을 원해.*
 
 **44. DANI:** Y la lista de nueve, ¿se la pedimos a ella?
 *아홉 명 명단을 그녀에게 요청할까요?*
@@ -240,8 +240,8 @@
 **67. MARIO:** Pensaba que odiaba el café de los bares.
 *바 커피를 싫어하시는 줄 알았는데요.*
 
-**68. LUCÍA:** Odio el café de la oficina. Es distinto. Un café solo y un vaso de agua.
-*사무실 커피를 싫어하는 거야. 달라. 에스프레소 하나와 물 한 잔 주세요.*
+**68. LUCÍA:** Odio el café de la oficina. Es distinto. Hoy quiero un café solo y un vaso de agua.
+*난 사무실 커피를 싫어하는 거야. 그건 달라. 오늘은 블랙커피와 물 한 잔을 원해.*
 
 **69. MARIO:** Me han dicho que me llamó «a título personal». ¿Y ahora? ¿Cuál es el título?
 *개인 자격으로 전화하셨다고 들었습니다. 지금은 어떤 자격이죠?*
@@ -301,8 +301,8 @@
 **86. RAMÓN:** Te estaba protegiendo de ti mismo. Cuéntame lo que ha dicho, con horas.
 *너를 너 자신에게서 보호하고 있었다. 말한 걸 시각까지 얘기해 봐.*
 
-**87. MARIO:** Mañana, nueve cuarenta y ocho, salida de casa. Diez treinta y seis, puerta norte. Ensayo con comitiva y prensa.
-*내일 9시 48분 자택 출발. 10시 36분 북문. 수행단과 기자단 총연습입니다.*
+**87. MARIO:** Mañana, a las nueve cuarenta y ocho, el coche sale de casa, y a las diez treinta y seis entra por la puerta norte. Después hay un ensayo con comitiva y prensa.
+*내일 9시 48분에 차가 집을 나서고 10시 36분에 북문으로 들어갑니다. 수행단과 기자단이 함께하는 리허설이 있고요.*
 
 **88. RAMÓN:** Un momento. (revisa un papel) Eso es exactamente lo que dice el plan interno de Beltrán, versión de ayer a las veintidós cero cinco.
 *잠깐. (서류를 확인한다) 그건 벨트란의 내부 계획서, 어제 22시 05분 버전과 정확히 같다.*
@@ -362,8 +362,8 @@
 **105. ROQUE:** Dicen que han asfaltado cuatro calles solo por él. Y que mañana cortan el tráfico cuarenta minutos ★en torno a las diez.
 *오직 그를 위해 네 개 거리를 포장했다고들 해요. 그리고 내일 교통을 사십 분 통제한대요.*
 
-**106. MARIO:** Cuarenta minutos. Entre las nueve cuarenta y las diez y veinte, supongo.
-*사십 분이요. 아마 아홉 시 사십 분에서 열 시 이십 분 사이겠죠.*
+**106. MARIO:** Cuarenta minutos. Supongo que será entre las nueve cuarenta y las diez y veinte.
+*사십 분이라... 아홉 시 사십 분부터 열 시 이십 분 사이겠죠.*
 
 **107. ROQUE:** Sí, justo. El del bar de la esquina ya ha avisado de que no abrirá hasta las once.
 *맞아요. 모퉁이 바 주인이 열한 시까지 문 안 열겠다고 벌써 공지했어요.*
@@ -453,8 +453,8 @@
 **134. DANI:** ¿Es ella? ¿A las veintiuna cero siete?
 *그녀예요? 21시 07분에요?*
 
-**135. MARIO:** Veintiuna cero siete. Y no me ha preguntado cuántos días quedan. Lo sabe.
-*21시 07분. 그리고 남은 날짜를 묻지도 않았어. 알고 있어.*
+**135. MARIO:** Sí, a las veintiuna cero siete. Y no me ha preguntado cuántos días quedan. Lo sabe.
+*네, 21시 07분이에요. 그리고 며칠 남았는지 묻지 않았어요. 알고 있는 거죠.*
 
 
 ## 핵심 표현 (18개)

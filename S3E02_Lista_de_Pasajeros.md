@@ -230,8 +230,8 @@
 **63. ESCUDERO:** (teléfono) Dime, Ibáñez. ¿Hay novedades?
 *(전화) 말해 봐, 이바녜스. 새 소식 있나?*
 
-**64. MARIO:** Una carpeta revisada de seis. Hasta ahora, cero coincidencias.
-*여섯 중 한 서류철을 검토했습니다. 지금까지 일치는 0건입니다.*
+**64. MARIO:** He revisado una carpeta de las seis y hasta ahora no hay ninguna coincidencia.
+*여섯 권 중 한 권을 검토했는데 지금까지 일치하는 건 하나도 없습니다.*
 
 **65. ESCUDERO:** Recuerda: ★salir de dudas es mejor que acertar rápido.
 *기억해라. 의문을 해소하는 게 빨리 맞히는 것보다 낫다.*
@@ -337,8 +337,8 @@
 **96. MARIO:** Pues vamos a ver esa foto. ¿Cuántos Daniel hay en las dos semanas?
 *그럼 그 사진을 봅시다. 2주 동안 다니엘이 몇 명이죠?*
 
-**97. ISABEL:** Treinta y un Daniel. Veinte españoles, cuatro argelinos, siete franceses.
-*다니엘이 서른한 명입니다. 스페인인 스무 명, 알제리인 네 명, 프랑스인 일곱 명.*
+**97. ISABEL:** Hay treinta y un Daniel en total: veinte son españoles, cuatro son argelinos y siete son franceses.
+*다니엘은 모두 서른한 명이에요. 스페인인이 스무 명, 알제리인이 네 명, 프랑스인이 일곱 명입니다.*
 
 **98. DANI:** Y un solo «López Hidalgo». Con documento español.
 *그리고 "로페스 이달고"는 한 명뿐이고요. 스페인 신분증으로.*
@@ -368,8 +368,8 @@
 **105. DANI:** ¿Cuántos años aparentaba?
 *몇 살쯤으로 보였어요?*
 
-**106. ISABEL:** Cuarenta y pocos. Pelo corto, gafas, voz tranquila. Hablaba un español muy correcto, sin acento.
-*마흔 조금 넘어 보였어요. 짧은 머리, 안경, 차분한 목소리. 억양 없는 아주 정확한 스페인어를 썼죠.*
+**106. ISABEL:** Aparentaba cuarenta y pocos años, llevaba el pelo corto y gafas, y tenía una voz tranquila. Hablaba un español muy correcto, sin acento.
+*마흔 안팎으로 보였고, 머리는 짧았고 안경을 썼으며 목소리가 차분했어요. 억양 없이 아주 정확한 스페인어를 했습니다.*
 
 **107. MARIO:** ¿Vio su pasaporte?
 *여권을 보셨습니까?*
@@ -399,8 +399,8 @@
 **114. ESCUDERO:** ¿Fechas?
 *날짜는?*
 
-**115. MARIO:** Tres y nueve de julio. Sin salida registrada entre medias.
-*7월 3일과 9일입니다. 그 사이 출국 기록은 없습니다.*
+**115. MARIO:** Entró el tres y otra vez el nueve de julio, y entre una fecha y otra no consta ninguna salida.
+*7월 3일에 들어왔고 9일에 또 들어왔는데, 그 사이에 기록된 출국이 없습니다.*
 
 **116. ESCUDERO:** Podría ser un error informático. ¿Qué dice la inspectora?
 *전산 오류일 수 있다. 심사관은 뭐라던가?*
@@ -458,11 +458,11 @@
 **131. MARIO:** (solo) Revisemos las entradas del señor Daniel López Hidalgo. Con documento español número... acabado en 417.
 *(혼잣말) 다니엘 로페스 이달고 씨의 입국을 다시 보자. 스페인 신분증 번호는... 417로 끝나고.*
 
-**132. MARIO:** (solo) Entrada uno: tres de julio, 06:40, vuelo de Argel. Puerta cuatro del control.
-*(혼잣말) 첫 번째 입국, 7월 3일 06:40, 알제발 항공편. 심사 4번 창구.*
+**132. MARIO:** (solo) La primera entrada fue el tres de julio, a las 06:40, en el vuelo de Argel y por la puerta cuatro del control.
+*(혼잣말) 첫 번째 입국은 7월 3일 06:40, 알제발 항공편이고 검색대 4번 게이트였다.*
 
-**133. MARIO:** (solo) Entrada dos: nueve de julio, 06:45, el mismo vuelo. Puerta cuatro. El mismo asiento.
-*(혼잣말) 두 번째 입국, 7월 9일 06:45, 같은 편. 4번 창구. 같은 좌석.*
+**133. MARIO:** (solo) La segunda entrada fue el nueve de julio, a las 06:45, en el mismo vuelo, por la puerta cuatro y con el mismo asiento.
+*(혼잣말) 두 번째 입국은 7월 9일 06:45, 같은 항공편에 4번 게이트, 같은 좌석이었다.*
 
 **134. MARIO:** (solo) Seis días entre una y otra. Y entre una y otra no hay ninguna salida registrada de España.
 *(혼잣말) 두 입국 사이가 엿새인데, 그 사이 스페인 출국 기록은 하나도 없어.*

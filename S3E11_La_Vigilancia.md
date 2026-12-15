@@ -55,11 +55,11 @@
 **11. DANI:** Entonces nos ★turnaremos: yo de seis a doce, tú de doce a dieciocho.
 *그럼 번갈아 하죠. 저는 여섯 시부터 열두 시, 마리오는 열두 시부터 열여덟 시.*
 
-**12. MARIO:** Y el cuaderno: hora exacta, ventana, acción. Nada de adjetivos.
-*그리고 일지는 정확한 시각, 창문, 행동. 형용사는 쓰지 마.*
+**12. MARIO:** Y en el cuaderno apuntas la hora exacta, la ventana y la acción, sin adjetivos.
+*그리고 수첩에는 정확한 시각, 창문, 행동을 적어. 형용사는 쓰지 말고.*
 
-**13. DANI:** «06:04, tercero C, persiana cerrada, luz apagada.» ¿Así?
-*"06시 04분, 3층 C호, 블라인드 닫힘, 불 꺼짐." 이렇게요?*
+**13. DANI:** Entonces escribo: «a las 06:04, en el tercero C, la persiana está cerrada y la luz apagada». ¿Así?
+*그럼 이렇게 쓰는 거죠. «06:04, 3층 C호, 블라인드가 닫혀 있고 불이 꺼져 있음». 이렇게요?*
 
 **14. MARIO:** Así. Y ★ir apuntando todo lo que cambie, aunque parezca tonto.
 *그렇게. 그리고 바뀌는 건 바보 같아 보여도 전부 기록해 둬.*
@@ -107,8 +107,8 @@
 **27. MARIO:** ¿Se acuerda de su cara?
 *얼굴이 기억나십니까?*
 
-**28. PANADERA:** Cuarenta y tantos. Delgado, una bolsa de deporte. La cara... no sé, una cara de nada.
-*사십 대쯤. 말랐고 운동 가방을 들었어요. 얼굴은... 글쎄, 아무 특징 없는 얼굴이었어요.*
+**28. PANADERA:** Tendría cuarenta y tantos años, era delgado y llevaba una bolsa de deporte. La cara... no sé, una cara de nada.
+*마흔 몇 살쯤 됐고 말랐고 운동 가방을 들고 있었어. 얼굴은... 글쎄, 아무 특징 없는 얼굴이야.*
 
 **29. MARIO:** Una cara de nada. Eso, a veces, es lo más útil.
 *아무 특징 없는 얼굴이라. 그게 때로는 가장 쓸모 있죠.*
@@ -132,8 +132,8 @@
 **34. MARIO:** ¿Qué hora es? Apunta.
 *몇 시야? 적어.*
 
-**35. DANI:** Nueve treinta y dos. La cortina se ha movido unos cinco centímetros. Después, nada.
-*아홉 시 삼십이 분. 커튼이 오 센티미터쯤 움직였어요. 그 후엔 아무것도 없어요.*
+**35. DANI:** Son las nueve y treinta y dos. La cortina se ha movido unos cinco centímetros y después, nada.
+*아홉 시 삼십이 분이에요. 커튼이 오 센티미터쯤 움직였고, 그 뒤로는 아무것도 없어요.*
 
 **36. MARIO:** ¿Una mano? ¿Una corriente de aire?
 *손입니까? 바람입니까?*
@@ -150,8 +150,8 @@
 **40. MARIO:** No es locura. Es costumbre. En una vigilancia solo cuenta lo que cambia.
 *미친 게 아니야. 습관이지. 감시에서 중요한 건 바뀌는 것뿐이야.*
 
-**41. DANI:** Entonces anoto: «09:32, cortina, cinco centímetros.» ¿Y si no vuelve a moverse?
-*그럼 적을게요. "09:32, 커튼, 오 센티미터." 다시 안 움직이면요?*
+**41. DANI:** Entonces anoto: «a las 09:32, la cortina se mueve cinco centímetros». ¿Y si no vuelve a moverse?
+*그럼 이렇게 적을게요. «09:32, 커튼이 오 센티미터 움직임». 다시 안 움직이면요?*
 
 **42. MARIO:** Entonces anoto que no volvió a moverse. Un vacío también es un dato.
 *그럼 다시 움직이지 않았다고 적지. 빈칸도 자료야.*
@@ -211,8 +211,8 @@
 **59. MARIO:** Roque, ¿conoce usted a los de enfrente? El bloque del catorce.
 *로케 씨, 맞은편 14번지 사람들 아세요?*
 
-**60. ROQUE:** Poca gente. Un cliente nuevo vino el sábado. Cuarenta y pico, gorra, mucha prisa.
-*사람이 적어요. 토요일에 신규 손님이 왔죠. 사십 대 중반, 모자, 엄청 서두르고.*
+**60. ROQUE:** Poca gente. El sábado vino un cliente nuevo, de unos cuarenta y pico años, con gorra y mucha prisa.
+*사람이 별로 없어. 토요일에 새 손님이 왔는데, 마흔 몇 살쯤에 모자를 쓰고 몹시 바빠 보였어.*
 
 **61. MARIO:** ¿Qué se hizo?
 *뭘 했습니까?*
@@ -245,8 +245,8 @@
 **69. MARIO:** ¿Hay novedades? Soy el relevo de Dani.
 *새 소식 있나? 다니 교대로 왔다.*
 
-**70. DANI:** Dos. Primera: a las doce cuarenta, el contador del portal. Segunda: a la una y diez, un ruido de ducha.
-*두 개요. 첫째, 열두 시 사십 분에 현관 계량기. 둘째, 한 시 십 분에 샤워 소리요.*
+**70. DANI:** Hay dos novedades. La primera es que a las doce cuarenta miraron el contador del portal, y la segunda, que a la una y diez se oyó un ruido de ducha.
+*새 소식이 두 가지 있어요. 첫째는 12:40에 현관 계량기를 확인했다는 것이고, 둘째는 1:10에 샤워 소리가 났다는 거예요.*
 
 **71. MARIO:** ¿Un ruido? ¿Cómo lo sabes desde aquí?
 *소리? 여기서 어떻게 알아?*
@@ -254,8 +254,8 @@
 **72. DANI:** Las tuberías de la fachada. Cuando abre el agua, vibran. Lo noto en el cristal.
 *외벽 배관이요. 물을 틀면 진동해요. 유리로 느껴져요.*
 
-**73. MARIO:** Anótalo: «13:10, agua». Una persona viva, entonces.
-*적어. "13:10, 물." 그럼 사람이 살아 있다는 거네.*
+**73. MARIO:** Anótalo: «a las 13:10, se oye el agua». Hay una persona viva, entonces.
+*적어 둬. «13:10, 물소리가 남». 그럼 사람이 살아 있다는 거네.*
 
 **74. DANI:** Una persona o una tubería. Yo prefiero lo primero.
 *사람이든 배관이든. 저는 전자가 좋아요.*
@@ -263,8 +263,8 @@
 **75. MARIO:** ¿Y qué se ve en la ventana ★a bote pronto?
 *그리고 얼핏 보기에 창문에 뭐가 보여?*
 
-**76. DANI:** A grandes rasgos, un sofá y una lámpara de pie. Nada más. Sin cuadros, sin libros.
-*육안으로는 소파와 스탠드뿐이에요. 그림도, 책도 없어요.*
+**76. DANI:** A grandes rasgos, veo un sofá y una lámpara de pie, y nada más: no hay cuadros ni libros.
+*대충 보면 소파와 스탠드 조명이 보이고 그게 다예요. 그림도 책도 없어요.*
 
 **77. MARIO:** Un piso para esperar: sillas y silencio.
 *기다리는 집이군. 의자와 침묵뿐이야.*
@@ -401,23 +401,23 @@
 
 ## 장면 8 — 🕐 D-3 23:40 · 맞은편 집, 거실 (화요일 밤)
 
-**118. MARIO:** (solo, en voz baja) Veintitrés cuarenta. Luz del salón, apagada.
-*(혼자, 낮은 목소리로) 23시 40분. 거실 불 꺼짐.*
+**118. MARIO:** (solo, en voz baja) Son las veintitrés cuarenta y la luz del salón del tercero C está apagada.
+*(혼자, 낮은 목소리로) 스물세 시 사십 분이고 3층 C호 거실 불은 꺼져 있다.*
 
-**119. MARIO:** Veintitrés cuarenta y dos. Luz del dormitorio... nada. Dos luces, un horario.
-*23시 42분. 침실 불... 변화 없음. 불 두 개, 하나의 시간표.*
+**119. MARIO:** A las veintitrés cuarenta y dos tampoco hay luz en el dormitorio, así que tengo dos luces apagadas y un horario.
+*스물세 시 사십이 분에도 침실에는 불이 없다. 꺼진 불이 둘이고 거기에 시간표가 있다.*
 
-**120. MARIO:** Veintitrés cincuenta. Un coche aparca delante del catorce. Matrícula con tres letras. Lo apunto.
-*23시 50분. 14번지 앞에 차 한 대가 선다. 번호판 세 글자. 적는다.*
+**120. MARIO:** A las veintitrés cincuenta un coche aparca delante del catorce. Tiene matrícula con tres letras y la apunto.
+*스물세 시 오십 분에 자동차 한 대가 14번지 앞에 선다. 번호판에 글자가 세 개 있고, 적어 둔다.*
 
 **121. MARIO:** ★A lo lejos se oye otro motor. Nadie baja del coche. El motor sigue en marcha un minuto. Después, se apaga.
 *아무도 내리지 않는다. 시동은 일 분간 켜져 있다가 꺼진다.*
 
-**122. MARIO:** Cero cero diez. Una persona sale del coche, mira a ambos lados y entra en el portal.
-*00시 10분. 한 사람이 차에서 내려 양쪽을 살피고 현관으로 들어간다.*
+**122. MARIO:** A las cero cero diez una persona sale del coche, mira a ambos lados y entra en el portal.
+*00시 10분에 한 사람이 차에서 내려 양쪽을 살피고 현관으로 들어간다.*
 
-**123. MARIO:** Cero cero doce. Se enciende la escalera. Cero cero catorce. Se apaga. Ha llegado a su piso.
-*00시 12분. 계단 불이 켜진다. 00시 14분. 꺼진다. 자기 층에 도착했다.*
+**123. MARIO:** A las cero cero doce se enciende la escalera y a las cero cero catorce se apaga, así que ya ha llegado a su piso.
+*00시 12분에 계단 불이 켜지고 00시 14분에 꺼진다. 자기 집에 도착한 것이다.*
 
 **124. MARIO:** El tercero C sigue sin luz. Esa persona no ha subido al tercero C.
 *3층 C호는 여전히 불이 없다. 그 사람은 3층 C호로 가지 않았다.*
@@ -428,8 +428,8 @@
 **126. MARIO:** Una hora después, la escalera vuelve a encenderse... y la persona sale por el portal con las manos vacías.
 *한 시간 후 계단 불이 다시 켜지고 그 사람이 빈손으로 현관을 나온다.*
 
-**127. MARIO:** Cero uno cuarenta. El coche arranca. Matrícula, hora, dirección, tres letras. Todo en el cuaderno.
-*01시 40분. 차가 출발한다. 번호판, 시각, 방향, 세 글자. 전부 일지에.*
+**127. MARIO:** A las cero uno cuarenta el coche arranca. Tengo todo en el cuaderno: la matrícula, la hora, la dirección y las tres letras.
+*01시 40분에 차가 출발한다. 번호판, 시각, 주소, 글자 세 개까지 전부 수첩에 있다.*
 
 **128. MARIO:** (solo) Dani acierta: aquí lo importante es lo que cambia. Y ahora ha cambiado algo.
 *(혼잣말) 다니 말이 맞아. 여기선 바뀌는 게 중요한데 지금 뭔가 바뀌었어.*
@@ -444,8 +444,8 @@
 
 ## 장면 9 — 🕐 D-2 05:50 · 맞은편 집, 거실 (수요일 새벽)
 
-**131. MARIO:** (solo) Cinco cincuenta. La cortina del tercero C está abierta. Del todo.
-*(혼자) 05시 50분. 3층 C호 커튼이 열려 있다. 활짝.*
+**131. MARIO:** (solo) Son las cinco cincuenta y la cortina del tercero C está abierta del todo.
+*(혼자) 다섯 시 오십 분이고 3층 C호 커튼이 활짝 열려 있다.*
 
 **132. MARIO:** La luz está encendida. El sofá está en su sitio. La lámpara de pie, también. Pero no hay nadie.
 *불이 켜져 있다. 소파는 제자리, 스탠드도 그대로. 하지만 아무도 없다.*
@@ -456,8 +456,8 @@
 **134. DANI:** (con sueño) ¿Qué hora es? ¿Me he dormido?
 *(졸린 목소리로) 몇 시예요? 제가 잤나요?*
 
-**135. MARIO:** Cinco cincuenta y dos. Mira la ventana del tercero C.
-*05시 52분. 3층 C호 창문을 봐.*
+**135. MARIO:** Son las cinco cincuenta y dos. Mira la ventana del tercero C.
+*다섯 시 오십이 분이야. 3층 C호 창문을 봐.*
 
 **136. DANI:** Está vacía. La cortina... ¿quién la ha abierto?
 *비어 있어요. 커튼... 누가 열었죠?*

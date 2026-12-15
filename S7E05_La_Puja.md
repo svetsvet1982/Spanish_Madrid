@@ -309,8 +309,8 @@
 **87. MARIO:** (solo) Una y cinco de la tarde. El hombre del pañuelo abre, como era de esperar. Hasta aquí es el mismo guion de todos los lotes.
 *(혼자) 오후 1시 5분. 목도리 남자가 연다. 예상대로다. 여기까지는 모든 로트와 같은 대본이다.*
 
-**88. AMADEO:** Sesenta mil, gracias. Setenta mil por teléfono, línea cuatro. Ochenta mil en la sala. Noventa mil. ¿Cien mil? Cien mil por teléfono, línea cuatro.
-*6만, 감사합니다. 전화 4번 선에서 7만. 장내에서 8만. 9만. 10만 계십니까? 전화 4번 선에서 10만.*
+**88. AMADEO:** Gracias por el último gesto, tengo sesenta mil. Ahora la línea cuatro, por teléfono, sube a setenta mil, y en la sala alguien responde con ochenta mil. Seguimos subiendo: noventa mil, y la línea cuatro se atreve con los cien mil, que nos acaba de confirmar su cliente.
+*6만 유로를 부르신 손님께 감사합니다. 이제 전화 4번 선이 7만으로 올리고, 장내에서 누군가 8만으로 받습니다. 계속 올라가서 9만이 되었고, 전화 4번 선이 10만을 부르는데 방금 그쪽 고객이 확인해 주었습니다.*
 
 **89. MARIO:** (solo) Línea cuatro entra con fuerza. Lupita pronuncia el número con una voz distinta, más baja, como si repitiera algo que el cliente le dicta en el oído. Anoto: una y diez, línea cuatro, ciento mil.
 *(혼자) 4번 선이 세게 들어온다. 루피타는 평소와 다른 낮은 목소리로 번호를 말한다. 마치 고객이 귀에 불러 주는 걸 따라 하는 듯이. 적자. 1시 10분, 4번 선, 10만.*
@@ -333,8 +333,8 @@
 **95. AMADEO:** Ciento ochenta mil euros a la una... a las dos... y ★a punto de adjudicar, damas y caballeros, esto es una oportunidad que no se repite...
 *18만 유로 하나... 둘... 막 낙찰하려는 순간입니다, 신사 숙녀 여러분, 이런 기회는 다시 오지 않습니다...*
 
-**96. LUPITA:** ¡Línea tres! Ciento ochenta y cinco mil euros.
-*3번 선입니다! 18만 5천 유로.*
+**96. LUPITA:** ¡La línea tres entra en la puja! Ofrecen ciento ochenta y cinco mil euros, señor, y lo digo con toda la calma del mundo.
+*3번 선이 경매에 뛰어들었습니다! 18만 5천 유로를 부르고 있고, 저는 아주 침착하게 전하는 겁니다.*
 
 **97. AMADEO:** Ciento ochenta y cinco mil por teléfono, línea tres, ★en el último suspiro. ¿Alguien en la sala mejora ciento ochenta y cinco mil?
 *전화 3번 선에서 18만 5천, 마지막 순간에. 장내에서 18만 5천을 넘길 분 계십니까?*
@@ -342,11 +342,11 @@
 **98. PAÑUELO:** Ciento noventa.
 *19만.*
 
-**99. AMADEO:** Ciento noventa mil. Línea tres, ¿ciento noventa y cinco?
-*19만. 3번 선, 19만 5천 부르시겠습니까?*
+**99. AMADEO:** Tengo ciento noventa mil en la sala, así que le pregunto a la línea tres si quiere subir hasta los ciento noventa y cinco mil.
+*장내에 19만이 있으니, 3번 선에 19만 5천까지 올리시겠느냐고 묻겠습니다.*
 
-**100. LUPITA:** Ciento noventa y cinco mil, línea tres.
-*3번 선, 19만 5천.*
+**100. LUPITA:** La línea tres acepta y sube la oferta a ciento noventa y cinco mil, así que la sala tiene que responder ahora.
+*3번 선이 받아들여 19만 5천으로 올렸으니, 이제 장내가 답해야 합니다.*
 
 **101. AMADEO:** Ciento noventa y cinco mil por teléfono. ¿Doscientos mil? Nadie. A la una, a las dos, a las tres... ★adjudicado a la línea tres por ciento noventa y cinco mil euros. Muchas gracias a todos.
 *전화로 19만 5천. 20만 계십니까? 아무도 없습니다. 하나, 둘, 셋... 3번 선에 19만 5천 유로로 낙찰입니다. 모두 감사합니다.*

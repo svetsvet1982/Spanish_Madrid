@@ -217,8 +217,8 @@
 **59. ÓPTICO:** Eso es lo normal a partir de los treinta y cinco. Siéntese aquí y lea la fila de letras más pequeña que pueda. Con el ojo izquierdo tapado, por favor.
 *서른다섯 살부터는 흔한 일이에요. 여기 앉으셔서 읽을 수 있는 가장 작은 글자 줄을 읽어 보세요. 왼쪽 눈을 가리고요.*
 
-**60. MARIO:** E, F, P, T, O, Z... La última fila se me mezcla un poco.
-*E, F, P, T, O, Z... 마지막 줄은 조금 뒤섞여요.*
+**60. MARIO:** Las primeras letras las leo bien, pero en la última fila se me mezclan las que tienen forma parecida y me cuesta distinguirlas.
+*첫 글자들은 잘 읽는데, 마지막 줄에서는 모양이 비슷한 글자들이 섞여서 구분하기가 어렵습니다.*
 
 **61. ÓPTICO:** Tiene vista cansada leve, nada preocupante. Le recomiendo gafas de cerca con cristales ★antirreflejantes, porque si trabaja con luz de lámpara le van a evitar los destellos.
 *가벼운 노안이에요, 걱정할 건 아니고요. 가까이용 안경에 반사 방지 렌즈를 권해요. 램프 불빛으로 일하신다면 눈부심을 줄여 줄 거예요.*

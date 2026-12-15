@@ -301,8 +301,8 @@
 **85. DANI:** Buenos días. Necesito tres memorias USB y unas fundas de plástico.
 *안녕하세요. USB 메모리 세 개와 비닐 커버가 필요해요.*
 
-**86. DEPENDIENTE:** ¿De cuántos gigas? Tengo de ocho, de dieciséis y de treinta y dos.
-*몇 기가요? 8, 16, 32기가가 있어요.*
+**86. DEPENDIENTE:** ¿De cuántos gigas la quiere? Como de capacidad tenemos tres modelos, le recomiendo el mediano, que alcanza para casi todo.
+*용량은 얼마짜리로 하시겠어요? 세 가지 모델이 있는데 중간 것이 대부분 용도에 충분해서 추천드립니다.*
 
 **87. DANI:** De dieciséis. Y tres sobres acolchados, si tiene.
 *16이요. 그리고 완충 봉투도 세 개 있으면요.*

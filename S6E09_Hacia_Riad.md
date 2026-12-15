@@ -188,8 +188,8 @@
 **50. MARIO:** Me la llevo también. ¿Cuánto es todo?
 *그것도 살게요. 다 해서 얼마예요?*
 
-**51. JULIA:** La maleta, cincuenta y nueve euros; el adaptador, diecinueve; y la cortavientos, treinta y cinco. Son ciento trece euros con IVA. ¿Paga con tarjeta o en efectivo?
-*가방 59유로, 어댑터 19유로, 방풍 재킷 35유로로 부가세 포함 113유로입니다. 카드로 하시겠어요, 현금으로 하시겠어요?*
+**51. JULIA:** Entre la maleta, el adaptador y la cortavientos, el total es de ciento trece euros con IVA incluido. ¿Prefiere pagar con tarjeta o en efectivo?
+*가방, 어댑터, 방풍 재킷을 합하면 부가세 포함 113유로입니다. 카드로 하시겠어요, 현금으로 하시겠어요?*
 
 **52. MARIO:** En efectivo, y quisiera el tique en un sobre, por favor, que estoy de gastos de empresa y me piden hasta el papel de regalo.
 *현금으로요. 영수증은 봉투에 넣어 주세요. 회사 경비라서 포장지까지 달라고 하거든요.*

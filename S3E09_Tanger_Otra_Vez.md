@@ -304,7 +304,7 @@
 *7월 8일. 아로카의 "깨끗한" 출국 이틀 전이네요.*
 
 **84. KARIM:** El nueve lo llevo a la terminal del ferry. Sale el diez en el ★transbordador de las nueve.
-*9일에 페리 터미널로 가져갑니다. 10일 아홉 시 ★페리로 떠납니다.*
+*9일에 페리 터미널로 가져갑니다. 10일 아홉 시 페리로 떠납니다.*
 
 **85. MARIO:** ¿Tánger–Algeciras?
 *탕헤르–알헤시라스요?*
@@ -322,7 +322,7 @@
 *그다음엔 누가 맡죠?*
 
 **90. KARIM:** Una empresa de mensajería con oficina en el puerto. El ★expedidor figura como una compañía fantasma.
-*항구에 사무실이 있는 택배 회사요. ★발송인은 유령 회사로 되어 있죠.*
+*항구에 사무실이 있는 택배 회사요. 발송인은 유령 회사로 되어 있죠.*
 
 **91. MARIO:** ¿El nombre de la empresa fantasma?
 *유령 회사 이름은요?*

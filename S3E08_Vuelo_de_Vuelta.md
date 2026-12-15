@@ -287,7 +287,7 @@
 *퍼즐 맞아요. 공항 조각으로 된.*
 
 **80. PASAJERA:** Bueno, yo me duermo en cuanto ★despegamos. Despiérteme si hay comida.
-*저는 ★이륙하자마자 잠들어요. 식사 나오면 깨워 주세요.*
+*저는 이륙하자마자 잠들어요. 식사 나오면 깨워 주세요.*
 
 **81. MARIO:** Se lo prometo. Si hay comida, la despierto. Si hay turbulencias, también.
 *약속할게요. 식사가 나오면 깨울게요. 난기류가 있어도요.*

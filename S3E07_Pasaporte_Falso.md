@@ -123,7 +123,7 @@
 *파리드는 신중해. 덕분에 변호사들과 문제가 안 생기지.*
 
 **32. FARID:** Ahora la ★fecha de expedición: tres de febrero del año pasado. ¿Y hasta cuándo ★estar en vigor?
-*이제 ★발급일: 작년 2월 3일. 그럼 언제까지 유효한가요?*
+*이제 발급일: 작년 2월 3일. 그럼 언제까지 유효한가요?*
 
 **33. MARIO:** Aquí pone que ★caduca en nueve años, es decir, hay tiempo de sobra.
 *여기엔 구 년 뒤에 만료된다고 되어 있으니, 시간은 넉넉하네요.*
@@ -237,7 +237,7 @@
 *잠깐 닫을게요. 뒤로 오세요. 여기선 아무도 안 들어요.*
 
 **66. SALMA:** Ese hombre venía casi todos los días. Era un ★cliente habitual, de los que no regatean.
-*그 남자는 거의 매일 왔어요. 흥정하지 않는 ★단골 손님이었죠.*
+*그 남자는 거의 매일 왔어요. 흥정하지 않는 단골 손님이었죠.*
 
 **67. MARIO:** ¿Cómo pagaba?
 *어떻게 결제했나요?*

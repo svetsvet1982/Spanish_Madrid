@@ -508,7 +508,7 @@
 
 ## 시즌 1 A–Z 색인
 
-(핵심 표현 201개 · 제1~15화)
+(핵심 표현 200개 · 제1~15화)
 
 ### A
 
@@ -725,7 +725,6 @@
 | poner la mano en el fuego por | ~을 걸고 장담하다 | 9화 128턴 |
 | Poner la mesa | 상을 차리다 | 15화 109턴 |
 | poner las cartas sobre la mesa | 카드를 다 보여 주다, 솔직히 털어놓다 | 11화 3턴 |
-| Póngame | 주세요 (주문할 때) | 11화 55턴 |
 | Póngame… | ~ 주세요 (가게에서 주문) | 5화 8턴 |
 | Por cierto | 그런데 / 참 | 2화 26턴 |
 | por el rabillo del ojo | 곁눈질로 | 7화 107턴 |

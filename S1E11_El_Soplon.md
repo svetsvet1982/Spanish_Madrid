@@ -2,7 +2,7 @@
 ## El Soplón (제보자)
 
 - 난이도: A2 + B1 (일상 장면은 A2, 제보자 접촉 장면은 B1 — 긴 문장·조건문·가정 표현 증가)
-- 분량: 140턴 / 10장면 / 핵심 표현 14개 (★ 표시)
+- 분량: 140턴 / 10장면 / 핵심 표현 13개 (★ 표시)
 - 이번 화 첩보 기술: **제보자 접촉(핸들링)** — 조건을 듣고, 지킬 수 없는 약속은 하지 않으며, 만남의 장소·신호·탈출로를 먼저 정한다
 - 일상 대화 장면: 장면 5 (메손 식당 메뉴 주문)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
@@ -201,7 +201,7 @@
 **54. CAMARERO:** ¿Y para beber?
 *음료는요?*
 
-**55. MARIO:** ★Póngame una cerveza sin alcohol y una botella de agua con gas.
+**55. MARIO:** Póngame una cerveza sin alcohol y una botella de agua con gas.
 *무알코올 맥주 한 잔이랑 탄산수 한 병 주세요.*
 
 **56. RAÚL:** Para mí, vino tinto de la casa. Una copa pequeña.
@@ -481,7 +481,7 @@
 
 ---
 
-## 핵심 표현 (14개)
+## 핵심 표현 (13개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -492,13 +492,12 @@
 | 5 | de primero / de segundo | 첫 접시로 / 두 번째 접시로 | 50 |
 | 6 | Para mí | 저는 (~로 할게요) | 50 |
 | 7 | para chuparse los dedos | 손가락까지 빨 만큼 맛있는 | 52 |
-| 8 | Póngame | 주세요 (주문할 때) | 55 |
-| 9 | Que aproveche | 맛있게 드세요 | 59 |
-| 10 | Vayamos al grano | 본론으로 들어갑시다 | 64 |
-| 11 | darle vueltas | 곰곰이 되새기다 | 112 |
-| 12 | correr un riesgo | 위험을 감수하다 | 113 |
-| 13 | No hay vuelta atrás | 되돌릴 수 없다 | 114 |
-| 14 | a cambio de | ~의 대가로, ~와 교환으로 | 118 |
+| 8 | Que aproveche | 맛있게 드세요 | 59 |
+| 9 | Vayamos al grano | 본론으로 들어갑시다 | 64 |
+| 10 | darle vueltas | 곰곰이 되새기다 | 112 |
+| 11 | correr un riesgo | 위험을 감수하다 | 113 |
+| 12 | No hay vuelta atrás | 되돌릴 수 없다 | 114 |
+| 13 | a cambio de | ~의 대가로, ~와 교환으로 | 118 |
 
 ## 에피소드 말미 반전
 라울을 만난 것을 아무에게도 말하지 않았는데, 모르는 번호가 아토차역 접선 시각과 암구호 "몇 시예요?"를 정확히 문자로 보내 온다. 라울의 "사서"는 누구의 문자인가, 그리고 누가 점심 식사를 알고 있는가. 다음 화, 마리오는 브러시 패스를 위해 아토차역으로 향한다.

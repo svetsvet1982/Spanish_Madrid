@@ -393,8 +393,8 @@
 **114. DANI:** El veintitrés da una entrevista de televisión y el veinticuatro es la firma.
 *23일에는 텔레비전 인터뷰가 있고 24일이 서명식입니다.*
 
-**115. RAMÓN:** El veinticinco regresa a su circunscripción. En total son cinco días de agenda pública, de lunes a sábado.
-*25일에는 지역구로 돌아갑니다. 월요일부터 토요일까지, 공개 일정은 모두 닷새입니다.*
+**115. RAMÓN:** El veinticinco regresa a su circunscripción. En total son seis días de agenda pública, de lunes a sábado.
+*25일에는 지역구로 돌아갑니다. 월요일부터 토요일까지, 공개 일정은 모두 엿새입니다.*
 
 **116. MARIO:** Contrato de alquiler: del veinte al veinticinco de julio. Coincide hasta el último día.
 *임대 계약은 7월 20일부터 25일까지입니다. 마지막 날까지 일치해요.*
@@ -463,8 +463,8 @@
 **136. DANI:** (mensaje de voz) Mario, el perito confirma: dos firmas distintas imitando la misma mano. Hay dos personas.
 *(음성 메시지) 마리오, 감정사가 확인했어요. 같은 필체를 흉내 낸 서로 다른 서명 둘이에요. 사람이 둘이에요.*
 
-**137. MARIO:** Entonces son dos personas, un piso y cinco días. Mañana a las seis estaré enfrente.
-*그러니까 두 사람, 집 한 채, 닷새군요. 내일 여섯 시에 맞은편에 가 있겠습니다.*
+**137. MARIO:** Entonces son dos personas, un piso y seis días. Mañana a las seis estaré enfrente.
+*그러니까 두 사람, 집 한 채, 엿새군요. 내일 여섯 시에 맞은편에 가 있겠습니다.*
 
 **138. MARIO:** (solo) Si Arévalo no es el único que tiene agenda, entonces ¿quién más tiene fecha en este calendario?
 *(혼잣말) 아레발로만 일정이 있는 게 아니라면, 이 달력에 날짜가 걸린 사람이 또 누구지?*

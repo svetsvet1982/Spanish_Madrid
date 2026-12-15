@@ -184,8 +184,8 @@
 **49. DANI:** Entonces ya tenemos un criterio: una fecha vale cuando se puede leer de dos maneras sin cambiar de día. Las que cambian de día se quedan en la lista de dudas.
 *그럼 기준이 생겼네요. 날짜가 두 방식으로 읽혀도 날이 바뀌지 않을 때 유효하다는 거죠. 날이 바뀌는 것은 의심 목록에 남기고요.*
 
-**50. SIDI:** En mi registro de llaves, las fechas llevan el nombre del mes en francés y el día en cifras. «Le onze février» en una columna, y al lado la hora en veinticuatro horas. Es fácil de leer.
-*제 열쇠 대장에서는 날짜에 프랑스어로 월 이름을 쓰고 일은 숫자로 씁니다. 한 열에 "2월 11일", 그 옆에 24시간제 시각을 적죠. 읽기 쉽습니다.*
+**50. SIDI:** En mi registro de llaves, las fechas llevan el nombre del mes en letras y el día en cifras. «Once de febrero» en una columna, y al lado la hora en veinticuatro horas. Es fácil de leer.
+*제 열쇠 대장에서는 날짜에 월 이름을 글자로 쓰고 일은 숫자로 씁니다. 한 열에 "2월 11일", 그 옆에 24시간제 시각을 적죠. 읽기 쉽습니다.*
 
 **51. MARIO:** Eso nos ayuda mucho. Señor Diouf, ¿puede enviarnos ahora las diez páginas de su copia que tienen fechas en febrero y marzo? Nos servirán para la primera tanda de pruebas.
 *큰 도움이 되겠습니다. 디우프 씨, 2월과 3월 날짜가 있는 사본 열 페이지를 지금 보내 주실 수 있나요? 첫 번째 대조 묶음에 쓰겠습니다.*
@@ -218,10 +218,10 @@
 **59. DANI:** El once de febrero. Está en C con un número de vuelo y la inicial Z, y en D con el mismo vuelo, el mismo día y una cruz en el margen.
 *2월 11일이에요. C에는 항공편 번호와 약호 Z와 함께 있고, D에도 같은 항공편, 같은 날짜로 있고 여백에 십자가 있어요.*
 
-**60. MARIO:** ¿Y en N? Busca el once de febrero, o «onze février», en el registro de llaves.
-*N에는요? 열쇠 대장에서 2월 11일, 즉 "onze février"를 찾아봐. *
+**60. MARIO:** ¿Y en N? Busca el once de febrero en el registro de llaves.
+*N에는요? 열쇠 대장에서 2월 11일을 찾아봐.*
 
-**61. DANI:** Aquí está: «11 février, 06:40, almacén 4, llave retirada, inicial Z, devuelta a las 13:10». Coincide el día, y la inicial también.
+**61. DANI:** Aquí está: «11 de febrero, 06:40, almacén 4, llave retirada, inicial Z, devuelta a las 13:10». Coincide el día, y la inicial también.
 *여기 있어요. "2월 11일 06:40, 4번 창고, 열쇠 반출, 약호 Z, 13:10 반납". 날짜가 일치하고 약호도 같아요.*
 
 **62. MARIO:** Anótalo como primer cruce triple, pero sin escribir nada más. No sabemos qué había en el almacén ni qué relación tiene con el vuelo; sabemos solo que los tres libros nombran el mismo día.

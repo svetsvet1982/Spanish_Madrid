@@ -163,8 +163,8 @@
 
 ## 장면 4 — 🕐 D-1 11:30 · 마드리드·알제, 전화 통화
 
-**43. NADIR:** Bonjour, Mario. Perdón, buenos días. Mi español todavía está en pijama.
-*봉주르, 마리오. 아니, 좋은 아침. 내 스페인어는 아직 잠옷 차림이군요.*
+**43. NADIR:** Buenos días, Mario. Perdón, mi español todavía está en pijama.
+*좋은 아침, 마리오. 내 스페인어는 아직 잠옷 차림이군요.*
 
 **44. MARIO:** Buenos días, Nadir. ¿Qué hora es allí?
 *좋은 아침입니다, 나디르. 거기는 몇 시죠?*
@@ -199,7 +199,7 @@
 **54. MARIO:** Siempre que el otro no tenga uno mejor.
 *상대가 더 좋은 시간표를 갖고 있지 않다면요.*
 
-**55. NADIR:** Touché. Hasta mañana, Mario. Que el reloj os sea favorable.
+**55. NADIR:** Me ha pillado. Hasta mañana, Mario. Que el reloj os sea favorable.
 *한 방 맞았군요. 내일 봅시다, 마리오. 시계가 당신들 편이기를.*
 
 ---

@@ -92,7 +92,7 @@
 **21. MARIO:** Entonces tengo el taxi y mis zapatos. Me hace falta un cargador de móvil, porque el mío se me ha quedado en el avión. ¿Venden alguno en el hotel?
 *그럼 택시와 신발이 있네요. 휴대폰 충전기가 필요한데 제 건 비행기에 두고 왔어요. 호텔에서 파나요?*
 
-**22. RECEPCIONISTA:** Aquí le decimos «celular», pero la tienda del lobby tiene cargadores para cualquier teléfono. Le dejo un cupón de descuento por ser su primera noche con nosotros. Aquí tiene la tarjeta de su cuarto, el doce cero siete, y el desayuno es de seis a diez.
+**22. RECEPCIONISTA:** Aquí le decimos «celular», pero la tienda del vestíbulo tiene cargadores para cualquier teléfono. Le dejo un cupón de descuento por ser su primera noche con nosotros. Aquí tiene la tarjeta de su cuarto, el doce cero siete, y el desayuno es de seis a diez.
 *여기선 celular라고 하지만 로비 가게에 어떤 전화기용이든 충전기가 있어요. 첫날 밤 손님께 할인 쿠폰을 드릴게요. 여기 객실 카드, 1207호입니다. 아침 식사는 6시부터 10시까지고요.*
 
 **23. MARIO:** Muchísimas gracias, Olga. Una cosa más: ¿me puede recomendar un sitio cercano donde tomar un buen café cubano? He oído que es casi una religión.
@@ -129,7 +129,7 @@
 **32. MARIO:** De Madrid, Yanet, y solo me falta medio mundo. Esta es mi primera vez en Miami. Dime una cosa: ¿cómo se pide aquí un café con leche? Porque en el hotel me dijeron que cada café tiene tres nombres.
 *마드리드에서요, 야넷, 그리고 절반만 남았어요. 마이애미는 처음이에요. 하나 알려 줘요. 여기선 카페 콘 레체를 어떻게 주문해요? 호텔에서 커피마다 이름이 세 개라고 했어요.*
 
-**33. CAMARERA:** Mira, mi vida: el cafecito es el espresso chiquito y dulce, el cortadito lleva un poquito de leche, el café con leche es más largo, y la colada es un vaso grande de espresso para compartir con cuatro. Si pides un «americano» te miran como si hubieras pedido sopa.
+**33. CAMARERA:** Mira, mi vida: el cafecito es el café solo, chiquito y dulce, el cortadito lleva un poquito de leche, el café con leche es más largo, y la colada es un vaso grande de café solo para compartir con cuatro. Si pides un «americano» te miran como si hubieras pedido sopa.
 *이봐요, 자기. cafecito는 작고 달콤한 에스프레소, cortadito는 우유를 조금 넣고, café con leche는 더 길고, colada는 네 명이 나눠 마시는 큰 에스프레소 한 잔이에요. "아메리카노"를 주문하면 수프를 시킨 듯 쳐다봐요.*
 
 **34. MARIO:** Muy claro. Y aquí en Miami, ¿cómo se saluda a un amigo? Mañana tengo que saludar a un señor que habla español de varios países a la vez, y no quiero meter la pata en el primer minuto.

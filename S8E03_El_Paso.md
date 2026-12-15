@@ -350,7 +350,7 @@
 **98. DANI:** Y hablando de lo que nos merecemos, esta noche invito yo. Con el dinero de las dietas, claro.
 *우리가 받을 자격에 대해 말하자면 오늘 밤은 제가 낼게요. 물론 출장비로요.*
 
-**99. MARIO:** Con una condición: que guardes el recibo y lo pegues en una hoja con la fecha. Si Administración me pregunta, no quiero tener que explicar una cena sin ticket.
+**99. MARIO:** Con una condición: que guardes el recibo y lo pegues en una hoja con la fecha. Si Administración me pregunta, no quiero tener que explicar una cena sin tique.
 *한 가지 조건. 영수증을 보관해 날짜 적힌 종이에 붙여. 행정과가 물으면 영수증 없는 저녁을 해명하고 싶지 않아.*
 
 **100. DANI:** Prometo ser un funcionario ejemplar. Aunque, si me lo permite, hoy me siento más cerca de un detective de novela que de un administrativo.

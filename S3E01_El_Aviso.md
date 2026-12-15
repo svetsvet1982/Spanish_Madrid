@@ -59,8 +59,8 @@
 **10. MARIO:** ¿De quién es?
 *누구 건데?*
 
-**11. DANI:** De Nadir Haddad, el enlace argelino. Está escrito en español, con alguna palabra en francés.
-*알제리 연락관 나디르 하다드요. 스페인어로 썼는데 프랑스어 단어가 좀 섞였어요.*
+**11. DANI:** De Nadir Haddad, el enlace argelino. Está escrito en español, con un tono muy formal.
+*알제리 연락관 나디르 하다드요. 스페인어로 썼는데 말투가 아주 격식을 차렸어요.*
 
 **12. MARIO:** Léelo en voz alta. Despacio.
 *소리 내서 읽어 줘. 천천히.*
@@ -230,13 +230,13 @@
 **61. MARIO:** (teléfono) ¿Nadir? Soy Mario Ibáñez, del CNI. He recibido su mensaje.
 *(전화) 나디르 씨? CNI의 마리오 이바녜스입니다. 메시지 받았습니다.*
 
-**62. NADIR:** Ah, Mario. Bonjour, perdón, buenos días. Gracias por llamar tan rápido.
-*아, 마리오. 봉주르, 아니 안녕하세요. 이렇게 빨리 전화 주셔서 고맙습니다.*
+**62. NADIR:** Ah, Mario. Buenos días. Gracias por llamar tan rápido.
+*아, 마리오. 안녕하세요. 이렇게 빨리 전화 주셔서 고맙습니다.*
 
 **63. MARIO:** Su aviso es serio. Necesito saber de dónde viene.
 *경고 내용이 심각합니다. 출처가 어디인지 알아야 합니다.*
 
-**64. NADIR:** Eso es un poco difícil, mon ami. Mi gente no quiere nombres en papel.
+**64. NADIR:** Eso es un poco difícil, amigo. Mi gente no quiere nombres en papel.
 *그건 좀 어렵습니다, 친구. 우리 쪽은 서류에 이름 남기는 걸 원치 않아요.*
 
 **65. MARIO:** No le pido un nombre. Le pido saber si esa persona estuvo allí, o si lo oyó de otro.
@@ -306,8 +306,8 @@
 **85. MARIO:** Dani, ¿y tú? ¿Qué sabes de él, de Nadir?
 *다니, 넌? 나디르에 대해 아는 게 있어?*
 
-**86. DANI:** Que usa el francés cuando está nervioso. En la última llamada dijo «bon» ocho veces.
-*긴장하면 프랑스어를 쓴다는 거요. 지난 통화에서 "봉"을 여덟 번 말했어요.*
+**86. DANI:** Que usa muletillas cuando está nervioso. En la última llamada dijo «bueno» ocho veces.
+*긴장하면 말버릇이 나온다는 거요. 지난 통화에서 "그러니까"를 여덟 번 말했어요.*
 
 **87. MARIO:** ¿Cuánto cuestan? Tengo que guardar el recibo, por costumbre.
 *얼마죠? 습관이라 영수증은 보관해야 해서.*

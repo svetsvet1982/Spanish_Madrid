@@ -14,7 +14,7 @@
 | **DANI** | 다니, CNI 후배 요원 (트럭 운전사로 위장) |
 | **ORIOL** | 오리올 카살스, 30대 후반, 항만 전산 관리자 |
 | **MERITXELL** | 메리첼 솔레르, 40대, 항만청 계약 담당 (전화) |
-| **FARMACÉUTICA** | 약사, 50대, 카탈루냐 억양 |
+| **FARMACÉUTICA** | 약사, 50대 |
 | **VENDEDOR** | 코드 판매자, 40대, 야광 조끼와 모자 차림 |
 | **GUARDIA** | 터미널 게이트 경비원 |
 
@@ -22,7 +22,7 @@
 
 ## 장면 1 — 바르셀로나, 약국 (목요일 08:45)
 
-**1. FARMACÉUTICA:** Bon dia. ¿Qué desea?
+**1. FARMACÉUTICA:** Buenos días. ¿Qué desea?
 *좋은 아침입니다. 무엇을 드릴까요?*
 
 **2. MARIO:** Buenos días. Dormí mal y me duele el estómago. Creo que son los nervios.
@@ -193,7 +193,7 @@
 **53. MERITXELL:** Entiendo. Le firmo el pase, pero solo hasta las doce de la noche.
 *이해해요. 출입증에 서명해 드리겠지만, 밤 열두 시까지만입니다.*
 
-**54. MARIO:** Más que suficiente. Gràcies.
+**54. MARIO:** Más que suficiente. Gracias.
 *충분합니다. 고마워요.*
 
 **55. MERITXELL:** Ten cuidado. Esta terminal de noche no es como de día.
@@ -204,7 +204,7 @@
 
 ---
 
-## 장면 5 — 바르셀로나 항, Terminal Sud (목요일 20:30)
+## 장면 5 — 바르셀로나 항, Terminal Sur (목요일 20:30)
 
 **57. DANI:** (por el pinganillo) Estoy dentro del camión. Hace frío y huele a gasoil.
 *(이어폰으로) 트럭 안입니다. 춥고 경유 냄새가 나요.*
@@ -218,7 +218,7 @@
 **60. MARIO:** ¿Le diste propina?
 *팁은 줬어?*
 
-**61. DANI:** Dos euros. Con ticket. Regla del recibo.
+**61. DANI:** Dos euros. Con tique. Regla del recibo.
 *이 유로요. 영수증 포함. 영수증 규칙이죠.*
 
 **62. MARIO:** Esa es la actitud.
@@ -414,8 +414,8 @@
 **120. MARIO:** ¿Qué ves?
 *뭐가 보여요?*
 
-**121. ORIOL:** Un escudo con una «E» y una «S». Y debajo, una frase en catalán: «Seguretat al teu costat».
-*"E"와 "S"가 있는 방패요. 그 아래 카탈루냐어 문구도 있어요: "당신 곁의 보안".*
+**121. ORIOL:** Un escudo con una «E» y una «S». Y debajo, una frase: «Seguridad a tu lado».
+*"E"와 "S"가 있는 방패요. 그 아래 문구도 있어요: "당신 곁의 보안".*
 
 **122. MARIO:** Escut Segur.
 *에스쿠트 세구르.*

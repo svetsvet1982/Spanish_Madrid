@@ -263,14 +263,14 @@
 **73. MARIO:** A ver, enséñame una. ¿Qué pone en la página treinta y uno? Parece un apunte hecho con prisa, pero la letra es bastante clara.
 *어디 보자, 하나 보여 줘. 31쪽엔 뭐라고 쓰여 있어? 급하게 적은 메모 같은데 글씨는 꽤 또렷하네.*
 
-**74. DANI:** Dice «Merci, c'est confirmé» y debajo, entre comillas, «jërëjëf». Eso no es francés, ¿verdad?
-*"Merci, c'est confirmé"라고 적혀 있고 그 아래 따옴표 안에 "jërëjëf"가 있어요. 이건 프랑스어가 아니죠?*
+**74. DANI:** En la página treinta y uno hay una frase corta de agradecimiento y debajo, entre comillas, una sola palabra que no parece francesa. ¿De qué lengua será?
+*31쪽에 짧은 감사 문구가 있고 그 아래 따옴표 안에 단어 하나가 있는데 프랑스어 같지 않아요. 무슨 언어일까요?*
 
-**75. MARIO:** No, es wolof. Si no me equivoco, significa «gracias», y es una palabra de Senegal. Habrá que pedir a un intérprete que lo verifique, porque ni tú ni yo vamos a improvisar traducciones en un expediente.
-*아니, 월로프어야. 내가 틀리지 않았다면 "고맙다"는 뜻이고 세네갈의 말이지. 통역사가 확인하도록 요청해야 해, 너도 나도 수사 기록에서 번역을 즉흥으로 하면 안 되니까.*
+**75. MARIO:** Me suena a wolof, una lengua de Senegal. Si no me equivoco, es otra forma de decir «gracias». Habrá que pedir a un intérprete que lo verifique, porque ni tú ni yo vamos a improvisar traducciones en un expediente.
+*월로프어 같아, 세네갈의 언어야. 내가 틀리지 않았다면 그것도 "고맙다"를 말하는 또 다른 방식이지. 통역사가 확인하도록 요청해야 해, 너도 나도 수사 기록에서 번역을 즉흥으로 하면 안 되니까.*
 
-**76. DANI:** Vale. Y la palabra árabe que aparece junto a una fecha, «hamdulillah», ¿también la anoto en la lista de términos dudosos?
-*알겠어요. 그리고 날짜 옆에 나오는 아랍어 "알함두릴라"도 의심 용어 목록에 적을까요?*
+**76. DANI:** Vale. Y la expresión árabe que aparece junto a una fecha, ¿también la anoto en la lista de términos dudosos?
+*알겠어요. 그리고 날짜 옆에 나오는 아랍어 표현도 의심 용어 목록에 적을까요?*
 
 **77. MARIO:** Esa sí la conozco: es una fórmula de agradecimiento, algo como «gracias a Dios». No tiene nada de sospechoso; es lo que dice mucha gente cuando una gestión sale bien. No marques como indicio lo que es una costumbre.
 *그건 알아: "신께 감사"라는 감사의 표현이야. 의심스러울 게 하나도 없어, 일이 잘 풀리면 많은 사람이 쓰는 말이지. 관습인 걸 단서로 표시하지 마.*

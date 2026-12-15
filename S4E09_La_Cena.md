@@ -151,7 +151,7 @@
 
 > 🕵️ 첩보 기술: (일상 장면, A2. 다니가 주문 순서와 누가 대신 주문하는지를 눈여겨본다.)
 
-**39. CAMARERO:** Bonsoir, messieurs. ¿Han tenido tiempo de mirar la carta? Les recomiendo el plato del día: lomo de ternera con salsa de cerveza y puré de patata.
+**39. CAMARERO:** Buenas noches, señores. ¿Han tenido tiempo de mirar la carta? Les recomiendo el plato del día: lomo de ternera con salsa de cerveza y puré de patata.
 *안녕하세요, 신사분들. 메뉴는 보셨나요? 오늘의 요리를 추천드려요. 맥주 소스를 곁들인 송아지 안심과 감자 퓌레예요.*
 
 **40. VALDES:** Para mí lo de siempre, por favor: el pescado del día, a la plancha y sin salsa.
@@ -354,10 +354,10 @@
 
 > 🕵️ 첩보 기술: (일상 장면, A2. 계산을 누가 하는지, 서명하는 사람이 누구인지를 눈여겨본다.)
 
-**100. CAMARERO:** ¿Les apetece algo de postre? Tenemos tarta de manzana tibia, mousse de chocolate belga y una selección de quesos.
+**100. CAMARERO:** ¿Les apetece algo de postre? Tenemos tarta de manzana tibia, mus de chocolate belga y una selección de quesos.
 *디저트 드시겠어요? 따뜻한 사과 타르트, 벨기에 초콜릿 무스, 치즈 모듬이 있어요.*
 
-**101. DANI:** Yo tomaré la mousse de chocolate, por favor. Y un té de menta.
+**101. DANI:** Yo tomaré el mus de chocolate, por favor. Y un té de menta.
 *저는 초콜릿 무스로 할게요. 그리고 민트티요.*
 
 **102. MARIO:** Para mí, solo un café solo. Con la cena que hemos tenido, no cabe nada más.

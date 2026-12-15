@@ -58,8 +58,8 @@
 **11. ESCUDERO:** Acepta a la primera y devuelve el favor con información, no con dinero. Una comida pagada crea una pequeña deuda, y a los hombres como Valdés les encanta que los demás les deban cosas pequeñas.
 *처음 권할 때 받아들이고, 호의는 돈이 아니라 정보로 갚아라. 식사 한 끼는 작은 빚을 만들고, 발데스 같은 사람은 남들이 자기에게 작은 빚을 지는 걸 아주 좋아한다.*
 
-**12. DANI:** Y de rapport, ¿qué pongo yo en mi informe? Porque «ha caído bien» no es un dato que se pueda medir con una regla.
-*그리고 래포는 제 보고서에 뭐라고 쓰죠? "호감을 샀다"는 자로 잴 수 있는 수치가 아니잖아요.*
+**12. DANI:** Y de la buena sintonía, ¿qué pongo yo en mi informe? Porque «ha caído bien» no es un dato que se pueda medir con una regla.
+*그리고 서로 잘 통하는 느낌은 제 보고서에 뭐라고 쓰죠? "호감을 샀다"는 자로 잴 수 있는 수치가 아니잖아요.*
 
 **13. ESCUDERO:** Mide tres cosas: cuántas veces se ríe, cuántas veces repite una palabra tuya y cuántas veces habla de sí mismo sin que se lo pidan. Cuando esos tres números suben, la puerta está abierta.
 *세 가지를 재라. 몇 번 웃는지, 네 말을 몇 번 따라 하는지, 묻지 않았는데 자기 얘기를 몇 번 하는지. 세 수치가 오르면 문이 열린 거다.*
@@ -364,7 +364,7 @@
 **103. MARIO:** Lo leeré. Pero te advierto que soy de los que encuentran errores hasta en los menús.
 *읽어 보겠습니다. 하지만 저는 메뉴판에서도 오류를 찾아내는 사람이라는 점은 알아 두세요.*
 
-**104. VALDÉS:** Precisamente por eso te lo envío. Hasta el jueves veinticinco, entonces. Brussels te va a encantar, Martín.
+**104. VALDÉS:** Precisamente por eso te lo envío. Hasta el jueves veinticinco, entonces. Bruselas te va a encantar, Martín.
 *바로 그래서 보내는 겁니다. 그럼 25일 목요일까지. 브뤼셀이 마음에 드실 거예요, 마르틴.*
 
 
@@ -472,8 +472,8 @@
 **134. MARIO:** Vale, mamá. Buenas noches. Te llamo el sábado.
 *알았어요, 엄마. 잘 자요. 토요일에 전화할게요.*
 
-**135. MARIO:** (solo) Valdés dice que «Brussels te va a encantar». Hasta hoy no había dicho una sola palabra en inglés en toda la comida. Mira por dónde.
-*(혼잣말) 발데스가 "브뤼셀이 마음에 드실 거예요"라고 했지. 오늘 점심 내내 영어는 한 마디도 안 했는데. 참 공교롭군.*
+**135. MARIO:** (solo) Valdés dice que «Bruselas te va a encantar». Lo ha dicho como quien ya lo ha repetido muchas veces, y hoy no me ha preguntado ni una sola vez si me apetece ir. Mira por dónde.
+*(혼잣말) 발데스가 "브뤼셀이 마음에 드실 거예요"라고 했지. 이미 여러 번 되풀이해 본 사람처럼 말했고, 오늘 가고 싶은지는 한 번도 묻지 않았어. 참 공교롭군.*
 
 **136. MARIO:** Primero me invita a comer, luego a Bruselas, luego me manda su presupuesto. Todo en menos de diez horas. Un hombre que corre así quiere que yo vea algo antes de que yo mismo lo busque.
 *처음엔 점심에 초대하고, 다음엔 브뤼셀에, 그다음엔 자기 예산안을 보내. 열 시간도 안 되는 사이에. 이렇게 서두르는 사람은 내가 스스로 찾기 전에 뭔가를 보여 주고 싶은 거야.*

@@ -272,8 +272,8 @@
 **77. MARIO:** Llámame si oyes un nombre.
 *이름이 들리면 전화해.*
 
-**78. KARIM:** Me sirve cualquier cosa que oigas: un nombre, una fecha o un número de teléfono. Salam, Mario.
-*네가 듣는 건 뭐든 도움이 돼. 이름이든 날짜든 전화번호든. 살람, 마리오.*
+**78. KARIM:** Me sirve cualquier cosa que oigas: un nombre, una fecha o un número de teléfono. Hasta pronto, Mario.
+*네가 듣는 건 뭐든 도움이 돼. 이름이든 날짜든 전화번호든. 곧 보자, 마리오.*
 
 ---
 

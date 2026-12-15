@@ -71,7 +71,7 @@
 **14. DANI:** ¿Qué incluye el continental?
 *콘티넨탈 조식에는 뭐가 포함되나요?*
 
-**15. CAMARERO:** Café o té, zumo de naranja natural, un croissant, pan con mantequilla y mermelada, y fruta de temporada. El buffet añade huevos, embutidos y queso.
+**15. CAMARERO:** Café o té, zumo de naranja natural, un cruasán, pan con mantequilla y mermelada, y fruta de temporada. El buffet añade huevos, embutidos y queso.
 *커피나 차, 생오렌지주스, 크루아상, 버터와 잼을 곁들인 빵, 제철 과일이에요. 뷔페에는 달걀, 햄류, 치즈가 추가되고요.*
 
 **16. MARIO:** Yo tomaré el continental, con un café solo. ¿Tenéis tostada con tomate, como en España?
@@ -296,7 +296,7 @@
 
 > 🕵️ 첩보 기술: (일상 장면, A2.)
 
-**82. DEPENDIENTA:** Bonjour. ¿Qué van a tomar? Tengo bocadillos de jamón y queso, de atún y de pollo con mayonesa.
+**82. DEPENDIENTA:** Buenas tardes. ¿Qué van a tomar? Tengo bocadillos de jamón y queso, de atún y de pollo con mayonesa.
 *안녕하세요. 뭐 드시겠어요? 햄치즈, 참치, 마요네즈 닭고기 샌드위치가 있어요.*
 
 **83. DANI:** Yo quiero uno de atún, por favor. ¿Lleva cebolla?
@@ -463,7 +463,7 @@
 **132. MARIO:** Y también quien instala los programas de los ordenadores de la biblioteca. O quien miró el historial de Ana. Apunta la hora exacta y haz una captura con el móvil de la lista actual, con el reloj del ordenador a la vista.
 *도서관 컴퓨터에 프로그램을 설치하는 사람도 알지. 아니면 아나의 이력을 본 사람도. 정확한 시각을 적고, 시계가 보이게 휴대폰으로 현재 목록을 캡처해 둬.*
 
-**133. DANI:** Hecho. Y, Mario, tengo en la mano un mensaje de Valdés: «Mañana a las ocho y media paso a recogeros. La cena es en un restaurante pequeño del barrio de Sablon. Os presentaré a un amigo argentino que os va a caer muy bien».
+**133. DANI:** Hecho. Y, Mario, tengo en la mano un mensaje de Valdés: «Mañana a las ocho y media paso a recogeros. La cena es en un restaurante pequeño del barrio del Sablón. Os presentaré a un amigo argentino que os va a caer muy bien».
 *했어요. 그리고 마리오, 제 손에 발데스의 메시지가 있어요. "내일 여덟 시 반에 모시러 갈게요. 저녁은 사블롱 동네의 작은 식당이에요. 아주 마음에 들 아르헨티나 친구를 소개할게요."*
 
 **134. MARIO:** Un amigo argentino. Sarmiento, supongo, que ya tenía muchas ganas de volver a saludarnos.

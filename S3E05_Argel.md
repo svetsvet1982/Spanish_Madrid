@@ -11,7 +11,7 @@
 | 이름 | 설명 |
 |---|---|
 | **MARIO** 마리오 이바녜스 | 38세, CNI 요원 |
-| **NADIR** 나디르 하다드 | 알제리 정보기관 연락관, 40대, 프랑스어 섞인 스페인어 |
+| **NADIR** 나디르 하다드 | 알제리 정보기관 연락관, 40대, 해안 말씨의 스페인어 |
 | **AGENTE** 심사관 | 알제 공항 입국 심사관 |
 | **TAXISTA** 택시 기사 | 알제 택시 기사, 50대 |
 | **CAMARERO** 카페 종업원 | 알제 해안 카페 종업원 |
@@ -37,25 +37,25 @@
 **5. AGENTE:** Muy bien. Que le vaya bien, señor Ibáñez.
 *좋습니다. 즐거운 시간 보내세요, 이바녜스 씨.*
 
-**6. NADIR:** ¡Mario! Bienvenue à Alger. ★Sea bienvenido, mon ami.
+**6. NADIR:** ¡Mario! ★Sea bienvenido a Argel, amigo.
 *마리오! 알제에 오신 걸 환영합니다. 어서 오세요, 친구.*
 
 **7. MARIO:** Nadir Haddad. Por fin le pongo cara. Gracias por venir al aeropuerto.
 *나디르 하다드 씨. 드디어 얼굴을 뵙네요. 공항까지 나와 주셔서 고맙습니다.*
 
-**8. NADIR:** Es lo mínimo. ★¿Qué tal el vuelo? ¿Mucho turbulence? Perdón, turbulencia.
-*당연한 일이죠. 비행은 어땠습니까? 난기류가 심했나요? 아, 죄송, 난기류.*
+**8. NADIR:** Es lo mínimo. ★¿Qué tal el vuelo? ¿Hubo mucha turbulencia?
+*당연한 일이죠. 비행은 어땠습니까? 난기류가 심했나요?*
 
 **9. MARIO:** Dos horas sin problemas. Lo difícil fue dormir antes de salir.
 *두 시간 동안 아무 문제 없었습니다. 힘든 건 출발 전에 자는 거였죠.*
 
-**10. NADIR:** Alors, el programa de hoy: primero una reunión en mi oficina, luego un café, luego trabajo serio.
+**10. NADIR:** Bueno, el programa de hoy: primero una reunión en mi oficina, luego un café, luego trabajo serio.
 *그럼 오늘 일정입니다. 먼저 제 사무실에서 회의, 그다음 커피, 그다음 진지한 일이죠.*
 
 **11. MARIO:** Tengo unas copias de los papeles de Madrid. Se las daré en su oficina.
 *마드리드 서류 사본이 있습니다. 사무실에서 드리겠습니다.*
 
-**12. NADIR:** D'accord. Pero antes le advierto una cosa: aquí no se habla de trabajo en los coches ajenos.
+**12. NADIR:** Muy bien. Pero antes le advierto una cosa: aquí no se habla de trabajo en los coches ajenos.
 *좋습니다. 하지만 먼저 하나 알려 드립니다. 여기서는 남의 차에서 일 이야기를 하지 않습니다.*
 
 **13. MARIO:** Entendido. En el coche solo hablaremos del clima.
@@ -67,7 +67,7 @@
 **15. MARIO:** Soy de Madrid. Con eso ya sabe de qué equipo hablo.
 *저는 마드리드 사람입니다. 그럼 어느 팀 얘기인지 아실 겁니다.*
 
-**16. NADIR:** Voilà. Entonces tendremos problemas, porque yo soy de otro.
+**16. NADIR:** Vaya. Entonces tendremos problemas, porque yo soy de otro.
 *그렇군요. 그럼 문제가 생기겠네요. 저는 다른 팀이니까요.*
 
 ---
@@ -187,7 +187,7 @@
 
 ## 장면 4 — 🕐 D-8 12:30 · 알제, 해안 카페 테라스
 
-**52. CAMARERO:** Bonjour, messieurs. ¿Qué van a tomar?
+**52. CAMARERO:** Buenos días, señores. ¿Qué van a tomar?
 *안녕하세요, 손님들. 뭘 드시겠습니까?*
 
 **53. NADIR:** Dos cafés y una bandeja de pasteles de almendra. Y agua, mucha agua.
@@ -229,8 +229,8 @@
 **65. CAMARERO:** Aquí tienen los cafés. Y los pasteles de la casa. Son de la mañana.
 *커피 나왔습니다. 그리고 이 집 과자예요. 오늘 아침에 만든 겁니다.*
 
-**66. NADIR:** Shukran. Prueba uno, Mario. Son más peligrosos que cualquier informe.
-*슈크란. 하나 먹어 봐, 마리오. 어떤 보고서보다 위험한 거야.*
+**66. NADIR:** Gracias. Prueba uno, Mario. Son más peligrosos que cualquier informe.
+*고마워. 하나 먹어 봐, 마리오. 어떤 보고서보다 위험한 거야.*
 
 **67. MARIO:** Está buenísimo. Con esto, el pecado de mi madre me sale barato.
 *맛있네. 이러면 엄마 말씀하신 죄도 싸게 먹히겠어.*

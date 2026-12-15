@@ -1,5 +1,5 @@
 # 스페인어 (스페인) 시리즈 · 시즌 4 제7화
-## Rue de la Loi (법의 거리)
+## La calle de la Ley (법의 거리)
 
 - 난이도: B1~B2 (전문 장면) + A2 (일상 장면)
 - 분량: 136턴 / 10장면 / 핵심 표현 13개 (★ 표시)
@@ -93,11 +93,11 @@
 **21. VALDES:** Las dos cosas, como casi todo en esta ciudad. Claire sabe cuándo hablar y, sobre todo, cuándo callar. Os recomiendo que seáis amables con ella, porque no sería prudente tenerla en contra.
 *둘 다예요. 이 도시의 거의 모든 것이 그렇듯이요. 클레르는 언제 말해야 하고, 무엇보다 언제 입을 다물어야 하는지 압니다. 그녀에게는 친절하길 권해요. 적으로 돌리는 건 신중하지 못하니까.*
 
-**22. DANI:** Señor Valdés, ¿la calle donde vamos es la famosa Rue de la Loi? Leí que ahí están la mitad de las oficinas de la Comisión.
-*발데스 씨, 우리가 가는 길이 그 유명한 법의 거리(뤼 드 라 루아)인가요? 거기에 위원회 사무실의 절반이 있다고 읽었어요.*
+**22. DANI:** Señor Valdés, ¿la calle donde vamos es la famosa calle de la Ley? Leí que ahí están la mitad de las oficinas de la Comisión.
+*발데스 씨, 우리가 가는 길이 그 유명한 법의 거리인가요? 거기에 위원회 사무실의 절반이 있다고 읽었어요.*
 
-**23. VALDES:** Exacto, la calle de la Ley. Cuando uno trabaja en ella dice, medio en broma, que aquí las leyes se escriben de día y se interpretan de noche.
-*맞아요, 법의 거리죠. 거기서 일하는 사람들은 반쯤 농담으로, 여기선 법을 낮에 쓰고 밤에 해석한다고 말해요.*
+**23. VALDES:** Exacto. Cuando uno trabaja en ella dice, medio en broma, que aquí las leyes se escriben de día y se interpretan de noche.
+*맞아요. 거기서 일하는 사람들은 반쯤 농담으로, 여기선 법을 낮에 쓰고 밤에 해석한다고 말해요.*
 
 **24. MARIO:** Una frase muy bonita. ¿Quién la dijo?
 *아주 멋진 말이네요. 누가 한 말인가요?*
@@ -115,7 +115,7 @@
 
 ## 장면 3 — 브뤼셀, 사무실 건물 안내 데스크 (수요일 09:40)
 
-**28. RECEPCIONISTA:** Bonjour, bienvenidos. ¿A quién vienen a ver?
+**28. RECEPCIONISTA:** Buenos días, bienvenidos. ¿A quién vienen a ver?
 *안녕하세요, 어서 오세요. 누구를 만나러 오셨나요?*
 
 **29. MARIO:** Buenos días. Tenemos una cita con la señora Claire Dubois, de la oficina de asuntos públicos del sexto piso.
@@ -145,8 +145,8 @@
 **37. MARIO:** Descuide, no coleccionamos pases. Gracias por su amabilidad.
 *걱정 마세요, 출입증은 수집하지 않아요. 친절 감사합니다.*
 
-**38. RECEPCIONISTA:** De nada. Y si os perdéis en la sexta planta, preguntad por «madame Claire», que aquí la conoce todo el mundo.
-*천만에요. 육 층에서 길을 잃으면 "마담 클레르"를 찾으세요. 여기선 다들 아니까요.*
+**38. RECEPCIONISTA:** De nada. Y si os perdéis en la sexta planta, preguntad por «la señora Claire», que aquí la conoce todo el mundo.
+*천만에요. 육 층에서 길을 잃으면 "클레르 부인"을 찾으세요. 여기선 다들 아니까요.*
 
 **39. DANI:** Ya ves, Mario, hasta la recepcionista dice que la conocen todos.
 *보세요, 마리오. 안내 직원도 모두가 안다고 하네요.*
@@ -155,7 +155,7 @@
 
 ## 장면 4 — 브뤼셀, 클레르 뒤부아의 사무실 (수요일 10:00)
 
-**40. CLAIRE:** Entrez, entrez. Bienvenidos, señores. Soy Claire Dubois. Adrián me avisó de que venían dos analistas españoles muy serios y me prometió que no me iban a hacer perder el tiempo, así que ★ir al grano será un placer para los tres.
+**40. CLAIRE:** Pasen, pasen. Bienvenidos, señores. Soy Claire Dubois. Adrián me avisó de que venían dos analistas españoles muy serios y me prometió que no me iban a hacer perder el tiempo, así que ★ir al grano será un placer para los tres.
 *들어오세요, 들어오세요. 어서 오세요. 클레르 뒤부아예요. 아드리안이 아주 진지한 스페인 분석가 두 분이 온다고, 시간을 낭비시키지 않을 거라고 약속했으니 본론으로 들어가는 게 우리 셋 모두에게 즐거울 거예요.*
 
 **41. MARIO:** Muchas gracias por recibirnos, señora Dubois. Yo soy Martín Ibarra, y este es mi compañero Daniel. Estamos escribiendo un informe sobre cómo se forman las decisiones de gasto en defensa, y nos gustaría entender de cerca cómo trabaja un despacho como el suyo.
@@ -167,7 +167,7 @@
 **43. DANI:** ¿Y cuántas personas trabajan para usted? Lo pregunto porque he leído que el registro obliga a declarar el número de personas con pase de acceso a las instituciones.
 *부인 밑에서 몇 명이 일하나요? 등록부가 기관 출입증을 가진 사람 수를 신고하게 한다고 읽어서 여쭤봐요.*
 
-**44. CLAIRE:** Ah, c'est bien, usted ha hecho los deberes. Somos once personas, de las cuales cuatro tienen pase. El resto trabaja con documentos, y los documentos, créanme, son más peligrosos que las personas.
+**44. CLAIRE:** Ah, muy bien, usted ha hecho los deberes. Somos once personas, de las cuales cuatro tienen pase. El resto trabaja con documentos, y los documentos, créanme, son más peligrosos que las personas.
 *아, 좋아요, 숙제를 하셨네요. 열한 명이고 그중 네 명이 출입증이 있어요. 나머지는 문서로 일하는데, 믿으세요, 문서가 사람보다 더 위험해요.*
 
 **45. MARIO:** ¿Por qué más peligrosos?
@@ -225,8 +225,8 @@
 **61. DANI:** ¿Y las reuniones informales, las que ocurren en un restaurante o un pasillo?
 *식당이나 복도에서 이뤄지는 비공식 면담은요?*
 
-**62. CLAIRE:** Esas no aparecen en ninguna parte, mon cher, y por eso existen. El día que el registro recoja un pasillo, inventaremos otro pasillo.
-*그건 어디에도 나오지 않아요, 몽 셰르. 그래서 존재하는 거죠. 등록부가 복도 하나를 기록하는 날, 우리는 다른 복도를 발명할 거예요.*
+**62. CLAIRE:** Esas no aparecen en ninguna parte, querido, y por eso existen. El día que el registro recoja un pasillo, inventaremos otro pasillo.
+*그건 어디에도 나오지 않아요, 이봐요. 그래서 존재하는 거죠. 등록부가 복도 하나를 기록하는 날, 우리는 다른 복도를 발명할 거예요.*
 
 **63. MARIO:** Una respuesta muy sincera. Se la agradezco.
 *아주 솔직한 대답이네요. 감사합니다.*
@@ -304,8 +304,8 @@
 **84. DANI:** Mario, la máquina de billetes está en francés y en neerlandés, y yo creo que ni el inglés está en el menú. ¿Tú entiendes algo?
 *마리오, 표 자판기가 프랑스어와 네덜란드어로만 되어 있고 영어조차 메뉴에 없는 것 같아요. 뭐 좀 이해돼요?*
 
-**85. MARIO:** Tengo lo básico. Hay que elegir «un trajet», un viaje, o «un jour», un día. El billete de un viaje cuesta dos euros con ochenta.
-*기본은 알아. "트라제"(한 번 타기)나 "주르"(하루)를 골라야 해. 한 번 타는 표는 이 유로 팔십 센트야.*
+**85. MARIO:** Tengo lo básico. Hay que elegir entre el billete de un solo viaje o el de un día entero. El billete de un viaje cuesta dos euros con ochenta.
+*기본은 알아. 한 번 타는 표나 하루 종일 쓰는 표 중에서 골라야 해. 한 번 타는 표는 이 유로 팔십 센트야.*
 
 **86. EMPLEADO:** ¿Necesitan ayuda? Si queréis, os explico: lo mejor es comprar un billete de ida y vuelta con la tarjeta sin contacto.
 *도움 필요하세요? 원하시면 설명해 드릴게요. 비접촉 카드로 왕복표를 사는 게 제일 좋아요.*
@@ -325,7 +325,7 @@
 **91. MARIO:** Gracias. Dani, ¿ves ese puesto? Huele a azúcar caliente desde aquí y creo que hoy nos hemos ganado un gofre.
 *고마워요. 다니, 저 가게 보여? 여기서도 뜨거운 설탕 냄새가 나는데 오늘 와플 하나쯤은 먹을 자격이 있는 것 같아.*
 
-**92. VENDEDORA:** Bonjour. ¿Qué os pongo? Tengo el gofre de Bruselas, el de Lieja y, para los turistas, el de chocolate con nata.
+**92. VENDEDORA:** Buenas tardes. ¿Qué os pongo? Tengo el gofre de Bruselas, el de Lieja y, para los turistas, el de chocolate con nata.
 *안녕하세요. 뭘 드릴까요? 브뤼셀 와플, 리에주 와플, 그리고 관광객용 초콜릿 생크림 와플이 있어요.*
 
 **93. DANI:** ¿Cuál es la diferencia entre el de Bruselas y el de Lieja?
@@ -356,8 +356,8 @@
 **100. MARIO:** Cuéntame, sin prisa. ¿Qué has encontrado con «Arquitectos de Escenarios»?
 *서두르지 말고 말해 봐. "Arquitectos de Escenarios"로는 뭐가 나왔어?*
 
-**101. DANI:** Nada. Ni como organización, ni como nombre comercial, ni en la lista de clientes de ninguna consultora. He probado «Architects of Scenarios» y «Architectes de Scénarios», por si acaso. Tampoco.
-*아무것도요. 조직으로도, 상호로도, 어떤 컨설팅사의 고객 목록에서도 안 나와요. 혹시나 해서 "Architects of Scenarios"와 "Architectes de Scénarios"도 해 봤어요. 마찬가지예요.*
+**101. DANI:** Nada. Ni como organización, ni como nombre comercial, ni en la lista de clientes de ninguna consultora. He probado también la traducción al inglés y al francés, por si acaso. Tampoco.
+*아무것도요. 조직으로도, 상호로도, 어떤 컨설팅사의 고객 목록에서도 안 나와요. 혹시나 해서 영어와 프랑스어 번역명으로도 해 봤어요. 마찬가지예요.*
 
 **102. MARIO:** ¿Y con el nombre de la persona, Adrián Valdés?
 *인명으로는? 아드리안 발데스.*

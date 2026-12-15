@@ -1,17 +1,17 @@
 # 스페인어 (스페인) 시리즈 · 시즌 2 제2화
 ## El Puerto de Barcelona (바르셀로나 항)
 
-- 난이도: A2+ 중심 (카탈루냐어 인사 섞임)
+- 난이도: A2+ 중심 (호텔·빵집·항만청의 일상 표현)
 - 분량: 145턴 / 10장면 / 핵심 표현 16개 (★ 표시)
 - 이번 화 첩보 기술: **출입증·접근 확보** — 방문증의 접근 등급을 확인하고, 기록에 남는 방식으로 필요한 권한을 정식 요청한다
-- 일상 대화 장면: 장면 1(호텔 체크인), 장면 3(카탈루냐어 인사가 오가는 빵집)
+- 일상 대화 장면: 장면 1(호텔 체크인), 장면 3(수다스러운 빵집 주인과의 대화)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
 
 ### 등장인물
 | 이름 | 설명 |
 |---|---|
 | **MARIO** 마리오 이바녜스 | 38세, CNI 요원, 항만 보안 감사 연락관으로 위장 |
-| **NÚRIA** 누리아 | 호텔 프런트 직원 (카탈루냐 억양) |
+| **NÚRIA** 누리아 | 호텔 프런트 직원 (바르셀로나 토박이) |
 | **LUCÍA** 루시아 페레르 | CNI 팀장 (전화) |
 | **PANADERA** 제빵사 | 호텔 근처 빵집 주인 |
 | **GUARDIA** 경비원 | 항만청 정문 경비 |
@@ -22,7 +22,7 @@
 
 ## 장면 1 — 바르셀로나, 호텔 드라사나 프런트 (월요일 13:10)
 
-**1. NÚRIA:** Bon dia. Bienvenido al Hotel Drassana.
+**1. NÚRIA:** Buenos días. Bienvenido al Hotel Drassana.
 *안녕하세요. 호텔 드라사나에 오신 걸 환영합니다.*
 
 **2. MARIO:** Buenos días. Tengo una habitación para seis semanas, a nombre del Ministerio.
@@ -46,11 +46,11 @@
 **8. MARIO:** Su hermana tiene razón. Una pregunta: ¿hay wifi en las habitaciones?
 *언니분 말이 맞네요. 질문 하나요, 객실에 와이파이 있나요?*
 
-**9. NÚRIA:** Sí. ★La clave del wifi está en la tarjeta de la llave. Son cuatro números y una palabra en catalán.
-*네. 와이파이 비밀번호는 키 카드에 있어요. 숫자 네 개랑 카탈루냐어 단어 하나예요.*
+**9. NÚRIA:** Sí. ★La clave del wifi está en la tarjeta de la llave. Son cuatro números y una palabra.
+*네. 와이파이 비밀번호는 키 카드에 있어요. 숫자 네 개랑 단어 하나예요.*
 
-**10. MARIO:** ¿En catalán? No sé catalán.
-*카탈루냐어요? 저는 카탈루냐어를 몰라요.*
+**10. MARIO:** ¿Una palabra? ¿Cuál?
+*단어요? 어떤 단어죠?*
 
 **11. NÚRIA:** La palabra es «mar». No es difícil.
 *단어는 "mar"예요. 어렵지 않죠.*
@@ -67,11 +67,11 @@
 **15. NÚRIA:** ★Que tenga una buena estancia, señor Ibáñez. Y si necesita algo, dígamelo.
 *즐거운 투숙 되세요, 이바녜스 씨. 필요한 게 있으면 말씀하세요.*
 
-**16. MARIO:** Gràcies. ¿Lo he dicho bien?
-*그라시스. 제대로 말했나요?*
+**16. MARIO:** Muchas gracias, Núria. Ha sido usted muy amable.
+*정말 고맙습니다, 누리아. 아주 친절하시네요.*
 
-**17. NÚRIA:** Casi. Aquí la «s» final suena fuerte. Pero se agradece el esfuerzo.
-*거의요. 여기서는 끝의 s를 세게 발음해요. 그래도 노력은 고맙네요.*
+**17. NÚRIA:** De nada. Se agradece la educación: aquí llega mucha gente con prisa y sin saludar.
+*별말씀을요. 예의 바른 손님이 반갑네요. 여기는 인사도 없이 서두르는 사람이 많거든요.*
 
 
 ---
@@ -119,14 +119,14 @@
 
 ## 장면 3 — 바르셀로나, 호텔 옆 빵집 (화요일 08:00)
 
-**30. PANADERA:** Bon dia! ¿Qué et poso?
-*안녕하세요! 뭘 드릴까?*
+**30. PANADERA:** ¡Buenos días! ¿Qué te pongo, majo?
+*안녕하세요! 뭘 드릴까, 총각?*
 
-**31. MARIO:** Buenos días. ¿Qué... qué ha dicho?
-*안녕하세요. 뭐... 뭐라고 하셨죠?*
+**31. MARIO:** Buenos días. ¿Perdón? ¿Cómo me ha llamado?
+*안녕하세요. 네? 저한테 뭐라고 하셨죠?*
 
-**32. PANADERA:** Perdón, perdón. Que qué le pongo. Es la costumbre.
-*아이고 죄송해요. 뭘 드릴까 했어요. 버릇이라서요.*
+**32. PANADERA:** Majo. Es cariño, hombre, perdón. Es la costumbre. ¿Qué le pongo?
+*마호요. 정겹게 부르는 말이에요, 죄송해요. 버릇이라서요. 뭘 드릴까요?*
 
 **33. MARIO:** Un café con leche y algo dulce. ¿Qué me recomienda?
 *카페라테랑 달콤한 것 하나요. 뭘 추천하세요?*
@@ -149,17 +149,17 @@
 **39. MARIO:** Mi jefa sí.
 *제 상사는 달라고 해요.*
 
-**40. PANADERA:** Pobre. Tome. ★Bon dia y bona feina.
-*안됐네요. 여기요. 좋은 하루, 그리고 일 잘 하세요.*
+**40. PANADERA:** Pobre. Tome. ★Que le cunda el trabajo.
+*안됐네요. 여기요. 일이 술술 풀리길 바랄게요.*
 
-**41. MARIO:** «Bona feina»... ¿Es «buen trabajo»?
-*"보나 페이나"... "좋은 일 되세요"인가요?*
+**41. MARIO:** Gracias. Lo necesitaré, con mi jefa.
+*고맙습니다. 제 상사를 상대하려면 필요할 거예요.*
 
-**42. PANADERA:** Eso es. Y para despedirse, «adéu».
-*맞아요. 그리고 작별할 땐 "아데우"예요.*
+**42. PANADERA:** Anda, que no será para tanto. Hasta luego, guapo.
+*에이, 그 정도는 아니겠죠. 또 오세요, 잘생긴 양반.*
 
-**43. MARIO:** Adéu, y gràcies.
-*아데우, 그리고 그라시스.*
+**43. MARIO:** Hasta luego, y gracias.
+*다음에 뵙겠습니다, 그리고 고맙습니다.*
 
 
 ---
@@ -265,11 +265,11 @@
 
 ## 장면 6 — 항만청 삼층, 메리첼의 사무실 (화요일 10:05)
 
-**73. MERITXELL:** Bon dia, señor Ibáñez. Pase, pase. Le esperaba.
+**73. MERITXELL:** Buenos días, señor Ibáñez. Pase, pase. Le esperaba.
 *안녕하세요, 이바녜스 씨. 들어오세요. 기다리고 있었습니다.*
 
-**74. MARIO:** Bon dia. Gracias por recibirme, señora Soler.
-*본 디아. 맞아 주셔서 감사합니다, 솔레르 씨.*
+**74. MARIO:** Buenos días. Gracias por recibirme, señora Soler.
+*안녕하세요. 맞아 주셔서 감사합니다, 솔레르 씨.*
 
 **75. MERITXELL:** Meritxell, por favor. Aquí no usamos tanto el «señora».
 *메리첼이라고 불러 주세요. 여기선 "부인"을 그렇게 안 써요.*
@@ -351,11 +351,11 @@
 **99. MERITXELL:** Bastante. No pida demasiado; las listas largas llaman la atención.
 *괜찮아요. 너무 많이 요구하진 마세요. 긴 목록은 눈에 띄거든요.*
 
-**100. MARIO:** Escribo: «Solicito acceso a los contratos de seguridad y sistemas, y al registro de accesos de la Terminal Sud».
-*씁니다. "보안·전산 계약 및 Terminal Sud 출입 기록에 대한 열람을 요청합니다."*
+**100. MARIO:** Escribo: «Solicito acceso a los contratos de seguridad y sistemas, y al registro de accesos de la Terminal Sur».
+*씁니다. "보안·전산 계약 및 Terminal Sur 출입 기록에 대한 열람을 요청합니다."*
 
-**101. MERITXELL:** ¿La Terminal Sud también? Eso pasa por otro departamento.
-*Terminal Sud도요? 그건 다른 부서를 거칩니다.*
+**101. MERITXELL:** ¿La Terminal Sur también? Eso pasa por otro departamento.
+*Terminal Sur도요? 그건 다른 부서를 거칩니다.*
 
 **102. MARIO:** Por eso se lo pido por escrito. Si lo niegan, queda constancia.
 *그래서 서면으로 요청하는 겁니다. 거절당하면 기록이 남으니까요.*
@@ -513,7 +513,7 @@
 | 2 | la clave del wifi | 와이파이 비밀번호 | 9 |
 | 3 | con vistas | 전망이 좋은 | 12 |
 | 4 | Que tenga una buena estancia | 즐겁게 머무르세요 | 15 |
-| 5 | Bon dia y bona feina | (카탈루냐어) 좋은 하루, 좋은 일 되세요 | 40 |
+| 5 | Que le cunda | 일이 술술 풀리길 바랍니다 | 40 |
 | 6 | a la vista | 눈에 보이게 | 52 |
 | 7 | pase de visitante | 방문증 | 52 |
 | 8 | registro de visitas | 방문자 명부 | 58 |

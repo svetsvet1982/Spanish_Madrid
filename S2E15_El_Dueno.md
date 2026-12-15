@@ -163,13 +163,13 @@
 **43. MARIO:** No lo es. Hay una condición: nada de papeles en el hotel. Todo en discos pequeños, y los discos, ★bajo llave.
 *쉽지 않아. 조건이 있어: 호텔에는 서류를 두지 않는다. 전부 작은 디스크에, 그리고 디스크는 잠가 둬.*
 
-**44. DANI:** Voy a comprar un candado. Con ticket.
+**44. DANI:** Voy a comprar un candado. Con tique.
 *자물쇠를 사 올게요. 영수증 포함해서요.*
 
-**45. MARIO:** Y un sobre acolchado para el envío. También con ticket.
+**45. MARIO:** Y un sobre acolchado para el envío. También con tique.
 *그리고 발송용 완충 봉투도. 그것도 영수증 챙기고.*
 
-**46. DANI:** Claro, siempre con ticket: esa es nuestra regla de oro, y si algo sale mal, los recibos serán nuestra prueba.
+**46. DANI:** Claro, siempre con tique: esa es nuestra regla de oro, y si algo sale mal, los recibos serán nuestra prueba.
 *물론이죠, 항상 영수증을 챙기는 게 우리의 황금률이니까요. 일이 틀어지면 영수증이 우리의 증거가 될 거예요.*
 
 **47. MARIO:** Dani, una cosa más. Si me pasa algo, ¿a quién avisarías primero?
@@ -237,7 +237,7 @@
 **65. MARIO:** Buenas tardes, Lucía. No sé qué cree usted que estoy haciendo.
 *안녕하세요, 루시아. 제가 뭘 한다고 생각하시는지 모르겠네요.*
 
-**66. LUCÍA:** Anoche hubo una entrega en Terminal Sud. Un camión sin inspección, un chaleco de Escut Segur, un localizador. ¿Te suena?
+**66. LUCÍA:** Anoche hubo una entrega en Terminal Sur. Un camión sin inspección, un chaleco de Escut Segur, un localizador. ¿Te suena?
 *어젯밤 터미널 수드에서 인도가 있었어. 검사 없는 트럭, 에스쿠트 세구르 조끼, 추적기. 짚이는 거 있어?*
 
 **67. MARIO:** ¿Cómo sabe usted lo del chaleco?
@@ -534,7 +534,6 @@
 |---|---|---|
 | bajo llave | 자물쇠를 채워 | 15화 43턴 |
 | billetes marcados | 표시된 지폐 | 14화 22턴 |
-| Bon dia y bona feina | (카탈루냐어) 좋은 하루, 좋은 일 되세요 | 2화 40턴 |
 
 ### C
 
@@ -759,6 +758,7 @@
 | 스페인어 | 한국어 | 화·턴 |
 |---|---|---|
 | ¿Qué hay de postre? | 후식은 뭐가 있나요? | 4화 63턴 |
+| Que le cunda | 일이 술술 풀리길 바랍니다 | 2화 40턴 |
 | Que tenga buena estancia | 머무시는 동안 편안하세요 | 7화 117턴 |
 | Que tenga una buena estancia | 즐겁게 머무르세요 | 2화 15턴 |
 | quedar con | 약속을 잡다 | 13화 88턴 |

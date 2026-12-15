@@ -146,11 +146,11 @@
 **36. MARIO:** Es la regla de la casa. Cada uno hace su trabajo y los dos dormimos mejor.
 *이 집의 규칙입니다. 각자 일하고 둘 다 더 잘 자는 거죠.*
 
-**37. LAIA:** Y los dos sabemos que no dormiremos esta noche. Hasta luego, Mario. Bona nit.
-*그리고 우리 둘 다 오늘 밤은 못 잔다는 것도 알죠. 나중에 봐요, 마리오. 보나 닛.*
+**37. LAIA:** Y los dos sabemos que no dormiremos esta noche. Hasta luego, Mario. Buenas noches.
+*그리고 우리 둘 다 오늘 밤은 못 잔다는 것도 알죠. 나중에 봐요, 마리오. 안녕히 주무세요.*
 
-**38. MARIO:** Bona nit, Laia.
-*보나 닛, 라이아.*
+**38. MARIO:** Buenas noches, Laia.
+*안녕히 주무세요, 라이아.*
 
 **39. DANI:** (entrando) Mario, ha llamado tu hermana. Dice que la tele de tu madre ya está encendida y que, si no apareces en una hora, el cocido se enfría y la culpa será tuya.
 *(들어오며) 마리오, 동생분이 전화했어요. 어머님 TV가 이미 켜져 있고 한 시간 안에 안 나타나면 코시도가 식고 그건 당신 탓이래요.*

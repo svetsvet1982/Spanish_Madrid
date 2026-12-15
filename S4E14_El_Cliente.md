@@ -316,7 +316,7 @@
 **90. DEPENDIENTE:** ★Cómo no. Son en total veintitrés euros con cuarenta. ¿Paga con tarjeta o en efectivo?
 *물론이죠. 합계 23유로 40센트입니다. 카드로 하세요, 현금으로 하세요?*
 
-**91. DANI:** En efectivo. Y deme el ticket, por favor, que lo necesito para la oficina.
+**91. DANI:** En efectivo. Y deme el recibo, por favor, que lo necesito para la oficina.
 *현금으로요. 사무실 제출용이라 영수증 주세요.*
 
 **92. DEPENDIENTE:** Aquí lo tiene. Y gracias por venir, que cada vez hay menos gente que compra cosas en tienda.

@@ -12,7 +12,7 @@
 |---|---|
 | **MARIO** | 마리오 이바녜스, 38세, CNI 요원 (위장: 항만 보안 감사 연락관) |
 | **DANI** | 다니, CNI 후배 요원 (전화로 조회 지원) |
-| **MERICEL** | 메리첼 솔레르, 40대, 바르셀로나 항만청 계약 담당, 카탈루냐 억양 |
+| **MERICEL** | 메리첼 솔레르, 40대, 바르셀로나 항만청 계약 담당 |
 | **ORIOL** | 오리올 카살스, 30대 후반, 항만 전산 관리자 |
 | **NÚRIA** | 누리아, 호텔 프런트 직원 |
 | **EMPLEADA** | 우체국 창구 직원 |
@@ -23,10 +23,10 @@
 
 ## 장면 1 — 바르셀로나, 호텔 프런트 (화요일 08:10)
 
-**1. NÚRIA:** Bon dia, señor Ibáñez. ¡Qué bien verle de vuelta! Tres días fuera, ¿verdad?
+**1. NÚRIA:** Buenos días, señor Ibáñez. ¡Qué bien verle de vuelta! Tres días fuera, ¿verdad?
 *안녕하세요, 이바녜스 씨. 돌아오셔서 반갑습니다! 사흘 나가 계셨죠?*
 
-**2. MARIO:** Bon dia, Núria. Sí, tres días de viaje y una maleta llena de papeles.
+**2. MARIO:** Buenos días, Núria. Sí, tres días de viaje y una maleta llena de papeles.
 *안녕, 누리아. 네, 사흘 여행에 서류로 가득 찬 가방이에요.*
 
 **3. NÚRIA:** Ayer vino una señora del puerto. No quiso subir a su habitación. ★Dejó un recado para usted.
@@ -41,14 +41,14 @@
 **6. MARIO:** ¿Meritxell? Yo la conocí como Mericel.
 *메리첼요? 저는 '메리첼'이라고 알았는데요.*
 
-**7. NÚRIA:** Es lo mismo, pero en catalán lleva «tx». Aquí nos gusta complicar las cosas.
-*같은 이름인데 카탈루냐어로는 'tx'가 들어가요. 여기서는 복잡하게 만드는 걸 좋아하거든요.*
+**7. NÚRIA:** Es la misma persona. Pero el nombre se escribe con «tx» en medio. A mucha gente le pasa.
+*같은 분이에요. 다만 이름 가운데에 "tx"를 써서 적어요. 많은 사람이 헷갈려 해요.*
 
-**8. MARIO:** Entonces es «Meritxell». Gràcies por avisarme.
+**8. MARIO:** Entonces es «Meritxell». Gracias por avisarme.
 *그럼 "메리첼"이군요. 알려 줘서 고마워요.*
 
-**9. NÚRIA:** ¡Muy bien dicho! Casi catalán. ¿Quiere desayunar antes de salir?
-*아주 잘 말했어요! 거의 카탈루냐 사람이네요. 나가기 전에 아침 드시겠어요?*
+**9. NÚRIA:** ¡Muy bien escrito! ¿Quiere desayunar antes de salir?
+*아주 잘 쓰셨어요! 나가기 전에 아침 드시겠어요?*
 
 **10. MARIO:** Solo un café con leche y una tostada. Voy con prisa.
 *카페 콘 레체와 토스트만요. 서두르는 중이에요.*
@@ -124,10 +124,10 @@
 
 ## 장면 3 — 바르셀로나 항만청, 계약 담당 사무실 (화요일 10:30)
 
-**32. MERITXELL:** Bon dia, señor Ibáñez. Ya está de vuelta. Pase, pase.
+**32. MERITXELL:** Buenos días, señor Ibáñez. Ya está de vuelta. Pase, pase.
 *안녕하세요, 이바녜스 씨. 돌아오셨군요. 들어오세요.*
 
-**33. MARIO:** Bon dia, Meritxell. Gràcies por el recado. ¿Ha encontrado el contrato?
+**33. MARIO:** Buenos días, Meritxell. Gracias por el recado. ¿Ha encontrado el contrato?
 *안녕하세요, 메리첼. 전갈 고마웠어요. 계약서를 찾으셨습니까?*
 
 **34. MERITXELL:** Lo he encontrado, sí. No estaba en el archivo normal: estaba en una carpeta de contratos «especiales».
@@ -166,7 +166,7 @@
 **45. MARIO:** Qué curioso. ¿Y el domicilio de la empresa?
 *이상하군요. 회사 주소는요?*
 
-**46. MERITXELL:** En la primera página: calle Aragó, número 212, entresuelo. Pero nunca he ido.
+**46. MERITXELL:** En la primera página: calle Aragón, número 212, entresuelo. Pero nunca he ido.
 *첫 페이지에요. 아라고 거리 212번지 중이층. 하지만 가 본 적은 없어요.*
 
 ---
@@ -257,7 +257,7 @@
 **72. MARIO:** Tres mil euros de capital y un contrato de ocho millones. Raro.
 *자본금 삼천 유로에 계약은 팔백만 유로라. 이상하군.*
 
-**73. DANI:** Más raro todavía: ★el domicilio social es el mismo que en el contrato, calle Aragó.
+**73. DANI:** Más raro todavía: ★el domicilio social es el mismo que en el contrato, calle Aragón.
 *더 이상한 건, 등록된 본점 주소가 계약서와 같은 아라고 거리라는 거예요.*
 
 **74. MARIO:** ¿Y el objeto social? ¿A qué se dedica oficialmente?
@@ -318,7 +318,7 @@
 **91. DANI:** No me gusta ese «otra vez», Mario.
 *그 "또"가 마음에 안 들어요, 마리오.*
 
-**92. MARIO:** A mí tampoco. Mañana voy a esa dirección de la calle Aragó.
+**92. MARIO:** A mí tampoco. Mañana voy a esa dirección de la calle Aragón.
 *나도. 내일 아라고 거리 그 주소에 가 볼게.*
 
 **93. DANI:** ¿Solo?
@@ -331,7 +331,7 @@
 
 ## 장면 7 — 바르셀로나, 아라고 거리 212번지 (수요일 10:00)
 
-**95. MARIO:** (solo) Calle Aragó, doscientos doce. Un portal normal. Entresuelo...
+**95. MARIO:** (solo) Calle Aragón, doscientos doce. Un portal normal. Entresuelo...
 *(혼잣말) 아라고 거리 212번. 평범한 현관. 중이층...*
 
 **96. MARIO:** (solo) No hay placa. No hay timbre con ese nombre. Solo hay una tienda en la planta baja.
@@ -472,7 +472,7 @@
 **137. NÚRIA:** ¿Todavía existe eso? Tenemos uno viejo detrás del mostrador.
 *그런 게 아직 있어요? 카운터 뒤에 오래된 게 하나 있어요.*
 
-**138. MARIO:** Gracias. ¿Y las páginas amarillas? Busco una empresa en la calle Aragó.
+**138. MARIO:** Gracias. ¿Y las páginas amarillas? Busco una empresa en la calle Aragón.
 *고마워요. 그럼 옐로 페이지는요? 아라고 거리 회사를 찾아요.*
 
 **139. NÚRIA:** Esa calle es larga. Hay cientos de empresas. ¿Cuál?
@@ -493,8 +493,8 @@
 **144. MARIO:** Eso mismo pienso yo. Buenas noches, Núria.
 *저도 그렇게 생각해요. 잘 자요, 누리아.*
 
-**145. NÚRIA:** Adéu, señor Ibáñez. ¡Que descanse!
-*아데우, 이바녜스 씨. 푹 쉬세요!*
+**145. NÚRIA:** Adiós, señor Ibáñez. ¡Que descanse!
+*안녕히 가세요, 이바녜스 씨. 푹 쉬세요!*
 
 **146. MARIO:** (solo) Un buzón y un fantasma. Alguien lo firma todo, y nadie lo ha visto.
 *(혼잣말) 사서함 하나와 유령 하나. 누군가 전부 서명하는데, 아무도 본 적이 없어.*

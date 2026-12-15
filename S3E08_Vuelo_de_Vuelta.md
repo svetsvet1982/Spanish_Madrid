@@ -104,8 +104,8 @@
 **25. NADIR:** ¿Y el hotel de Madrid?
 *마드리드 호텔은?*
 
-**26. MARIO:** Mi compañero Dani encontró un check-in a nombre de López Hidalgo esa misma tarde, a las 19:30.
-*동료 다니가 같은 날 저녁 19시 30분에 로페스 이달고 명의 체크인을 찾았어.*
+**26. MARIO:** Mi compañero Dani encontró un registro de embarque a nombre de López Hidalgo esa misma tarde, a las 19:30.
+*동료 다니가 같은 날 저녁 19시 30분에 로페스 이달고 명의 탑승 수속 기록을 찾았어.*
 
 **27. NADIR:** Encaja: aterriza a las 15:55, pasa el control, coge un taxi y llega al hotel a las siete y media.
 *맞아떨어지네. 15시 55분 착륙, 심사 통과, 택시, 그리고 일곱 시 반에 호텔 도착.*

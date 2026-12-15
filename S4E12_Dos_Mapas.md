@@ -194,8 +194,8 @@
 **53. MARIO:** Claro, la hora de comer es perfecta. Mientras tú haces tu gestión, yo mando un sobre a mi hermana. Hace semanas que le debo una postal.
 *물론이죠, 점심시간이 딱 좋네요. 네가 일을 보는 동안 나는 여동생에게 봉투를 부칠게. 몇 주째 엽서를 빚지고 있거든.*
 
-**54. EMPLEADO:** Buenas tardes. Dzień dobry. ¿En qué puedo ayudarles? Hablo un poco de español, porque mi mujer es de Cádiz.
-*안녕하세요. 진도브리. 무엇을 도와드릴까요? 제 아내가 카디스 출신이라 스페인어를 조금 합니다.*
+**54. EMPLEADO:** Buenas tardes. ¿En qué puedo ayudarles? Hablo un poco de español, porque mi mujer es de Cádiz.
+*안녕하세요. 무엇을 도와드릴까요? 제 아내가 카디스 출신이라 스페인어를 조금 합니다.*
 
 **55. DANI:** ¡Qué casualidad! Quiero enviar este paquete a España, a Sevilla. Son dos botellas de miel, bien envueltas con papel de burbujas. ¿Cuánto cuesta por vía aérea?
 *우연이네요! 이 소포를 스페인 세비야로 부치고 싶어요. 꿀 두 병이고 에어캡으로 잘 쌌어요. 항공편으로 얼마예요?*

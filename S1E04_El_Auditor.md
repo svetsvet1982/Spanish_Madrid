@@ -25,7 +25,7 @@
 
 > 🕵️ 첩보 기술: **위장 신분(레전드) 관리** — 신분은 짧고 지루하게. 모르는 건 모른다고 한다. 확인할 수 없는 사람은 아는 척하지 않는다. 매번 같은 말을 한다.
 
-**1. MARIO:** (solo, en el tren) Legend de tres líneas: Mario Ibáñez, auditor de la Inspección de Servicios del Ministerio. Treinta y ocho años, vive en Madrid, soltero.
+**1. MARIO:** (solo, en el tren) Una identidad de cobertura de tres líneas: Mario Ibáñez, auditor de la Inspección de Servicios del Ministerio. Treinta y ocho años, vive en Madrid, soltero.
 *(혼잣말, 기차에서) 레전드는 세 줄이다. 마리오 이바녜스, 부처 서비스감사국 감사관. 서른여덟 살, 마드리드 거주, 미혼.*
 
 **2. MARIO:** (solo) No tengo hobbies interesantes. Me gusta el pescado frito, odio el fútbol y cuento contenedores. Cuanto más aburrido, mejor.
@@ -141,7 +141,7 @@
 **36. MARIO:** (solo) Para la mujer, un mensaje en el móvil: «Beatriz Montoya, a las cinco y media. Llevo la lista de contenedores del catorce de marzo».
 *(혼잣말) 그 여자를 위한 휴대폰 메모. "베아트리스 몬토야, 5시 반. 3월 14일 컨테이너 목록 지참."*
 
-**37. MARIO:** (solo) Regla de oro del legend: no inventes datos que no puedas repetir dentro de un mes.
+**37. MARIO:** (solo) Regla de oro de la identidad de cobertura: no inventes datos que no puedas repetir dentro de un mes.
 *(혼잣말) 레전드의 황금률. 한 달 뒤에 다시 말할 수 없는 정보는 지어내지 마라.*
 
 ---
@@ -230,7 +230,7 @@
 **63. BEATRIZ:** Qué bonito. ¿Y qué le trae a Cádiz, aparte de los papeles?
 *아름다운 얘기네요. 서류 말고 카디스에는 무슨 일로 오셨나요?*
 
-**64. MARIO:** El pescado frito. Lo digo en serio: es el único hobby que reconozco.
+**64. MARIO:** El pescado frito. Lo digo en serio: es el único pasatiempo que reconozco.
 *생선튀김요. 진심입니다. 제가 인정하는 유일한 취미예요.*
 
 **65. BEATRIZ:** Entonces tiene que ir a La Caleta al atardecer. ★Estamos a la espera de una buena temporada de caballa.
@@ -414,7 +414,7 @@
 **119. DANI:** Lo que ensayamos: «Está de baja hasta enero». La mujer colgó.
 *연습한 대로요. "1월까지 병가입니다". 여자는 끊었어요.*
 
-**120. MARIO:** Buen trabajo, Dani. El legend aguanta. De momento.
+**120. MARIO:** Buen trabajo, Dani. La cobertura aguanta. De momento.
 *잘했어, 다니. 레전드가 버티고 있어. 아직은.*
 
 **121. DANI:** ¿Quieres que borre las huellas de la llamada?

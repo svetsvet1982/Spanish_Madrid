@@ -57,7 +57,7 @@
 **12. DANI:** Marcado. Lo tendréis cada tarde antes de las seis, sin falta.
 *알겠어요. 매일 오후 여섯 시 전에 빠짐없이 드릴게요.*
 
-**13. RAMÓN:** Precisamente. Se ha citado contigo a las diez y media en un café de coworking cerca de la Glorieta de Bilbao, porque dice que no pisa despachos oficiales.
+**13. RAMÓN:** Precisamente. Se ha citado contigo a las diez y media en un café de trabajo compartido cerca de la Glorieta de Bilbao, porque dice que no pisa despachos oficiales.
 *바로 그거예요. 빌바오 광장 근처 코워킹 카페에서 열 시 반에 만나기로 했어요. 공식 사무실에는 발을 안 들인다고 해서요.*
 
 

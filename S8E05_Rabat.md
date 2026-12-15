@@ -85,7 +85,7 @@
 **19. DANI:** Mi compañero ya estuvo hace años. Yo no. Estamos asombrados con la limpieza y con tantos taxis pequeños de color azul.
 *동료는 몇 년 전에 와 봤고 저는 처음이에요. 깨끗함과 파란색 작은 택시가 많은 게 놀라워요.*
 
-**20. TAXISTA:** Son los petit taxis. Solo funcionan dentro de la ciudad y no pueden coger más de tres personas. Para ir a otra ciudad hay que coger el grand taxi.
+**20. TAXISTA:** Son los taxis pequeños. Solo funcionan dentro de la ciudad y no pueden coger más de tres personas. Para ir a otra ciudad hay que coger el taxi grande.
 *소형 택시예요. 시내에서만 다니고 세 명까지만 태울 수 있어요. 다른 도시에 가려면 대형 택시를 타야 하죠.*
 
 **21. MARIO:** Qué útil. Una pregunta práctica: ¿cuánto cuesta el trayecto más o menos? No quiero ni pasarme ni que usted piense que regateo.
@@ -125,8 +125,8 @@
 
 ## 장면 3 — 연락관 사무소 접수대 (수요일 10:15)
 
-**32. VIGILANTE:** Bonjour, bienvenue. Buenos días. ¿Tienen cita con la oficina de enlace? Necesito sus pasaportes y las credenciales de servicio.
-*안녕하세요, 환영합니다. 좋은 아침입니다. 연락관 사무소와 약속이 있으십니까? 여권과 공무 신분증이 필요합니다.*
+**32. VIGILANTE:** Buenos días, bienvenidos. ¿Tienen cita con la oficina de enlace? Necesito sus pasaportes y las credenciales de servicio.
+*좋은 아침입니다, 환영합니다. 연락관 사무소와 약속이 있으십니까? 여권과 공무 신분증이 필요합니다.*
 
 **33. MARIO:** Tenemos una cita a las diez y media con el señor Idrissi. Aquí están nuestros pasaportes y la carta de presentación que firmó nuestro jefe.
 *10시 30분에 이드리시 씨와 약속이 있습니다. 여권과 우리 팀장이 서명한 소개장 여기 있습니다.*
@@ -165,23 +165,23 @@
 
 ## 장면 4 — 연락관 사무소 3층 집무실 (수요일 10:30)
 
-**44. IDRISSI:** Bienvenidos, señor Ibáñez, señor Dani. Soy Idrissi, de la oficina de enlace. Passez, passez, por favor. Es un honor recibirles.
+**44. IDRISSI:** Bienvenidos, señor Ibáñez, señor Dani. Soy Idrissi, de la oficina de enlace. Pasen, pasen, por favor. Es un honor recibirles.
 *환영합니다, 이바녜스 씨, 다니 씨. 연락관 사무소의 이드리시입니다. 들어오세요, 들어오세요. 모시게 되어 영광입니다.*
 
 **45. MARIO:** El honor es nuestro. Gracias por recibirnos antes del oficio formal. Sabemos que no es lo habitual y lo agradecemos de verdad.
 *영광은 저희 쪽입니다. 공식 공문 전에 만나 주셔서 감사합니다. 흔한 일이 아니라는 걸 알기에 진심으로 감사드립니다.*
 
-**46. IDRISSI:** Alors, primero el té. En mi país no se habla de trabajo con las manos vacías. Es menta fresca de esta mañana, y el azúcar lo ponen ustedes.
+**46. IDRISSI:** Pues, primero el té. En mi país no se habla de trabajo con las manos vacías. Es menta fresca de esta mañana, y el azúcar lo ponen ustedes.
 *자, 우선 차부터요. 제 나라에서는 빈손으로 업무 얘기를 하지 않습니다. 오늘 아침 신선한 민트이고 설탕은 직접 넣으세요.*
 
-**47. DANI:** Muy rico. Perdone la pregunta, ¿«alors» es «pues» en francés? Lo he oído tres veces desde que entramos en el edificio.
-*아주 맛있네요. 실례지만 "알로르"는 프랑스어로 "그러면"입니까? 건물에 들어온 뒤 세 번 들었어요.*
+**47. DANI:** Muy rico. Perdone la pregunta, ¿es de mala educación rechazar un segundo vaso? Ya me han servido dos y todavía no hemos empezado a hablar.
+*아주 맛있네요. 실례지만 두 번째 잔을 거절하면 무례합니까? 벌써 두 잔을 받았는데 아직 이야기를 시작도 안 했어요.*
 
-**48. IDRISSI:** Más o menos. «Alors» es «entonces», «pues», una pausa elegante. Y «voilà» significa «aquí está», o «ya está», o «hemos terminado». Dependiendo del tono.
-*대략 그래요. "알로르"는 "그러면", "자", 우아한 쉼표 같은 말이죠. "부알라"는 "여기 있습니다", "됐습니다", "끝났습니다"의 뜻이고 억양에 따라 달라요.*
+**48. IDRISSI:** Más o menos. El primer vaso es la bienvenida, el segundo es una pausa elegante antes de hablar, y el tercero significa «ya está», que la visita ha terminado. Depende del momento.
+*대략 그래요. 첫 잔은 환영이고 두 번째 잔은 본론 전의 우아한 쉼표이며, 세 번째 잔은 "끝났습니다", 곧 방문이 끝났다는 뜻이죠. 때에 따라 달라요.*
 
-**49. MARIO:** Lo anoto para no confundirme: «alors» es una pausa elegante y «voilà» es un punto final con acento.
-*헷갈리지 않게 적어 두죠. "알로르"는 우아한 쉼표, "부알라"는 억양이 있는 마침표.*
+**49. MARIO:** Lo anoto para no confundirme: el segundo vaso es una pausa elegante y el tercero es un punto final con aroma a menta.
+*헷갈리지 않게 적어 두죠. 두 번째 잔은 우아한 쉼표, 세 번째 잔은 민트 향이 나는 마침표.*
 
 **50. IDRISSI:** Excelente. Antes de entrar en materia, déjeme que le ★ponga en antecedentes de cómo trabaja esta oficina. Recibimos solicitudes de siete países, y cada una pasa por tres revisiones.
 *훌륭합니다. 본론에 들어가기 전에 이 사무소가 어떻게 일하는지 미리 설명드리겠습니다. 저희는 일곱 나라의 요청을 받으며 각각 세 번의 검토를 거칩니다.*
@@ -250,7 +250,7 @@
 **70. MARIO:** Pues la nuestra tiene, por lo menos, un testigo con fecha, una intérprete con firma y un colega que la ha leído antes de enviarla.
 *그럼 저희 요청에는 적어도 날짜가 있는 증인, 서명한 통역사, 보내기 전에 읽어 준 동료가 있습니다.*
 
-**71. IDRISSI:** Alors, falta lo más delicado. Pasemos a las condiciones.
+**71. IDRISSI:** Pues bien, falta lo más delicado. Pasemos a las condiciones.
 *자, 가장 민감한 부분이 남았군요. 조건으로 넘어갑시다.*
 
 ---
@@ -296,8 +296,8 @@
 **84. MARIO:** Aprendí que lo difícil no es pedir; es pedir de manera que el otro pueda decir que sí sin avergonzarse.
 *어려운 건 요청하는 게 아니라 상대가 부끄러움 없이 "예"라고 말할 수 있게 요청하는 거라고 배웠습니다.*
 
-**85. IDRISSI:** Voilà. Eso es lo que yo llamo diplomacia con los pies en el suelo.
-*부알라. 그게 제가 말하는 현실에 발을 디딘 외교입니다.*
+**85. IDRISSI:** Muy bien. Eso es lo que yo llamo diplomacia con los pies en el suelo.
+*좋습니다. 그게 제가 말하는 현실에 발을 디딘 외교입니다.*
 
 ---
 
@@ -431,8 +431,8 @@
 **125. IDRISSI:** Por un canal electrónico con firma, y además una copia en papel que se entrega en mano a un oficial español en la oficina de enlace de Madrid. Prefiero que un documento tenga dos caminos y que ninguno dependa del otro.
 *서명이 있는 전자 채널로 오고, 마드리드 연락관 사무소에서 스페인 담당자에게 직접 전달되는 종이 사본도 있습니다. 문서에는 길이 두 개 있고 서로에게 의존하지 않는 편이 좋습니다.*
 
-**126. IDRISSI:** Exactamente. Ya hemos terminado lo más importante. Voilà. Les acompaño hasta la salida.
-*정확합니다. 가장 중요한 일은 끝났습니다. 부알라. 출구까지 모시겠습니다.*
+**126. IDRISSI:** Exactamente. Ya hemos terminado lo más importante. Y ahora, el tercer vaso de té. Les acompaño hasta la salida.
+*정확합니다. 가장 중요한 일은 끝났습니다. 이제 세 번째 잔의 차를 드시지요. 출구까지 모시겠습니다.*
 
 ---
 

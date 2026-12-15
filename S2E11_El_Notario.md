@@ -61,7 +61,7 @@
 **13. EMPLEADO:** Qué exigente. Aquí tiene el extracto y el comprobante del ingreso.
 *까다로운 분이네요. 여기 내역서와 입금 확인증입니다.*
 
-**14. MARIO:** Gràcies. Una última pregunta: ¿pueden hacer ★una transferencia a otro banco hoy mismo?
+**14. MARIO:** Gracias. Una última pregunta: ¿pueden hacer ★una transferencia a otro banco hoy mismo?
 *고맙습니다. 마지막 질문인데, 오늘 바로 다른 은행으로 이체할 수 있나요?*
 
 **15. EMPLEADO:** Si la hace antes de las doce, llega hoy. Después de esa hora, mañana.
@@ -406,11 +406,11 @@
 **118. MERITXELL:** Señor Ibáñez, no se fíe de nadie en esta ciudad. Ni de mí.
 *이바녜스 씨, 이 도시에서는 아무도 믿지 마세요. 저도요.*
 
-**119. MARIO:** Es un buen consejo. Gràcies, Meritxell.
+**119. MARIO:** Es un buen consejo. Gracias, Meritxell.
 *좋은 충고군요. 고마워요, 메리첼.*
 
-**120. MERITXELL:** Adéu. Y duerma bien.
-*아데우. 푹 주무세요.*
+**120. MERITXELL:** Adiós. Y duerma bien.
+*안녕히 가세요. 푹 주무세요.*
 
 ---
 

@@ -22,11 +22,11 @@
 
 ## 장면 1 — 누악쇼트 공항, 도착장 (월요일 11:40)
 
-**1. SIDI:** ¡Señor Ibáñez, señor Dani! Salam alaykum. Soy Sidi Mokhtar, de la oficina de administración del puerto. El señor Idrissi me escribió desde Rabat para pedirme que les recibiera como si fueran invitados de mi propia casa.
-*이바녜스 씨, 다니 씨! 살람 알레이쿰. 항 관리 사무소의 시디 모크타르입니다. 이드리시 씨가 라바트에서 연락해 두 분을 제 집 손님처럼 맞이해 달라고 했습니다.*
+**1. SIDI:** ¡Señor Ibáñez, señor Dani! Bienvenidos a Nuakchot, que la paz sea con ustedes. Soy Sidi Mokhtar, de la oficina de administración del puerto. El señor Idrissi me escribió desde Rabat para pedirme que les recibiera como si fueran invitados de mi propia casa.
+*이바녜스 씨, 다니 씨! 누악쇼트에 오신 것을 환영합니다, 평화가 함께하길. 항 관리 사무소의 시디 모크타르입니다. 이드리시 씨가 라바트에서 연락해 두 분을 제 집 손님처럼 맞이해 달라고 했습니다.*
 
-**2. MARIO:** Wa alaykum salam, señor Mokhtar. Lo he aprendido en el avión, en una guía muy corta. ¿Lo he dicho bien?
-*와 알레이쿰 살람, 모크타르 씨. 비행기에서 아주 짧은 안내서로 배웠습니다. 제대로 말했나요?*
+**2. MARIO:** Y con usted, señor Mokhtar. Lo he leído en el avión, en una guía muy corta. ¿Lo he dicho bien?
+*당신에게도요, 모크타르 씨. 비행기에서 아주 짧은 안내서로 읽었습니다. 제대로 말했나요?*
 
 **3. SIDI:** Perfectamente. Un poco serio, como quien reza un examen, pero perfecto. Perdonen mi español: lo aprendí en la universidad, hace treinta años, y desde entonces solo lo practico con los marineros que llegan de Canarias.
 *완벽합니다. 시험 보는 사람처럼 조금 진지하지만 완벽해요. 제 스페인어를 용서하세요. 30년 전 대학에서 배웠고 그 뒤로는 카나리아에서 오는 선원들과만 써 봤습니다.*
@@ -368,8 +368,8 @@
 **103. MARIO:** (teléfono) Estamos bien, jefe. Perdone el retraso del mensaje: estábamos entre almacenes y no queríamos sacar el teléfono delante de los trabajadores. Me parece una cuestión de respeto.
 *(전화) 괜찮습니다, 팀장님. 메시지가 늦어 죄송합니다. 창고 사이에 있었고 노동자들 앞에서 전화를 꺼내고 싶지 않았습니다. 예의의 문제라고 생각합니다.*
 
-**104. RAMÓN:** (teléfono) Me parece bien. Pero cada dos horas, aunque sea con una sola palabra: «OK». Ahora cuéntame: ¿qué has visto de interés?
-*(전화) 괜찮은 생각이야. 하지만 두 시간마다, 한 단어라도 "OK"라고 보내. 이제 말해 봐. 흥미로운 걸 뭘 봤지?*
+**104. RAMÓN:** (teléfono) Me parece bien. Pero cada dos horas, aunque sea con una sola palabra: «todo bien». Ahora cuéntame: ¿qué has visto de interés?
+*(전화) 괜찮은 생각이야. 하지만 두 시간마다, 한 단어라도 "todo bien"라고 보내. 이제 말해 봐. 흥미로운 걸 뭘 봤지?*
 
 **105. MARIO:** (teléfono) Seis almacenes, doce puertas con candado, y un solo almacén, el cuatro, con la puerta de otro color y un buzón de partes en la pared. Todavía no hemos tocado nada ni leído nada, pero hay un libro de entradas en la caseta, y un sistema de llaves que el señor Mokhtar nos explicará esta tarde.
 *(전화) 창고 여섯 개, 자물쇠가 달린 문 열두 개, 그리고 문 색이 다르고 벽에 보고서 우편함이 있는 4번 창고 하나가 있습니다. 아직 아무것도 만지거나 읽지 않았지만 초소에 출입 장부가 있고 모크타르 씨가 오늘 오후 열쇠 체계를 설명해 주실 겁니다.*

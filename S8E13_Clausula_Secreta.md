@@ -199,7 +199,7 @@
 **54. LIBRERO:** Por supuesto. ¿Quiere una bolsa o va a ir con ellos debajo del brazo? Le cobro en caja, que mi sobrino aprende rápido pero todavía le tiembla el pulso con la tarjeta.
 *물론이죠. 봉투를 드릴까요, 아니면 팔에 끼고 가실 건가요? 계산은 카운터에서 해 드릴게요. 조카가 빨리 배우긴 하는데 카드 단말기 앞에서는 아직 손이 떨려서요.*
 
-**55. VENDEDOR:** Buenas tardes. Son cuarenta y cinco euros. ¿Quiere el ticket o prefiere que se lo mande por correo electrónico? Si se lo mando por correo, le entra un sorteo de un libro.
+**55. VENDEDOR:** Buenas tardes. Son cuarenta y cinco euros. ¿Quiere el tique o prefiere que se lo mande por correo electrónico? Si se lo mando por correo, le entra un sorteo de un libro.
 *안녕하세요. 45유로입니다. 영수증을 드릴까요, 이메일로 보내 드릴까요? 이메일로 받으시면 책 추첨에도 응모됩니다.*
 
 **56. MARIO:** Ticket en papel, por favor. Mi compañero de trabajo es de los que piden recibos de todo, y yo he aprendido a sobrevivir así. Gracias por todo y hasta la vista.

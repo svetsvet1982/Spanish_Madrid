@@ -175,8 +175,8 @@
 **46. TAQUERO:** Mire, el ★al pastor es carne de cerdo adobada con chiles y especias, que se asa en el trompo, o sea, en ese cono de carne que ve girando. Se sirve en tortilla de maíz con piña, cilantro y cebolla. Y la salsa va aparte: la verde pica menos y la roja pica de a deveras.
 *보세요, 알 파스토르는 고추와 향신료로 양념한 돼지고기를 트롬포, 즉 돌고 있는 저 고기 원뿔에 굽는 거예요. 옥수수 토르티야에 파인애플, 고수, 양파와 함께 나가죠. 소스는 따로인데 초록은 덜 맵고 빨강은 진짜 매워요.*
 
-**47. MARIO:** Entonces es lo que en España se parece al kebab, pero con otra tortilla y otra historia. Por cierto, qué curioso: en mi país «tortilla» es una cosa hecha con huevo y patatas, y aquí es una oblea de maíz o de trigo.
-*그럼 스페인의 케밥과 비슷하지만 다른 토르티야, 다른 역사겠네요. 그런데 신기해요. 우리나라에서 "tortilla"는 달걀과 감자로 만든 거고 여기선 옥수수나 밀로 만든 얇은 빵이죠.*
+**47. MARIO:** Entonces es lo que en España se parece a un bocadillo caliente de carne, pero con otra tortilla y otra historia. Por cierto, qué curioso: en mi país «tortilla» es una cosa hecha con huevo y patatas, y aquí es una oblea de maíz o de trigo.
+*그럼 스페인의 따뜻한 고기 샌드위치와 비슷하지만 다른 토르티야, 다른 역사겠네요. 그런데 신기해요. 우리나라에서 "tortilla"는 달걀과 감자로 만든 거고 여기선 옥수수나 밀로 만든 얇은 빵이죠.*
 
 **48. TAQUERO:** Jajaja, ya me tocó un cliente español que pidió una tortilla de patatas y se le puso una cara... Le dije: «Aquí no, jefe, aquí la tortilla es de maíz y la papa va en otro lado». Pero lo bueno es que uno aprende y se hace amigo.
 *하하, 스페인 손님이 감자 토르티야를 시켜서 얼굴이 이렇게 됐던 적이 있어요. "여기선 안 돼요, 사장님, 여기 토르티야는 옥수수고 감자는 다른 데 들어가요"라고 했죠. 하지만 좋은 건 배우고 친구가 된다는 거예요.*

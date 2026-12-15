@@ -114,7 +114,7 @@
 **29. DANI:** Pues hay una psicología más curiosa todavía. Fíjate en la columna de ★procedencia: en cuarenta y un lotes pone exactamente lo mismo, «colección particular andaluza», sin nombre, sin año, sin nada más.
 *더 이상한 심리도 있어요. 출처 칸을 보세요. 41개 로트에 똑같이 "안달루시아 개인 소장품"이라고만 되어 있고, 이름도, 연도도, 아무것도 없어요.*
 
-**30. MARIO:** Cuarenta y una piezas de una misma colección que nadie ha visto. Eso no es una colección, Dani, es un almacén con buen marketing.
+**30. MARIO:** Cuarenta y una piezas de una misma colección que nadie ha visto. Eso no es una colección, Dani, es un almacén con buena publicidad.
 *아무도 본 적 없는 한 소장품에서 나온 41점이라. 그건 소장품이 아니라 홍보를 잘하는 창고야, 다니.*
 
 **31. DANI:** Se lo diré a Ramón con esas palabras, si me dejas. Una cosa más: las condiciones dicen que quien no pueda venir a la sala podrá ★pujar por teléfono, avisando con veinticuatro horas de antelación.

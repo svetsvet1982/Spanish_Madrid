@@ -68,8 +68,8 @@
 
 ## 장면 2 — 공항 1층 키오스크 (월요일 09:35)
 
-**15. YOUNES:** Bonjour, buenos días, hello. ¿Qué les pongo? Tengo café, bocadillos, agua, cargadores y tarjetas de todo el mundo.
-*봉주르, 안녕하세요, 헬로. 뭘 드릴까요? 커피, 샌드위치, 물, 충전기, 전 세계 카드가 있습니다.*
+**15. YOUNES:** Buenos días, bienvenidos. ¿Qué les pongo? Tengo café, bocadillos, agua, cargadores y tarjetas de todo el mundo.
+*안녕하세요, 어서 오세요. 뭘 드릴까요? 커피, 샌드위치, 물, 충전기, 전 세계 카드가 있습니다.*
 
 **16. DANI:** Buenos días. Necesito una ★tarjeta SIM para mi móvil, con datos para una semana, y me gustaría que me ayudara a ponerla.
 *안녕하세요. 휴대전화용 SIM 카드가 필요합니다. 일주일 데이터가 있는 걸로요. 끼우는 것도 도와주시면 좋겠어요.*
@@ -77,14 +77,14 @@
 **17. YOUNES:** Claro. Tengo una tarjeta prepago de siete días con diez gigas por doscientos cincuenta dirhams. Si necesita más, luego puede ★recargar saldo en cualquier tienda, o con una aplicación.
 *물론이죠. 7일, 10기가 선불 카드가 250디르함입니다. 더 필요하시면 나중에 아무 가게에서나 충전하거나 앱으로 할 수 있어요.*
 
-**18. MARIO:** Me llevo un café con leche y un bocadillo de pollo. ¿Lleva mucha harissa? Mi estómago no está acostumbrado todavía a las cosas muy picantes.
-*저는 우유 넣은 커피와 닭고기 샌드위치로 하겠습니다. 하리사가 많이 들어갑니까? 제 위는 아직 아주 매운 음식에 익숙하지 않아서요.*
+**18. MARIO:** Me llevo un café con leche y un bocadillo de pollo. ¿Lleva mucha salsa picante? Mi estómago no está acostumbrado todavía a las cosas muy picantes.
+*저는 우유 넣은 커피와 닭고기 샌드위치로 하겠습니다. 매운 소스가 많이 들어갑니까? 제 위는 아직 아주 매운 음식에 익숙하지 않아서요.*
 
 **19. YOUNES:** Un poquito, pero si quiere se lo pido sin nada. Le sale mejor así, y lo digo por experiencia: yo trabajé en el comedor de un hospital.
 *조금 들어가는데 원하시면 빼 달라고 할게요. 그게 더 낫습니다. 경험에서 하는 말이에요. 제가 병원 식당에서 일했거든요.*
 
-**20. DANI:** Pues yo quiero lo mismo, pero con harissa. Mi madre dice que un hombre que no aguanta el picante no tiene carácter.
-*저는 같은 걸로 하는데 하리사를 넣어 주세요. 어머니는 매운 걸 못 참는 남자는 성격이 없다고 하세요.*
+**20. DANI:** Pues yo quiero lo mismo, pero con salsa picante. Mi madre dice que un hombre que no aguanta el picante no tiene carácter.
+*저는 같은 걸로 하는데 매운 소스를 넣어 주세요. 어머니는 매운 걸 못 참는 남자는 성격이 없다고 하세요.*
 
 **21. YOUNES:** Su madre y la mía se llevarían muy bien. ¿Alguna otra cosa? Hoy tengo cargadores en oferta: dos por el precio de uno, pero solo para enchufe europeo.
 *두 분 어머니는 아주 잘 지내시겠네요. 다른 건요? 오늘은 충전기가 할인이에요. 하나 가격에 두 개인데 유럽형 플러그만요.*
@@ -272,8 +272,8 @@
 **76. MARIO:** Yo soy de Madrid, de un barrio donde todavía se juega a las cartas en la calle. Dani creció en un pueblo pequeño y presume de su aceite de oliva como otros presumen de coches.
 *저는 마드리드, 아직도 길에서 카드놀이를 하는 동네 출신입니다. 다니는 작은 마을에서 자랐는데 다른 사람들이 자동차를 자랑하듯 올리브유를 자랑해요.*
 
-**77. SAMIRA:** Entonces se llevarían bien con mi padre, que cultiva olivos cerca de Meknès y cree que el mejor aceite se hace con rezos y con paciencia.
-*그럼 아버지와 잘 지내시겠네요. 아버지는 메크네스 근처에서 올리브를 키우시고 최고의 기름은 기도와 인내로 만든다고 믿으세요.*
+**77. SAMIRA:** Entonces se llevarían bien con mi padre, que cultiva olivos cerca de Mequinez y cree que el mejor aceite se hace con rezos y con paciencia.
+*그럼 아버지와 잘 지내시겠네요. 아버지는 메키네스 근처에서 올리브를 키우시고 최고의 기름은 기도와 인내로 만든다고 믿으세요.*
 
 **78. DANI:** Los olivareros de su tierra piensan lo mismo, aunque añaden una tercera cosa: un buen vecino que preste el remolque.
 *제 고향의 올리브 농부들도 같은 생각이지만 세 번째를 더합니다. 트레일러를 빌려주는 좋은 이웃이요.*
@@ -287,14 +287,14 @@
 **81. SAMIRA:** Esa frase la voy a copiar en mi cuaderno, si me deja. Mi oficina trabaja mucho con familias que buscan a un familiar y no saben ni por dónde empezar.
 *허락하시면 그 문장을 제 수첩에 베끼겠습니다. 우리 사무소는 가족을 찾는데 어디서부터 시작할지도 모르는 가족들과 일을 많이 하거든요.*
 
-**82. DANI:** Yo, de momento, me conformo con aprender a decir «gracias» en tres idiomas. En español, francés y... ¿cómo se dice en árabe?
-*저는 일단 "감사합니다"를 세 언어로 말하는 법을 배우는 걸로 만족해요. 스페인어, 프랑스어, 그리고... 아랍어로는 뭐라고 하죠?*
+**82. DANI:** Yo, de momento, me conformo con aprender a ser educado aquí. Cuando alguien nos invita a un té, ¿cómo se le da las gracias como Dios manda?
+*저는 일단 여기서 예의 바르게 구는 법을 배우는 걸로 만족해요. 누가 차를 대접해 주면 제대로 감사 인사는 어떻게 합니까?*
 
-**83. SAMIRA:** «Shukran». Y para decir «de nada», «afwan». Y si quieren impresionar al señor Raji esta tarde, añadan un «inshallah»: él lo usa como puntuación.
-*"슈크란"이에요. "천만에요"는 "아프완". 오늘 오후 라지 씨를 감동시키고 싶으면 "인샬라"를 덧붙이세요. 그분은 그걸 구두점처럼 쓰거든요.*
+**83. SAMIRA:** Con calma y con una frase completa: «Muchas gracias, está riquísimo». Y si quieren impresionar al señor Raji esta tarde, añadan un «si Dios quiere»: él lo usa como puntuación.
+*차분하게 완전한 문장으로요. "정말 감사합니다, 아주 맛있네요." 그리고 오늘 오후 라지 씨를 감동시키고 싶으면 "신이 원하신다면"을 덧붙이세요. 그분은 그걸 구두점처럼 쓰거든요.*
 
 **84. MARIO:** ¿Usted lo conoce? Pensaba que esta tarde solo íbamos a presentarnos.
-*그를 아십니까? 내일부터 그의 대행사를 보게 될 줄 알았는데요.*
+*그를 아십니까? 오늘 오후에는 인사만 할 줄 알았는데요.*
 
 **85. SAMIRA:** No personalmente. Pero su oficina es la más grande de la calle y en Casablanca los vecinos hablan. La señora de la panadería de enfrente dice que es «un hombre que sonríe antes de que se le pregunte».
 *개인적으로는 모릅니다. 하지만 그의 사무실은 그 거리에서 가장 크고 카사블랑카에서는 이웃들이 말을 하죠. 맞은편 빵집 아주머니는 "묻기도 전에 웃는 사람"이라고 해요.*
@@ -309,14 +309,14 @@
 **87. MARIO:** Estoy de acuerdo. Yo hablaré, Dani tomará nota, y cuando yo me quede callado dos segundos, el silencio es parte de la conversación.
 *동의합니다. 제가 말하고 다니가 기록하고, 제가 2초 침묵하면 그 침묵도 대화의 일부입니다.*
 
-**88. RAJI:** ¡Bienvenidos, bienvenidos, mes amis! Soy Mehdi Raji, de Raji Voyages. Desde hace veintidós años conecto a Marruecos con medio mundo. Pasen, siéntense, ¿un café? ¿Un té?
+**88. RAJI:** ¡Bienvenidos, bienvenidos, amigos míos! Soy Mehdi Raji, de Raji Voyages. Desde hace veintidós años conecto a Marruecos con medio mundo. Pasen, siéntense, ¿un café? ¿Un té?
 *어서 오세요, 어서 오세요, 친구들! 라지 보야주의 메흐디 라지입니다. 22년 동안 모로코를 세상의 절반과 이어 왔습니다. 들어오세요, 앉으세요. 커피? 차?*
 
 **89. MARIO:** Un té, gracias. Y le agradezco mucho que nos reciba sin cita; la oficial Alaoui ya le ha explicado que es una consulta rutinaria.
 *차로 하겠습니다. 약속 없이 맞아 주셔서 감사합니다. 알라우이 공무원이 일상적인 문의라고 이미 설명드렸죠.*
 
-**90. RAJI:** Claro, claro. Una consulta de rutina, c'est ça. Pregunten lo que quieran. Mi agencia es transparente como el cristal; no tengo nada que esconder, y menos ante colegas españoles.
-*그럼요, 그럼요. 일상적인 문의, 세 사(그렇죠). 뭐든 물어보세요. 제 대행사는 유리처럼 투명합니다. 숨길 게 없고 스페인 동료들 앞에서는 더욱요.*
+**90. RAJI:** Claro, claro. Una consulta de rutina, eso es. Pregunten lo que quieran. Mi agencia es transparente como el cristal; no tengo nada que esconder, y menos ante colegas españoles.
+*그럼요, 그럼요. 일상적인 문의, 그렇죠. 뭐든 물어보세요. 제 대행사는 유리처럼 투명합니다. 숨길 게 없고 스페인 동료들 앞에서는 더욱요.*
 
 **91. DANI:** Nos interesa entender cómo funciona una agencia como la suya cuando prepara viajes de grupo desde Sudamérica con escala aquí. ¿Es un negocio frecuente?
 *저희는 선생님 같은 대행사가 남미에서 이곳에 경유하는 단체 여행을 어떻게 준비하는지 이해하고 싶습니다. 흔한 사업입니까?*
@@ -339,8 +339,8 @@
 **97. MARIO:** Eso me alegra, porque en nuestro oficio una carpeta ordenada es una carpeta que se puede consultar. ¿Podríamos ver algún ejemplo, con permiso de los clientes?
 *기쁜 말씀입니다. 저희 일에서는 정돈된 폴더가 열람 가능한 폴더니까요. 고객 허락을 받고 사례를 하나 볼 수 있을까요?*
 
-**98. RAJI:** Ah, eso... Los datos de los clientes son confidenciales. Tendría que consultar con mi abogado y con la asociación de agencias, y eso lleva tiempo. Mucho tiempo, inshallah.
-*아, 그건... 고객 정보는 기밀입니다. 변호사와 대행사 협회와 상의해야 하는데 시간이 걸립니다. 아주 오래요, 인샬라.*
+**98. RAJI:** Ah, eso... Los datos de los clientes son confidenciales. Tendría que consultar con mi abogado y con la asociación de agencias, y eso lleva tiempo. Mucho tiempo, si Dios quiere.
+*아, 그건... 고객 정보는 기밀입니다. 변호사와 대행사 협회와 상의해야 하는데 시간이 걸립니다. 아주 오래요, 신이 원하신다면.*
 
 **99. DANI:** Es una respuesta comprensible. Y muy parecida a las que dan las agencias que de verdad cuidan los datos de sus clientes.
 *이해할 만한 답변입니다. 고객 정보를 정말 소중히 하는 대행사들이 하는 답과 아주 비슷하고요.*
@@ -379,7 +379,7 @@
 **109. DANI:** Dos semanas es mucho. ¿Y si le ayudamos? Una persona de la oficina de la señora Alaoui puede estar presente mientras usted busca, con una hoja de control, y ese papel quedaría protegido.
 *2주는 깁니다. 저희가 도와 드리면요? 알라우이 씨 사무소 직원이 찾는 동안 입회하고 관리 표지를 붙이면 그 서류는 보호됩니다.*
 
-**110. RAJI:** Mes amis, usted me pide que abra mi casa sin que me hayan invitado a la suya. Le propongo algo mejor: déjenme dos días y yo ★me encargo de buscar.
+**110. RAJI:** Amigos míos, usted me pide que abra mi casa sin que me hayan invitado a la suya. Le propongo algo mejor: déjenme dos días y yo ★me encargo de buscar.
 *친구들이여, 제 집은 열라고 하시면서 저는 두 분 집에 초대받지 못했군요. 더 나은 제안을 하죠. 이틀만 주세요. 제가 직접 찾아보겠습니다.*
 
 **111. MARIO:** Dos días me parece razonable. Y para que sea justo, le dejo mi tarjeta y la de Samira, con el número de teléfono directo; si lo encuentra antes, nos avisa.

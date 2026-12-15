@@ -112,8 +112,8 @@
 
 ## 장면 3 — 바르셀로나, 세니트 코무니카시온 접수대 (10월 20일 월요일 10:55)
 
-**27. NOELIA:** Bon dia. ¿En qué puedo ayudarle?
-*본 디아. 무엇을 도와드릴까요?*
+**27. NOELIA:** Buenos días. ¿En qué puedo ayudarle?
+*안녕하세요. 무엇을 도와드릴까요?*
 
 **28. MARIO:** Buenos días. Soy Mario Valverde, de la Fundación Ágora Cívica. Tengo una reunión con el señor Aranda a las once y cuarto.
 *안녕하세요. 아고라 시비카 재단의 마리오 발베르데입니다. 11시 15분에 아란다 씨와 약속이 있습니다.*

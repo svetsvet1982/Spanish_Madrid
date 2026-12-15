@@ -108,7 +108,7 @@
 **25. MARIO:** Beltrán, Mario. Instituto Meridiano de Estudios Estratégicos. Me ★inscribí en el foro hace tres semanas, por internet, con el código de invitado.
 *벨트란, 마리오. 메리디아노 전략연구소입니다. 3주 전에 초대 코드로 온라인 등록했어요.*
 
-**26. AZAFATA:** Un segundo. Sí, aquí está: Beltrán. Le doy la acreditación azul, que da acceso a la sala principal, a las salas de trabajo y al salón de la planta baja donde se sirve el catering.
+**26. AZAFATA:** Un segundo. Sí, aquí está: Beltrán. Le doy la acreditación azul, que da acceso a la sala principal, a las salas de trabajo y al salón de la planta baja donde se sirve la comida.
 *잠시만요. 네, 있네요, 벨트란. 주 강당, 분과실, 그리고 1층 케이터링 홀에 들어갈 수 있는 파란색 출입증을 드립니다.*
 
 **27. MARIO:** Perfecto, gracias. Una última pregunta: ¿el ponente de las once y media, el señor Valdés, habla antes o después del descanso?
@@ -142,7 +142,7 @@
 **35. MARIO:** Para tomar aquí, que tengo un cuarto de hora libre. ¿Y qué tienen de dulce? Hoy no he desayunado.
 *여기서 마실게요, 15분 여유가 있어서요. 단 건 뭐가 있어요? 오늘 아침을 못 먹었어서요.*
 
-**36. BARISTA:** Hoy tenemos tostadas con tomate, croissants de mantequilla y una tarta de manzana casera. ¿★Algo para acompañar?
+**36. BARISTA:** Hoy tenemos tostadas con tomate, cruasanes de mantequilla y una tarta de manzana casera. ¿★Algo para acompañar?
 *오늘은 토마토 토스트, 버터 크루아상, 수제 사과 파이가 있어요. 곁들일 건 없으세요?*
 
 **37. MARIO:** Una porción de tarta de manzana, por favor. Y ponga también un vaso de agua, que la sala de arriba tiene la calefacción puesta como si fuera enero.

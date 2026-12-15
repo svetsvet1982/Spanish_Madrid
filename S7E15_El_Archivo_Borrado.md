@@ -274,7 +274,7 @@
 **75. MARIO:** (teléfono) Siempre me hace gracia el «celular», señor Fox. Nosotros decimos «móvil» y casi nos parece que un celular es el de la cárcel. Pero a lo que iba: Ramón me ha dicho que usted tiene un índice con doscientos catorce documentos. ¿Lo conserva tal como llegó?
 *(전화) "셀룰라르"라는 말은 늘 웃겨요, 팍스 씨. 우리는 "모빌"이라고 하고 셀룰라르는 감옥의 방(셀) 같다고 느껴요. 본론으로 돌아가서, 라몬 말로는 이백십사 건짜리 색인을 갖고 계시다고요. 받은 그대로 보관하고 있습니까?*
 
-**76. FOX:** (teléfono) ★Ya mismo se lo mando. Es una ★copia fiel del índice que me enviaron ustedes en septiembre, con la fecha de recibo y el número del correo. Lo tengo en un disco que no está conectado a nada, que si me sale un hacker, lo único que va a encontrar es mi música de salsa.
+**76. FOX:** (teléfono) ★Ya mismo se lo mando. Es una ★copia fiel del índice que me enviaron ustedes en septiembre, con la fecha de recibo y el número del correo. Lo tengo en un disco que no está conectado a nada, que si me sale un pirata informático, lo único que va a encontrar es mi música de salsa.
 *(전화) 지금 바로 보내 드립니다. 9월에 보내 주신 색인의 원본과 똑같은 사본이고 수신 날짜와 메일 번호도 있어요. 아무것과도 연결되지 않은 디스크에 있습니다. 해커가 나타나도 제 살사 음악밖에 못 찾을 거예요.*
 
 **77. MARIO:** (teléfono) «Ya mismo». Me encanta. En Madrid diríamos «ahora mismo» o «en seguida». ¿Es de Cuba o de Colombia?
@@ -286,7 +286,7 @@
 **79. MARIO:** (teléfono) Qué buena mezcla. Y dígame, ¿ha tenido que «parquear» alguna vez algo difícil por ahí? Lo pregunto porque leo en sus correos que a los coches los llama «carros» y que los aparca, mejor dicho, los parquea.
 *(전화) 좋은 혼합이네요. 그런데 거기서 어려운 걸 "파르케아르"해 본 적 있습니까? 이메일에서 보니 자동차를 "카로", 주차는 "파르케아르"라고 하시더군요. *
 
-**80. FOX:** (teléfono) Claro, hombre, parquear es lo que uno hace con el carro y con las preocupaciones: las deja un rato en un lugar seguro. Hablando de lo cual, le estoy mandando tres cosas: el índice, la lista de los hash y un resumen de los veintisiete documentos que mi equipo cree que son los más sensibles.
+**80. FOX:** (teléfono) Claro, hombre, parquear es lo que uno hace con el carro y con las preocupaciones: las deja un rato en un lugar seguro. Hablando de lo cual, le estoy mandando tres cosas: el índice, la lista de las huellas digitales de los archivos y un resumen de los veintisiete documentos que mi equipo cree que son los más sensibles.
 *(전화) 물론이죠. 파르케아르는 차와 걱정거리에 하는 겁니다. 안전한 곳에 잠깐 세워 두는 거죠. 그 얘기가 나왔으니 세 가지를 보내 드리고 있습니다. 색인, 해시 목록, 그리고 우리 팀이 가장 민감하다고 보는 문서 이십칠 건 요약이요.*
 
 **81. MARIO:** (teléfono) Perfecto, lo recibo ahora mismo. Mientras llega, una pregunta: ¿su equipo vio alguna vez los documentos completos o solo el índice?
@@ -457,7 +457,7 @@
 **130. MARIO:** (para sí) Preguntas. Una: ¿quién tenía en febrero la clave de una cuenta que once personas usan? Dos: ¿quién llamó por teléfono en mitad del borrado? Tres: ¿por qué el sistema recordaba una cuenta personal que ya no existe, una de las que empiezan por «L»?
 *(혼잣말) 질문. 하나, 2월에 열한 명이 쓰는 계정의 비밀번호를 누가 갖고 있었나? 둘, 삭제 도중 누가 전화를 걸었나? 셋, 왜 시스템은 이미 사라진 개인 계정, "L"로 시작하는 계정을 기억하는가?*
 
-**131. DANI:** (teléfono) Mario, perdona la hora. No puedo dormir y creo que tú tampoco. Acabo de recibir un mensaje de Fox con una sola línea: «Tell no one at the office» y debajo, una frase en español: «★Tierra quemada. Piénselo».
+**131. DANI:** (teléfono) Mario, perdona la hora. No puedo dormir y creo que tú tampoco. Acabo de recibir un mensaje de Fox con una sola línea: «No se lo diga a nadie de la oficina» y debajo, una frase en español: «★Tierra quemada. Piénselo».
 *(전화) 마리오, 늦은 시각 미안해요. 잠이 안 오는데 마리오도 그럴 것 같아서요. 방금 팍스에게서 한 줄짜리 메시지를 받았어요. "사무실 사람 누구에게도 말하지 마세요"와 그 밑에 스페인어 문장 "초토화. 생각해 보세요".*
 
 **132. MARIO:** (teléfono) «Tierra quemada». Quiere decir que quien borra no se conforma con apagar un fuego: quiere que no quede ni el terreno. Y alguien quiere que no queden ni los testigos. ¿Estás sola en casa?
@@ -561,6 +561,7 @@
 |---|---|---|
 | Cabe señalar | ~라는 점을 짚어 둘 만하다 | 10화 53턴 |
 | cadena de custodia | (증거) 보관 이력 사슬 | 14화 4턴 |
+| calabobos | 가늘게 내리는 이슬비 | 13화 17턴 |
 | calado hasta los huesos | 뼛속까지 젖은 | 3화 92턴 |
 | cambiar de tema | 화제를 바꾸다 | 12화 101턴 |
 | carro | 자동차 (콜롬비아; 스페인 coche) | 7화 16턴 |
@@ -746,7 +747,6 @@
 |---|---|---|
 | ojear | 훑어보다 | 1화 45턴 |
 | órale | 멕시코식 감탄사: 좋아, 가자, 알겠어 | 5화 19턴 |
-| orballo | (갈리시아) 가늘게 내리는 이슬비 | 13화 17턴 |
 | ordenante | 지불인 | 6화 17턴 |
 
 ### P
@@ -788,7 +788,7 @@
 | Provecho | 맛있게 드세요 | 11화 59턴 |
 | prueba de cargo | (재판) 유죄 입증 증거 | 14화 95턴 |
 | puerta de carga | 물품 반입구 | 3화 89턴 |
-| pulpo á feira | (갈리시아) 장터식 문어 요리 | 13화 71턴 |
+| pulpo a la gallega | 갈리시아식 문어 요리 | 13화 71턴 |
 | punzón de contraste | 품질 보증 각인 | 4화 5턴 |
 
 ### Q

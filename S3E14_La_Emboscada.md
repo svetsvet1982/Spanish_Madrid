@@ -256,8 +256,8 @@
 
 ## 장면 6 — 🕐 D-Day 10:15 · 컨벤션센터 북문, 알제리 대표단 도착
 
-**71. NADIR:** Bonjour, Mario. Aquí estoy, con catorce personas y una maleta de nervios.
-*봉주르, 마리오. 저 왔습니다. 열네 명과 긴장이 든 가방 하나를 데리고.*
+**71. NADIR:** Buenos días, Mario. Aquí estoy, con catorce personas y una maleta de nervios.
+*좋은 아침, 마리오. 저 왔습니다. 열네 명과 긴장이 든 가방 하나를 데리고.*
 
 **72. MARIO:** Bienvenido, Nadir. Todo está listo: la sala, las puertas y el horario ya están preparados.
 *어서 오세요, 나디르. 모든 준비가 끝났어요. 홀도, 출입문도, 일정도 다 준비됐습니다.*

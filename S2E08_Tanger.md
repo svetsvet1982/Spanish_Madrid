@@ -250,7 +250,7 @@
 **70. HASSAN:** Ciento ochenta y cinco. ★Cierro el trato por usted, señor.
 *백팔십오. 손님을 위해 거래를 마무리하죠.*
 
-**71. MARIO:** Trato hecho. Choukran.
+**71. MARIO:** Trato hecho. Muchas gracias.
 *거래 성사. 감사합니다.*
 
 ---

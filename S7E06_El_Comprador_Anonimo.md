@@ -339,7 +339,7 @@
 **97. REMEDIOS:** Buenas tardes. Y gracias por escucharme.
 *안녕히 가세요. 들어 주셔서 감사합니다.*
 
-**98. MARIO:** (solo) Una receptionist que duda es más útil que cien cámaras. Pero también es la primera que paga si algo sale mal. Tengo que cuidar a Remedios, aunque ella no sepa que la estoy cuidando.
+**98. MARIO:** (solo) Una recepcionista que duda es más útil que cien cámaras. Pero también es la primera que paga si algo sale mal. Tengo que cuidar a Remedios, aunque ella no sepa que la estoy cuidando.
 *(혼자) 의심하는 접수원은 카메라 백 대보다 쓸모 있다. 하지만 일이 틀어지면 가장 먼저 대가를 치르는 사람이기도 하다. 레메디오스를 지켜야 한다, 그녀가 모르더라도.*
 
 ---

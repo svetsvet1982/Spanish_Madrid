@@ -116,11 +116,11 @@
 
 ## 장면 3 — 바르셀로나, "La Crónica del Día" 지역 편집국 (같은 날 09:40)
 
-**26. LAIA:** Bon dia, Jordi. Gràcies por venir tan temprano un domingo. Hoy necesito a alguien con buena cabeza y un teléfono que no pese demasiado.
-*봉 디아, 조르디. 일요일에 이렇게 일찍 와 줘서 고마워요. 오늘은 머리 좋은 사람이랑 너무 무겁지 않은 전화기가 필요하거든요.*
+**26. LAIA:** Buenos días, Jordi. Gracias por venir tan temprano un domingo. Hoy necesito a alguien con buena cabeza y un teléfono que no pese demasiado.
+*안녕하세요, 조르디. 일요일에 이렇게 일찍 와 줘서 고마워요. 오늘은 머리 좋은 사람이랑 너무 무겁지 않은 전화기가 필요하거든요.*
 
-**27. JORDI:** Bon dia, Laia. Con mucho gusto. Aunque tengo que confesar que anoche no dormí: estuve leyendo tu artículo del viernes tres veces. Mi madre me llamó para preguntarme si trabajaba contigo.
-*봉 디아, 라이아. 기꺼이요. 사실 어젯밤에 못 잤어요. 금요일 기사를 세 번 읽었거든요. 어머니가 전화해서 제가 당신과 일하는지 물었어요.*
+**27. JORDI:** Buenos días, Laia. Con mucho gusto. Aunque tengo que confesar que anoche no dormí: estuve leyendo tu artículo del viernes tres veces. Mi madre me llamó para preguntarme si trabajaba contigo.
+*안녕하세요, 라이아. 기꺼이요. 사실 어젯밤에 못 잤어요. 금요일 기사를 세 번 읽었거든요. 어머니가 전화해서 제가 당신과 일하는지 물었어요.*
 
 **28. JORDI:** Me dijo que ten cuidado, que esas cosas queman. Le contesté que prefiero quemarme con un buen reportaje que enfriarme con un mal titular.
 *조심하래요, 그런 일은 화상을 입힌다고. 저는 나쁜 헤드라인으로 식느니 좋은 기사로 데는 게 낫다고 답했어요.*
@@ -134,10 +134,10 @@
 **31. LAIA:** Primero, ¿quién lo envía y a qué hora? Segundo, ¿hay una persona real a la que podamos llamar? Tercero, ¿coincide con lo que dice la Junta? Si falta una, queda en el cajón. Dentro de un rato aprenderás por qué el cajón es el mejor amigo de un periodista.
 *첫째, 누가 몇 시에 보냈나. 둘째, 우리가 전화할 수 있는 실존 인물이 있나. 셋째, 선관위의 말과 맞나. 하나라도 없으면 서랍행이에요. 조금 있으면 왜 서랍이 기자의 가장 좋은 친구인지 알게 될 거예요.*
 
-**32. JORDI:** Laia, mira este. Dice que en un colegio de Gràcia se han quedado sin papeletas de una de las candidaturas y que el presidente de mesa se niega a reponerlas. Lleva un número de teléfono y una foto con un sello.
+**32. JORDI:** Laia, mira este. Dice que en un colegio de Gracia se han quedado sin papeletas de una de las candidaturas y que el presidente de mesa se niega a reponerlas. Lleva un número de teléfono y una foto con un sello.
 *라이아, 이것 좀 보세요. 그라시아의 한 투표소에서 한 후보 쪽 투표용지가 떨어졌는데 위원장이 보충을 거부한다고 해요. 전화번호와 직인이 찍힌 사진이 있어요.*
 
-**33. LAIA:** Muéstramela. Hmm. El sello tiene una forma parecida al de la Junta, pero la fecha está en un formato que no usan. Y el teléfono tiene dos dígitos que no corresponden a ningún prefijo de aquí. ¿Has llamado?
+**33. LAIA:** Muéstramela. Mmm. El sello tiene una forma parecida al de la Junta, pero la fecha está en un formato que no usan. Y el teléfono tiene dos dígitos que no corresponden a ningún prefijo de aquí. ¿Has llamado?
 *보여 줘 봐요. 흠. 직인 모양은 선관위 것과 비슷한데 날짜 형식이 그쪽에서 안 쓰는 거예요. 전화번호도 두 자리가 이곳 어느 국번에도 안 맞고요. 전화해 봤어요?*
 
 **34. JORDI:** Todavía no. Pensaba esperar a que me dijeras.
@@ -146,11 +146,11 @@
 **35. LAIA:** Bien pensado, pero hay que llamar. Pregunta al colegio por el número oficial de la Junta, no por el del cartel de la foto. Pregunta con calma. Y, Jordi, no lo digas ni lo escribas hasta que tengas respuesta.
 *좋은 생각이지만 전화는 해야 해요. 사진 속 안내문 번호가 아니라 선관위 공식 번호로 학교에 물어봐요. 차분하게 물어보고요. 그리고 조르디, 답을 받기 전에는 말하지도 쓰지도 말아요.*
 
-**36. JORDI:** Hecho. (al teléfono) Bon dia, soc periodista de La Crónica del Día. ¿Podría decirme si en el colegio hay papeletas de todas las candidaturas? Gràcies.
-*알겠습니다. (전화로) 봉 디아, 저는 라 크로니카 델 디아 기자입니다. 학교에 모든 후보의 투표용지가 있는지 말씀해 주실 수 있을까요? 그라시에스.*
+**36. JORDI:** Hecho. (al teléfono) Buenos días, soy periodista de La Crónica del Día. ¿Podría decirme si en el colegio hay papeletas de todas las candidaturas? Gracias.
+*알겠습니다. (전화로) 안녕하세요, 저는 라 크로니카 델 디아 기자입니다. 학교에 모든 후보의 투표용지가 있는지 말씀해 주실 수 있을까요? 감사합니다.*
 
-**37. PRESIDENTA:** (teléfono) Bon dia. Sí, tenemos de todas, y de sobra. Alguien ya nos llamó hace diez minutos preguntando lo mismo, porque le habían enviado una foto rara. Les hemos dicho que vengan a verlo con sus propios ojos.
-*(전화) 봉 디아. 네, 모든 후보 것이 충분히 있어요. 십 분 전에도 누가 같은 걸 물었어요. 이상한 사진을 받았다고요. 직접 와서 보라고 했습니다.*
+**37. PRESIDENTA:** (teléfono) Buenos días. Sí, tenemos de todas, y de sobra. Alguien ya nos llamó hace diez minutos preguntando lo mismo, porque le habían enviado una foto rara. Les hemos dicho que vengan a verlo con sus propios ojos.
+*(전화) 안녕하세요. 네, 모든 후보 것이 충분히 있어요. 십 분 전에도 누가 같은 걸 물었어요. 이상한 사진을 받았다고요. 직접 와서 보라고 했습니다.*
 
 **38. JORDI:** Muchas gracias. (cuelga) Laia, era falso. Tienen papeletas de sobra y alguien más ya había llamado.
 *정말 감사합니다. (끊는다) 라이아, 허위였어요. 투표용지는 충분하고 이미 다른 사람도 전화했대요.*
@@ -296,7 +296,7 @@
 **80. MARIO:** Tienes razón: no voy a poder contestarla, ni a favor ni en contra. Lo único que te puedo decir es que, esta noche, lo que cuenta es lo que podemos demostrar con papeles.
 *맞아요. 찬성이든 반대든 답할 수 없어요. 오늘 밤 중요한 건 서류로 입증할 수 있는 것뿐이라는 말은 할 수 있어요.*
 
-**81. MARIO:** Gracias, Laia. Eso es lo que más ayuda. Una cosa más: ¿tienes ahí a Jordi? Dile que lo ha hecho muy bien con la llamada al colegio de Gràcia.
+**81. MARIO:** Gracias, Laia. Eso es lo que más ayuda. Una cosa más: ¿tienes ahí a Jordi? Dile que lo ha hecho muy bien con la llamada al colegio de Gracia.
 *고마워요, 라이아. 그게 가장 도움이 됩니다. 하나 더요. 조르디 옆에 있나요? 그라시아 학교에 건 전화는 아주 잘했다고 전해 줘요.*
 
 **82. LAIA:** Aquí está, con cara de haber ganado una lotería que no le ha tocado. Fins ara, Mario. Hablamos cuando cierren.

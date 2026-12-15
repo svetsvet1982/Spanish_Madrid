@@ -28,10 +28,10 @@
 
 > 🕵️ 첩보 기술: **일상 속 접촉 위험 관리** — 가족이 오는 날에는 만나는 장소, 대화 화제, 헤어지는 시간을 미리 정하고 지킨다.
 
-**1. NÚRIA:** Bon dia, señor Ibáñez. ¿Ha dormido bien?
+**1. NÚRIA:** Buenos días, señor Ibáñez. ¿Ha dormido bien?
 *좋은 아침입니다, 이바녜스 씨. 잘 주무셨어요?*
 
-**2. MARIO:** Bon dia, Núria. Más o menos. Hoy viene mi madre de visita.
+**2. MARIO:** Buenos días, Núria. Más o menos. Hoy viene mi madre de visita.
 *좋은 아침, 누리아. 그저 그래요. 오늘 어머니가 오세요.*
 
 **3. NÚRIA:** ¡Qué bien! ¿Viene a pasar el fin de semana?
@@ -52,10 +52,10 @@
 **8. MARIO:** Núria, ¿puede dejar un mensaje en recepción? Si alguien pregunta por mí, no diga adónde voy.
 *누리아, 프런트에 메모를 남겨 줄 수 있어요? 누가 저를 찾으면 어디 가는지 말하지 마세요.*
 
-**9. NÚRIA:** Que pase un buen día con su madre. ¡Adéu!
+**9. NÚRIA:** Que pase un buen día con su madre. ¡Adiós!
 *어머니와 좋은 하루 보내세요. 안녕히 가세요!*
 
-**10. MARIO:** Adéu, Núria. Gràcies.
+**10. MARIO:** Adiós, Núria. Gracias.
 *안녕, 누리아. 고마워요.*
 
 ---
@@ -213,7 +213,7 @@
 
 ## 장면 6 — 바르셀로나, 점심 식당 (토요일 13:30)
 
-**56. CAMARERO:** Bon dia. ¿Mesa para cuatro?
+**56. CAMARERO:** Buenos días. ¿Mesa para cuatro?
 *안녕하세요. 네 분이세요?*
 
 **57. MARIO:** Para tres. Don Anselmo se ha ido con el grupo al autobús.

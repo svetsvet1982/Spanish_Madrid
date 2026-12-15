@@ -66,8 +66,8 @@
 
 ## 장면 2 — 바르셀로나, 산츠 역 카페 (10월 16일 목요일 09:40)
 
-**14. LAIA:** Bon dia. Han llegado puntuales, y eso ya les da puntos a ojos de una periodista que lleva toda la noche sin dormir.
-*본 디아. 정시에 도착하셨네요. 밤을 꼬박 샌 기자 눈에는 그것만으로도 점수를 따신 거예요.*
+**14. LAIA:** Han llegado puntuales, y eso ya les da puntos a ojos de una periodista que lleva toda la noche sin dormir.
+*정시에 도착하셨네요. 밤을 꼬박 샌 기자 눈에는 그것만으로도 점수를 따신 거예요.*
 
 **15. MARIO:** Buenos días, Laia. Este es mi compañero Dani, que se encarga del análisis técnico. No va a hacerle ninguna pregunta personal.
 *안녕하세요, 라이아. 기술 분석을 맡은 제 동료 다니입니다. 개인적인 질문은 하나도 하지 않을 겁니다.*
@@ -249,14 +249,14 @@
 **68. DANI:** No te preocupes, jefe, entras conmigo. Pasa pegado a mí, que parecemos dos turistas.
 *걱정 마세요, 선배, 저랑 같이 들어가요. 바짝 붙어서 지나가요, 관광객 둘처럼 보이게요.*
 
-**69. LAIA:** Cuidado, que el próximo tren llega en dos minutos y a esta hora el andén está lleno de gente. Aquí dicen «pròxima parada» y significa «próxima parada».
-*조심하세요, 다음 열차가 2분 뒤에 오는데 이 시간엔 승강장이 사람으로 꽉 차요. 여기선 "pròxima parada"라고 하는데 "다음 정거장"이라는 뜻이에요.*
+**69. LAIA:** Cuidado, que el próximo tren llega en dos minutos y a esta hora el andén está lleno de gente. Aquí el aviso de «próxima parada» suena con mucho acento, pero se entiende perfectamente.
+*조심하세요, 다음 열차가 2분 뒤에 오는데 이 시간엔 승강장이 사람으로 꽉 차요. 여기선 "próxima parada(다음 정거장)" 안내 방송이 억양이 강하게 들리지만 충분히 알아들을 수 있어요.*
 
 **70. DANI:** Qué maravilla, ya entra el tren. Mira, hay dos asientos justo ahí, junto a la puerta.
 *좋네요, 열차가 들어와요. 보세요, 바로 저기 문 옆에 자리 둘이 있어요.*
 
-**71. MARIO:** Lo entiendo casi todo. Y la voz que dice «gràcies» al final es muy simpática.
-*거의 다 알아듣겠어요. 끝에 "gràcies"라고 하는 목소리가 아주 정겹네요.*
+**71. MARIO:** Lo entiendo casi todo. Y la voz que da las gracias al final es muy simpática.
+*거의 다 알아듣겠어요. 끝에 고맙다고 인사하는 목소리가 아주 정겹네요.*
 
 **72. LAIA:** Es la costumbre. Nos dan las gracias hasta cuando nos empujan.
 *그게 습관이에요. 우리를 밀 때도 고맙다고 하죠.*
@@ -280,8 +280,8 @@
 
 ## 장면 7 — 바르셀로나, 그라시아의 타파스 바 (10월 16일 목요일 20:30)
 
-**78. CAMARERO:** Bona nit, ¿qué os pongo? Está todo ★de bote en bote, pero a vosotros os busco una mesa en la esquina.
-*본 나이트, 뭘 드릴까요? 전부 꽉 찼지만 여러분께는 구석 자리를 찾아 드릴게요.*
+**78. CAMARERO:** Buenas noches, ¿qué os pongo? Está todo ★de bote en bote, pero a vosotros os busco una mesa en la esquina.
+*안녕하세요, 뭘 드릴까요? 전부 꽉 찼지만 여러분께는 구석 자리를 찾아 드릴게요.*
 
 **79. LAIA:** Muchas gracias, Pere. Te presento a unos amigos de Madrid. Queremos algo para compartir.
 *고마워요, 페레. 마드리드에서 온 친구들이에요. 나눠 먹을 걸로 주세요.*
@@ -445,7 +445,7 @@
 **128. MARIO:** Dímelo ya, que no soporto el suspense con el estómago vacío.
 *빨리 말해 봐, 빈속에 긴장을 못 견디겠어.*
 
-**129. DANI:** Cenit Comunicación, S.L. Una agencia de publicidad con sede en Barcelona, en el Eixample, a veinte minutos de aquí.
+**129. DANI:** Cenit Comunicación, S.L. Una agencia de publicidad con sede en Barcelona, en el Ensanche, a veinte minutos de aquí.
 *세니트 코무니카시온 유한회사. 에이샴플레에 본사가 있는 바르셀로나 광고대행사예요, 여기서 이십 분 거리죠.*
 
 **130. MARIO:** Una agencia de publicidad. Es decir, quien vende anuncios es quien envía amenazas a la periodista que investiga los anuncios.

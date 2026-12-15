@@ -27,7 +27,7 @@
 **1. ORIOL:** Casi no he dormido. Cada vez que cerraba los ojos veía una lista con precios.
 *거의 못 잤어요. 눈만 감으면 가격이 붙은 목록이 보였습니다.*
 
-**2. MARIO:** Bon dia, Oriol. Siéntese y tome un café. Hablaremos bajo.
+**2. MARIO:** Buenos días, Oriol. Siéntese y tome un café. Hablaremos bajo.
 *좋은 아침입니다, 오리올. 앉아서 커피 드세요. 작게 말합시다.*
 
 **3. ORIOL:** Vale. He preguntado, con mucho cuidado, a un conocido de la aduana.
@@ -97,8 +97,8 @@
 **23. MARIO:** Nueve. Perfecto. ¿La línea para ir a Poble Sec?
 *아홉 번이네요. 좋아요. 포블레섹으로 가는 노선은요?*
 
-**24. EMPLEADA:** La L3, la verde. Dirección Zona Universitària. Son tres paradas.
-*초록색 3호선입니다. 사몬 대학 방면이에요. 세 정거장이에요.*
+**24. EMPLEADA:** La L3, la verde. Dirección Zona Universitaria. Son tres paradas.
+*초록색 3호선입니다. 우니베르시타리아 지구 방면이에요. 세 정거장이에요.*
 
 **25. MARIO:** ¿Hay que hacer transbordo?
 *환승해야 합니까?*
@@ -106,14 +106,14 @@
 **26. EMPLEADA:** No, directo. Pero con cuidado, que en hora punta hay carteristas.
 *아니요, 직행입니다. 하지만 출퇴근 시간엔 소매치기가 있으니 조심하세요.*
 
-**27. MARIO:** Lo tendré en cuenta. Adéu.
-*명심하겠습니다. 아데우.*
+**27. MARIO:** Lo tendré en cuenta. Adiós.
+*명심하겠습니다. 안녕히 가세요.*
 
-**28. EMPLEADA:** Adéu, bon dia. Ya veo que aprende rápido.
-*안녕히 가세요. 빨리 배우시네요.*
+**28. EMPLEADA:** Hasta luego. Ya veo que es usted un hombre precavido.
+*안녕히 가세요. 신중한 분이시네요.*
 
-**29. MARIO:** Poco a poco. Gràcies.
-*조금씩요. 그라시에스.*
+**29. MARIO:** Poco a poco. Gracias.
+*조금씩요. 고맙습니다.*
 
 ---
 
@@ -128,7 +128,7 @@
 **32. DANI:** Joder. ¿Y tú qué piensas hacer?
 *젠장. 그래서 뭘 할 생각이에요?*
 
-**33. MARIO:** Voy a ★hacerme pasar por un comprador. Un broker de Valencia con prisa.
+**33. MARIO:** Voy a ★hacerme pasar por un comprador. Un intermediario de Valencia con prisa.
 *구매자 행세를 할 거야. 급한 발렌시아의 브로커로.*
 
 **34. DANI:** Pues necesitas una historia sólida: tienes que saber cómo te llamas, para qué empresa trabajas, qué carga buscas y por qué tienes tanta prisa.
@@ -170,7 +170,7 @@
 
 ## 장면 4 — 바르셀로나, 포블레섹의 바 칸 파우 (목요일 13:00)
 
-**45. CAMARERO:** Bon dia. ¿Qué le sirvo?
+**45. CAMARERO:** Buenos días. ¿Qué le sirvo?
 *안녕하세요. 뭘 드릴까요?*
 
 **46. MARIO:** Un vermut con hielo y unas aceitunas, por favor.
@@ -215,14 +215,14 @@
 **59. MARIO:** Pregunte a mi madre. Ella los hace mejor.
 *제 어머니께 물어보세요. 어머니가 더 잘 하십니다.*
 
-**60. QUIM:** Ja, ja. Es la primera vez que un broker me hace reír. Siga.
+**60. QUIM:** Ja, ja. Es la primera vez que un intermediario me hace reír. Siga.
 *하하. 브로커가 저를 웃긴 건 처음이에요. 계속하세요.*
 
 **61. QUIM:** Mire, yo no vendo nada. Yo solo conozco a gente que conoce a gente.
 *저는 아무것도 안 팔아요. 그냥 아는 사람을 아는 사람들을 알 뿐이죠.*
 
-**62. MARIO:** He oído que alguien en Barcelona puede arreglar una exención para la terminal Sud.
-*바르셀로나에 Terminal Sud 면제를 해결해 줄 사람이 있다고 들었습니다.*
+**62. MARIO:** He oído que alguien en Barcelona puede arreglar una exención para la terminal Sur.
+*바르셀로나에 Terminal Sur 면제를 해결해 줄 사람이 있다고 들었습니다.*
 
 **63. QUIM:** ¿Dónde lo ha oído?
 *어디서 들으셨죠?*
@@ -261,8 +261,8 @@
 
 ## 장면 5 — 바르셀로나, 호텔 로비 (목요일 20:00)
 
-**74. NURIA:** Bona tarda, señor Ibáñez. ¿Qué tal el día?
-*안녕하세요(카탈루냐어 오후 인사), 이바녜스 님. 하루 어땠어요?*
+**74. NURIA:** Buenas tardes, señor Ibáñez. ¿Qué tal el día?
+*안녕하세요, 이바녜스 님. 하루 어땠어요?*
 
 **75. MARIO:** Largo y con aceitunas. ¿Hay mensajes?
 *길고 올리브가 있었죠. 메시지 있나요?*

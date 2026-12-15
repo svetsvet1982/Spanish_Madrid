@@ -148,8 +148,8 @@
 **37. KASIA:** ¡Bienvenidos a Varsovia! Yo soy Kasia Nowak. Perdonad mi español, que es un poco... ¿cómo se dice? ¿Oxidado? Sí, oxidado, como puente viejo.
 *바르샤바에 오신 걸 환영합니다! 저는 카시아 노박입니다. 제 스페인어는 좀... 뭐라고 하죠? 녹슬었다? 네, 녹슬었어요, 낡은 다리처럼요.*
 
-**38. MARIO:** Tu español es mucho mejor que nuestro polaco, que de momento se reduce a «dzień dobry». Yo soy Martín, y este es mi compañero Daniel.
-*당신 스페인어는 우리 폴란드어보다 훨씬 낫습니다, 우린 지금 "진도브리" 한마디가 전부거든요. 저는 마르틴이고, 이쪽은 동료 다니엘입니다.*
+**38. MARIO:** Tu español es mucho mejor que nuestro polaco, que de momento se reduce a dar los buenos días. Yo soy Martín, y este es mi compañero Daniel.
+*당신 스페인어는 우리 폴란드어보다 훨씬 낫습니다, 우린 지금 아침 인사 정도가 전부거든요. 저는 마르틴이고, 이쪽은 동료 다니엘입니다.*
 
 **39. KASIA:** Mucho gusto. Sentaos, por favor. Tenéis cara de cansados. ¿Queréis té o café? El café aquí es fuerte, pero el té es... ¿cómo se dice? ¿Tolerable?
 *반갑습니다. 앉으세요. 피곤해 보이시네요. 차 드실래요, 커피 드실래요? 여기 커피는 진하고, 차는... 뭐라고 하죠? 참을 만한?*
@@ -240,8 +240,8 @@
 **65. DANI:** ¿Y si nos llama alguien de Madrid con urgencia mientras estamos dentro? A mi jefe no le gusta esperar.
 *안에 있는 동안 마드리드에서 급한 전화가 오면요? 제 상관은 기다리는 걸 싫어하는데.*
 
-**66. KASIA:** Entonces llamará a este teléfono fijo, y la recepcionista os avisará. Pero os advierto que ella solo habla polaco, así que tendréis que aprender «telefon do pana».
-*그럼 이 유선 전화로 걸 거고 접수 직원이 알려 줄 거예요. 하지만 그분은 폴란드어만 해서 "텔레폰 도 파나"를 배우셔야 해요.*
+**66. KASIA:** Entonces llamará a este teléfono fijo, y la recepcionista os avisará. Pero os advierto que ella solo habla polaco, así que le dejaré anotados vuestros nombres para que sepa a quién tiene que pasar la llamada.
+*그럼 이 유선 전화로 걸 거고 접수 직원이 알려 줄 거예요. 하지만 그분은 폴란드어만 해서, 누구에게 전화를 넘겨야 하는지 알도록 두 분 이름을 적어 두겠어요.*
 
 **67. MARIO:** Lo apuntaré. Y para las conversaciones sensibles, ¿tenéis una sala donde se hable ★entre cuatro paredes?
 *적어 두죠. 민감한 대화를 위한, 문을 닫고 얘기할 방은 있나요?*
@@ -268,8 +268,8 @@
 
 ## 장면 7 — 바르샤바 시내의 우유 바 (화요일 18:00)
 
-**74. CAMARERA:** Dobry wieczór. Buenas noches. ¿Qué os pongo, chicos?
-*도브리 비에추르. 안녕하세요. 뭘 드릴까요, 여러분?*
+**74. CAMARERA:** Muy buenas noches. ¿Qué os pongo, chicos?
+*안녕하세요. 뭘 드릴까요, 여러분?*
 
 **75. KASIA:** Aquí se come como la abuela cocinaba: barato y bien. Yo recomiendo los pierogi y la sopa de remolacha, que es la sopa del día.
 *여기선 할머니가 해 주시던 식으로 싸고 맛있게 먹어요. 저는 피에로기와 비트 수프를 추천해요, 오늘의 수프예요.*
@@ -310,8 +310,8 @@
 **87. MARIO:** Yo invito esta vez. Quédese con el cambio, y gracias por la sopa.
 *이번엔 제가 낼게요. 거스름돈은 가지세요, 수프 고마웠어요.*
 
-**88. CAMARERA:** Dziękuję. Gracias a vosotros, y volved cuando queráis.
-*젠쿠예. 감사합니다, 언제든 또 오세요.*
+**88. CAMARERA:** Gracias a vosotros, y volved cuando queráis.
+*감사합니다, 언제든 또 오세요.*
 
 ---
 

@@ -27,7 +27,7 @@
 **1. MARIO:** (teléfono) Buenos días, Dani. Voy por una carretera de curvas, con un coche de alquiler que huele a ambientador de pino y con la cabeza ocupada por una sola idea: hoy no vengo a buscar a un culpable, vengo a comparar papeles de una parroquia pequeña con los papeles de una casa de subastas.
 *(전화) 좋은 아침, 다니. 구불구불한 도로를 달리는 중이야. 소나무 방향제 냄새가 나는 렌터카 안이고, 머릿속엔 한 가지 생각뿐이야. 오늘은 범인을 찾으러 가는 게 아니라 작은 본당의 서류와 경매회사의 서류를 비교하러 가는 거라고.*
 
-**2. DANI:** (teléfono) Buenos días, jefe. Entonces te hago la lista de lo que tienes que poner uno al lado del otro. Primero, el inventario de la parroquia. Segundo, la denuncia que hay en la base de datos. Tercero, la ficha del catálogo de Casa Giralda. Y cuarto, el dossier de procedencia que te enseñó Amadeo. Si en los cuatro aparecen el mismo peso, el mismo número y la misma descripción, tenemos un problema muy bonito.
+**2. DANI:** (teléfono) Buenos días, jefe. Entonces te hago la lista de lo que tienes que poner uno al lado del otro. Primero, el inventario de la parroquia. Segundo, la denuncia que hay en la base de datos. Tercero, la ficha del catálogo de Casa Giralda. Y cuarto, el dosier de procedencia que te enseñó Amadeo. Si en los cuatro aparecen el mismo peso, el mismo número y la misma descripción, tenemos un problema muy bonito.
 *(전화) 좋은 아침이에요. 그럼 나란히 놓고 봐야 할 목록을 말씀드릴게요. 첫째, 본당의 물품 목록. 둘째, 데이터베이스에 있는 신고서. 셋째, 카사 히랄다 카탈로그의 항목 설명. 넷째, 아마데오가 보여 준 출처 서류 묶음이에요. 넷 모두에서 무게, 번호, 설명이 같다면 아주 예쁜 문제가 생기는 거죠.*
 
 **3. MARIO:** Un problema muy bonito, sí. Y lo peor es que lo bonito suele ser lo más difícil de explicar a un juez. Dime una cosa: ¿por qué insisten tanto Ramón y tú en que haga la lectura despacio, con un lápiz en la mano?
@@ -154,8 +154,8 @@
 **40. ASUNCIÓN:** Es que don Gumersindo pesaba todo en la báscula de la farmacia. Decía que a Dios hay que rezarle sin trampas, y que las cosas de Dios hay que pesarlas sin trampas también.
 *구메르신도 신부님은 모든 걸 약국 저울로 다셨어요. 하느님께는 속임수 없이 기도해야 하고, 하느님의 물건도 속임수 없이 달아야 한다고 하셨죠.*
 
-**41. ASUNCIÓN:** Ja, ja. Ya se le pega el pueblo, caballero. Fotografíe, fotografíe, pero sin flash, que al papel viejo no le gusta. Y mire la nota del margen: está con otra tinta y otra letra, y no sé decirle por qué.
-*하하. 벌써 마을 말이 옮으셨네요, 선생님. 찍으세요, 찍으세요. 다만 플래시는 끄세요. 오래된 종이는 싫어하니까요. 그리고 여백의 메모를 보세요. 다른 잉크에 다른 글씨인데 왜 그런지는 모르겠어요.*
+**41. ASUNCIÓN:** Ja, ja. Ya se le pega el pueblo, caballero. Fotografíe, fotografíe, pero sin luz artificial, que al papel viejo no le gusta. Y mire la nota del margen: está con otra tinta y otra letra, y no sé decirle por qué.
+*하하. 벌써 마을 말이 옮으셨네요, 선생님. 찍으세요, 찍으세요. 다만 조명은 쓰지 마세요. 오래된 종이는 싫어하니까요. 그리고 여백의 메모를 보세요. 다른 잉크에 다른 글씨인데 왜 그런지는 모르겠어요.*
 
 **42. MARIO:** Es verdad. Lo escribió otra persona, con una tinta más negra y un trazo más apretado: «Sustraída. Denuncia presentada el...» y el resto está tapado por una mancha que parece de raspado, como si alguien hubiera pasado una cuchilla por encima.
 *맞네요. 다른 사람이 더 검은 잉크와 더 촘촘한 필체로 썼어요. "도난됨. 신고 접수일..." 그리고 나머지는 칼로 긁어낸 듯한 얼룩으로 덮여 있습니다.*
@@ -280,7 +280,7 @@
 **78. IGNACIO:** Pues ahí lo tiene. Ocho de noviembre del noventa y cuatro, de puño y letra del tesorero, don Evaristo Pinto. Yo no me acordaba de ese gasto. Gracias a Dios que en el pueblo nadie tira un papel sin motivo.
 *바로 그거네요. 1994년 11월 8일, 회계 담당 에바리스토 핀토 씨의 직필입니다. 저는 그 비용이 기억나지 않았어요. 마을에서 이유 없이 종이를 버리는 사람이 없는 게 다행이에요.*
 
-**79. MARIO:** Entonces la parroquia pagó los gastos de la denuncia el ocho de noviembre. Si la denuncia es del ocho o de unos días antes, el dossier de la casa de subastas tiene un problema: dice que la custodia se vendió, con papeles de notario, el doce de noviembre de mil novecientos noventa y cuatro.
+**79. MARIO:** Entonces la parroquia pagó los gastos de la denuncia el ocho de noviembre. Si la denuncia es del ocho o de unos días antes, el dosier de la casa de subastas tiene un problema: dice que la custodia se vendió, con papeles de notario, el doce de noviembre de mil novecientos noventa y cuatro.
 *그럼 본당이 11월 8일에 신고 비용을 냈군요. 신고가 8일이거나 그 며칠 전이라면 경매회사 서류에 문제가 있습니다. 성광이 1994년 11월 12일 공증 서류로 판매됐다고 하니까요.*
 
 **80. IGNACIO:** Quiere decir que cuatro días después de la denuncia alguien vendió, delante de un notario, una pieza que ya estaba denunciada como robada. Yo no soy hombre de leyes, pero esa cuenta me sale muy mal.

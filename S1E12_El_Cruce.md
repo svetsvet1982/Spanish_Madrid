@@ -345,7 +345,7 @@
 
 ## 장면 8 — 마드리드, 다니의 집 (목요일 20:40)
 
-**99. DANI:** Ya tengo el portátil sin red, sin wifi y sin bluetooth. Lo uso solo para esto. Hasta mi gato tiene más conexión que él.
+**99. DANI:** Ya tengo el portátil sin red, sin wifi y sin conexión inalámbrica. Lo uso solo para esto. Hasta mi gato tiene más conexión que él.
 *네트워크도 와이파이도 블루투스도 없는 노트북이에요. 이럴 때만 써요. 우리 고양이가 이 녀석보다 연결이 더 많아요.*
 
 **100. MARIO:** Pon la tarjeta. Despacio, que no se estropee.

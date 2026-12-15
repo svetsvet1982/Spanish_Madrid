@@ -71,20 +71,20 @@
 
 ## 장면 2 — 산티아고 데 콤포스텔라, 구시가지 호텔 (같은 날 13:20)
 
-**15. RECEPCIONISTA:** Bos días... perdón, buenas tardes. Bienvenido a Santiago. ¿Tiene reserva?
+**15. RECEPCIONISTA:** Buenos días... perdón, buenas tardes. Bienvenido a Santiago. ¿Tiene reserva?
 *안녕하세요... 아니, 안녕하세요, 오후 인사네요. 산티아고에 오신 걸 환영합니다. 예약하셨나요?*
 
 **16. MARIO:** Buenas tardes. Sí, a nombre de Salvatierra, con una noche confirmada y una opción para una segunda.
 *안녕하세요. 네, 살바티에라 이름으로 하룻밤 확정에 하루 더 연장 옵션이 있습니다.*
 
-**17. RECEPCIONISTA:** Aquí lo tengo. Habitación 214, con vistas a la plaza, aunque hoy las vistas son bastante grises. Está cayendo el ★orballo desde primera hora.
-*여기 있네요. 광장이 보이는 214호인데 오늘은 풍경이 꽤 회색입니다. 아침부터 오르바요가 내리고 있어요.*
+**17. RECEPCIONISTA:** Aquí lo tengo. Habitación 214, con vistas a la plaza, aunque hoy las vistas son bastante grises. Está cayendo el ★calabobos desde primera hora.
+*여기 있네요. 광장이 보이는 214호인데 오늘은 풍경이 꽤 회색입니다. 아침부터 칼라보보스가 내리고 있어요.*
 
 **18. MARIO:** ¿El qué, perdone? No conozco esa palabra.
 *뭐라고요? 그 단어는 모르겠네요.*
 
-**19. RECEPCIONISTA:** El orballo es esa lluvia finita que casi no se oye y que te moja sin que te des cuenta. En Galicia tenemos treinta palabras para la lluvia y todas significan «saca el paraguas».
-*오르바요는 소리도 거의 없이 가늘게 내려서 모르는 사이에 옷을 적시는 비예요. 갈리시아에는 비를 뜻하는 말이 서른 개쯤 되는데 전부 "우산 꺼내세요"라는 뜻이죠.*
+**19. RECEPCIONISTA:** El calabobos es esa lluvia finita que casi no se oye y que te moja sin que te des cuenta. En Galicia tenemos treinta palabras para la lluvia y todas significan «saca el paraguas».
+*칼라보보스는 소리도 거의 없이 가늘게 내려서 모르는 사이에 옷을 적시는 비예요. 갈리시아에는 비를 뜻하는 말이 서른 개쯤 되는데 전부 "우산 꺼내세요"라는 뜻이죠.*
 
 **20. MARIO:** Pues me han avisado de eso en Madrid. Menos mal que tengo paraguas. ¿El desayuno está incluido?
 *마드리드에서도 그 얘기를 들었어요. 우산이 있어서 다행이네요. 조식은 포함인가요?*
@@ -101,8 +101,8 @@
 **24. MARIO:** Entonces ya tengo morriña de un sitio que no es el mío. Gracias por la lección, me quedo con la habitación 214. ¿La llave es de tarjeta?
 *그럼 제 고향도 아닌 곳이 벌써 그립네요. 수업 고맙습니다, 214호로 할게요. 열쇠는 카드인가요?*
 
-**25. RECEPCIONISTA:** De tarjeta, sí. Segunda planta, a la derecha. Y si busca un sitio donde comer pulpo de verdad, en la rúa do Franco hay varios, pero pregunte siempre por el de la señora Dora.
-*네, 카드예요. 2층에서 오른쪽입니다. 진짜 문어를 드시고 싶으면 프랑코 거리에 몇 곳 있는데, 꼭 도라 아주머니 집을 물어보세요.*
+**25. RECEPCIONISTA:** De tarjeta, sí. Segunda planta, a la derecha. Y si busca un sitio donde comer pulpo de verdad, en la calle del Franco hay varios, pero pregunte siempre por el de la señora Dora.
+*네, 카드예요. 2층에서 오른쪽입니다. 진짜 문어를 드시고 싶으면 프랑코 거리(칼레 델 프랑코)에 몇 곳 있는데, 꼭 도라 아주머니 집을 물어보세요.*
 
 **26. MARIO:** Gracias. ¿Hasta qué hora sirven la cena en el hotel, por si hoy me quedo trabajando hasta tarde?
 *고맙습니다. 오늘 늦게까지 일하게 되면 호텔 저녁 식사는 몇 시까지인가요?*
@@ -255,8 +255,8 @@
 **70. PULPEIRA:** ¡Pasen, pasen, que hoy el pulpo está en su punto! ¿Mesa para dos, don Marcelo? Qué honor, hacía semanas que no se dejaba ver.
 *들어오세요, 어서요. 오늘 문어가 딱 알맞게 익었어요! 두 분이시죠, 마르세로 선생님? 영광이에요, 몇 주나 안 오셨잖아요.*
 
-**71. MARCELO:** Dora, hoy traigo a un invitado de Madrid que dice que sabe de arte pero que no ha probado el verdadero ★pulpo á feira. Eso hay que arreglarlo antes de que se vaya.
-*도라, 오늘은 마드리드에서 온 손님을 모셨어요. 미술을 안다는데 진짜 장터식 문어(풀포 아 페이라)는 못 먹어 봤대요. 떠나기 전에 고쳐 놔야죠.*
+**71. MARCELO:** Dora, hoy traigo a un invitado de Madrid que dice que sabe de arte pero que no ha probado el verdadero ★pulpo a la gallega. Eso hay que arreglarlo antes de que se vaya.
+*도라, 오늘은 마드리드에서 온 손님을 모셨어요. 미술을 안다는데 진짜 갈리시아식 문어는 못 먹어 봤대요. 떠나기 전에 고쳐 놔야죠.*
 
 **72. PULPEIRA:** Pues no se hable más. Una ración grande de pulpo con su pimentón y su aceite, unos pimientos de Padrón, algo de pan de Cea y una jarra de ribeiro. ¿Les parece?
 *그럼 더 말할 것 없죠. 파프리카 가루와 올리브유를 얹은 큰 접시 문어, 파드론 고추, 세아 빵 조금, 그리고 리베이로 한 주전자. 어떠세요?*
@@ -487,13 +487,13 @@
 | 2 | apostilla | 아포스티유(해외 제출용 문서 인증 도장) | 3 |
 | 3 | sociedad pantalla | 껍데기 회사, 서류상 회사 | 9 |
 | 4 | testaferro | 명의 대여자, 바지 사장 | 10 |
-| 5 | orballo | (갈리시아) 가늘게 내리는 이슬비 | 17 |
+| 5 | calabobos | 가늘게 내리는 이슬비 | 17 |
 | 6 | morriña | (갈리시아) 고향에 대한 그리움 | 21 |
 | 7 | interés legítimo | (법적) 정당한 이해관계 | 39 |
 | 8 | escritura matriz | (공증) 원본 증서 | 45 |
 | 9 | poder notarial | 공증 위임장 | 47 |
 | 10 | comparecientes | (공증) 출석자, 서명하러 나온 사람들 | 55 |
-| 11 | pulpo á feira | (갈리시아) 장터식 문어 요리 | 71 |
+| 11 | pulpo a la gallega | 갈리시아식 문어 요리 | 71 |
 | 12 | no da puntada sin hilo | 아무 계산 없이는 행동하지 않는다 | 81 |
 | 13 | valor declarado | 신고 가액 | 95 |
 | 14 | a plena satisfacción de las partes | 당사자들의 완전한 만족 하에(계약 문구) | 96 |

@@ -71,7 +71,7 @@
 
 ## 장면 2 — 호텔 로비, 전화 (화요일 09:40)
 
-**15. IDRISSI:** (teléfono) Buenos días, monsieur Ibáñez. Samira me ha dicho que ayer trabajaron hasta tarde. Espero que hayan dormido, aunque conozco a los colegas de la investigación y sé que no.
+**15. IDRISSI:** (teléfono) Buenos días, señor Ibáñez. Samira me ha dicho que ayer trabajaron hasta tarde. Espero que hayan dormido, aunque conozco a los colegas de la investigación y sé que no.
 *(전화) 좋은 아침입니다, 이바녜스 씨. 사마라가 어제 늦게까지 일하셨다고 하더군요. 주무셨길 바랍니다만, 수사 동료들을 아니까 아니라는 걸 압니다.*
 
 **16. MARIO:** Buenos días, señor Idrissi. Dormimos poco, pero con provecho. Le llamo, o más bien usted me llama, por la petición de ayer: una cara que aparece en dos pasaportes distintos.
@@ -83,25 +83,25 @@
 **18. MARIO:** Eso nos serviría muchísimo. Estamos intentando dibujar el trayecto entre aquí y Dakar, y nos faltan las salidas de los barcos.
 *큰 도움이 되겠습니다. 이곳과 다카르 사이의 경로를 그리려는 중인데 선박 출항 정보가 없습니다.*
 
-**19. IDRISSI:** Son públicos, repito, no hay nada reservado en ellos. Samira le indicará a qué agencia del puerto debe acudir. Allí pregunte por monsieur Farid, de parte de mi oficina, y no tendrá que explicar nada más.
+**19. IDRISSI:** Son públicos, repito, no hay nada reservado en ellos. Samira le indicará a qué agencia del puerto debe acudir. Allí pregunte por el señor Farid, de parte de mi oficina, y no tendrá que explicar nada más.
 *공개 자료이고 비밀인 것은 전혀 없습니다. 사마라가 항구의 어느 대행사로 가야 하는지 알려 드릴 겁니다. 거기서 파리드 씨를 찾아 제 사무소 이름을 대시면 더 설명하실 필요가 없습니다.*
 
 **20. MARIO:** Se lo agradezco. Y sobre la hoja que usted no puede entregarnos, no insisto. Me basta con saber que no es una puerta cerrada para siempre.
 *감사합니다. 건네주실 수 없다고 한 그 한 장에 대해서는 더 조르지 않겠습니다. 영영 닫힌 문은 아니라는 것만 알면 충분합니다.*
 
-**21. IDRISSI:** Digamos que es una puerta que se abre con una llave que todavía no tengo. En cuanto la tenga, usted será el primero en saberlo. Pas de promesses, pero de la franchise.
+**21. IDRISSI:** Digamos que es una puerta que se abre con una llave que todavía no tengo. En cuanto la tenga, usted será el primero en saberlo. Sin promesas, pero con franqueza.
 *아직 제게 없는 열쇠로 열리는 문이라고 해 두지요. 열쇠가 생기면 가장 먼저 알려 드리겠습니다. 약속은 못 하지만 솔직함은 드립니다.*
 
-**22. MARIO:** ¿"Pas de promesses"? Perdone, mi francés se detuvo en el colegio.
-*"Pas de promesses"요? 죄송하지만 제 프랑스어는 학교에서 멈췄습니다.*
+**22. MARIO:** ¿Sin promesas? Perdone, ¿es una forma de decir que no hay esperanza o es una forma de decir que hay prudencia?
+*"약속은 없다"고요? 죄송하지만 희망이 없다는 뜻입니까, 신중하다는 뜻입니까?*
 
-**23. IDRISSI:** "Sin promesas, pero con franqueza". Es un hábito de oficina: aquí prometemos poco para no decepcionar a nadie y hablamos claro para no perder el respeto.
-*"약속은 없지만 솔직하게"라는 뜻입니다. 사무실 습관이지요. 아무도 실망시키지 않으려고 적게 약속하고, 존중을 잃지 않으려고 분명하게 말합니다.*
+**23. IDRISSI:** Prudencia. Es un hábito de oficina: aquí prometemos poco para no decepcionar a nadie y hablamos claro para no perder el respeto.
+*신중함입니다. 사무실 습관이지요. 아무도 실망시키지 않으려고 적게 약속하고, 존중을 잃지 않으려고 분명하게 말합니다.*
 
 **24. MARIO:** Una buena costumbre, de las que en mi país escasean. Una última pregunta, si me permite: ¿hay en Casablanca algún lugar donde comprar papel de buena calidad para los mapas?
 *우리나라에는 드문 좋은 습관이군요. 마지막으로 하나 여쭙겠습니다. 카사블랑카에 지도용 좋은 종이를 살 만한 곳이 있습니까?*
 
-**25. IDRISSI:** Para eso no necesita mi oficina. Pregunte a Samira por el mercado de la calle de los libreros. Allí hay un señor, Hamid, que vende mapas de todo el mundo y regatea con cariño. Bonne journée, monsieur.
+**25. IDRISSI:** Para eso no necesita mi oficina. Pregunte a Samira por el mercado de la calle de los libreros. Allí hay un señor, Hamid, que vende mapas de todo el mundo y regatea con cariño. Que tenga un buen día, señor.
 *그건 제 사무소가 필요 없는 일입니다. 사마라에게 서점 거리 시장을 물어보세요. 거기에 하미드라는 분이 전 세계 지도를 팔고 다정하게 흥정하십니다. 좋은 하루 보내세요.*
 
 
@@ -109,7 +109,7 @@
 
 ## 장면 3 — 카사블랑카, 시장의 문구·지도 가게 (화요일 11:00)
 
-**26. HAMID:** Bonjour, bonjour, señores. Pasen, pasen. Hoy tengo mapas, libretas, lápices, y también naranjas, porque mi primo me las trae de su huerta y no sé decirle que no.
+**26. HAMID:** Buenos días, buenos días, señores. Pasen, pasen. Hoy tengo mapas, libretas, lápices, y también naranjas, porque mi primo me las trae de su huerta y no sé decirle que no.
 *안녕하세요, 안녕하세요, 신사분들. 들어오세요, 들어오세요. 오늘은 지도, 공책, 연필이 있고 오렌지도 있어요. 사촌이 자기 밭에서 가져오는데 거절을 못 해서요.*
 
 **27. DANI:** Buenos días. Buscamos un mapa grande de la costa atlántica, con los puertos señalados, y un rollo de papel transparente. ¿Tiene algo así?
@@ -139,17 +139,17 @@
 **35. DANI:** A lo mejor porque a ellos sí les sirve para trabajar. Gracias por las naranjas, están buenísimas. ¿Quiere que le pague en efectivo?
 *아마 그분들에게는 정말 일에 쓸모가 있어서겠죠. 오렌지 고마워요, 정말 맛있네요. 현금으로 드릴까요?*
 
-**36. HAMID:** Como quieran. Pero en efectivo me hace usted feliz y a mi mujer también. Merci, shukran, gracias: tres idiomas para decir lo mismo.
-*편하신 대로요. 현금이면 선생님이 저를 행복하게 하고 제 아내도 행복해져요. 메르시, 슈크란, 그라시아스. 같은 말을 세 언어로 하죠.*
+**36. HAMID:** Como quieran. Pero en efectivo me hace usted feliz y a mi mujer también. Gracias, y gracias otra vez, y dos veces más si me da billetes pequeños.
+*편하신 대로요. 현금이면 선생님이 저를 행복하게 하고 제 아내도 행복해져요. 감사합니다, 또 감사합니다, 잔돈으로 주시면 두 번 더요.*
 
-**37. MARIO:** Shukran es «gracias» en árabe, ¿verdad? Lo apunto, porque a partir de mañana lo voy a oír mucho.
-*슈크란이 아랍어로 "감사합니다"죠? 적어 둬야겠네요. 내일부터 많이 듣게 될 테니까요.*
+**37. MARIO:** Entonces le doy billetes pequeños. Y ya que estamos, ¿cómo se pide un buen precio por aquí? Lo apunto, porque a partir de mañana voy a tener que regatear mucho.
+*그럼 잔돈으로 드리죠. 겸사겸사 여기서는 좋은 가격을 어떻게 청합니까? 적어 둘게요. 내일부터 흥정할 일이 많을 테니까요.*
 
-**38. HAMID:** Eso es. Y para decir «de nada», afwan. Pronuncie con la garganta, como si se le hubiera atragantado un hueso de aceituna.
-*맞아요. "천만에요"는 아프완이에요. 올리브 씨가 목에 걸린 것처럼 목구멍으로 발음하세요.*
+**38. HAMID:** Con una sonrisa y una frase fija: «Hágame un buen precio, que somos amigos». Dígala con la mano en el pecho y con cara de hueso de aceituna atragantado.
+*미소와 정해진 문장으로요. "좋은 가격 해 주세요, 우리는 친구잖아요." 손을 가슴에 얹고 올리브 씨가 목에 걸린 얼굴로 말하세요.*
 
-**39. DANI:** Afwan. ¡Me ha salido a la primera, creo!
-*아프완. 한 번에 나온 것 같아요!*
+**39. DANI:** «Hágame un buen precio, que somos amigos». ¡Me ha salido a la primera, creo!
+*"좋은 가격 해 주세요, 우리는 친구잖아요." 한 번에 나온 것 같아요!*
 
 **40. HAMID:** Casi. Con tres o cuatro años de práctica, le quedará perfecto. ¡Que Dios los acompañe, señores, y que su mapa no se pierda!
 *거의요. 삼사 년 연습하면 완벽해질 겁니다. 신께서 함께하시길, 신사분들. 지도를 잃어버리지 마시길!*
@@ -244,7 +244,7 @@
 **66. MARIO:** Eso nos viene muy bien. Un muelle antiguo suele tener un registro de papel que no se ha pasado a ordenador. ¿Sabe usted si hay alguna oficina de archivo en el puerto de Dakar?
 *아주 도움이 됩니다. 오래된 부두는 컴퓨터로 옮기지 않은 종이 대장이 있기 마련이니까요. 다카르 항에 기록 보관 사무소가 있는지 아십니까?*
 
-**67. FARID:** La hay. Se llama oficina de archivo del puerto, y la responsable es madame Awa Ndiaye, una mujer muy rigurosa. Les escribo una nota de presentación para que no empiecen de cero.
+**67. FARID:** La hay. Se llama oficina de archivo del puerto, y la responsable es la señora Awa Ndiaye, una mujer muy rigurosa. Les escribo una nota de presentación para que no empiecen de cero.
 *있습니다. 항구 기록 보관 사무소이고, 책임자는 아와 은디아예 여사입니다. 아주 꼼꼼한 분이죠. 처음부터 시작하지 않도록 소개 쪽지를 써 드리겠습니다.*
 
 **68. SAMIRA:** Y yo la acompaño con una copia firmada, para que no haya dudas sobre quién ha pedido qué. En esta oficina no se mueve ni un papel sin su firma de entrega.
@@ -317,8 +317,8 @@
 **87. DANI:** Mario, me han puesto una sopa que no sé nombrar. Tiene garbanzos, tomate y algo que parece cilantro. Está riquísima, pero no sé si quiero saber qué más lleva.
 *마리오, 이름도 모르는 수프가 나왔어요. 병아리콩, 토마토, 고수 같은 게 들어 있어요. 아주 맛있는데 또 뭐가 들었는지는 알고 싶지 않아요.*
 
-**88. MARIO:** Se llama harira. Samira nos la recomendó para después de un día largo. Es lo que se toma aquí cuando alguien llega cansado y no quiere hablar.
-*하리라라는 수프야. 사마라가 긴 하루 끝에 먹으라고 추천했어. 피곤하게 돌아와서 말하고 싶지 않을 때 여기서 먹는 음식이래.*
+**88. MARIO:** Se llama sopa de legumbres con tomate y cilantro. Samira nos la recomendó para después de un día largo. Es lo que se toma aquí cuando alguien llega cansado y no quiere hablar.
+*토마토와 고수를 넣은 콩 수프야. 사마라가 긴 하루 끝에 먹으라고 추천했어. 피곤하게 돌아와서 말하고 싶지 않을 때 여기서 먹는 음식이래.*
 
 **89. DANI:** Pues funciona. Llevo tres días hablando sin parar y esta sopa me ha cerrado la boca. ¿Y tú? ¿Qué pides de segundo?
 *효과가 있네요. 사흘째 쉬지 않고 말했는데 이 수프가 제 입을 닫아 버렸어요. 선배는요? 두 번째 요리는 뭐 시키세요?*

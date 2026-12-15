@@ -59,8 +59,8 @@
 **12. MARIO:** Hizo bien. Gracias. Si vuelve, avíseme.
 *잘하셨어요. 고마워요. 또 오면 알려 주세요.*
 
-**13. NÚRIA:** Descuide. Que le vaya bien, y Bona nit.
-*걱정 마세요. 잘 다녀오세요. 보나 닛.*
+**13. NÚRIA:** Descuide. Que le vaya bien, y Buenas noches.
+*걱정 마세요. 잘 다녀오세요. 안녕히 주무세요.*
 
 ---
 
@@ -165,7 +165,7 @@
 **44. DANI:** Miro. Pero primero: no vayas a lugares vacíos. Busca gente.
 *볼게요. 하지만 먼저, 한적한 곳에 가지 마요. 사람 있는 곳을 찾아요.*
 
-**45. MARIO:** Voy a ★mezclarme con la gente. A la plaza Reial.
+**45. MARIO:** Voy a ★mezclarme con la gente. A la plaza Real.
 *사람들 속에 섞일 거야. 레이알 광장으로.*
 
 **46. DANI:** Te escucho con el auricular. No cuelgues.
@@ -453,7 +453,7 @@
 **132. NÚRIA:** Aquí tiene la llave nueva. Y ya está su maleta arriba.
 *새 열쇠 여기 있어요. 짐은 벌써 올려 두었어요.*
 
-**133. MARIO:** Gràcies, Núria. Es usted un tesoro.
+**133. MARIO:** Gracias, Núria. Es usted un tesoro.
 *고마워요, 누리아. 보물 같은 분이에요.*
 
 ---

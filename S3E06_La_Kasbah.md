@@ -23,8 +23,8 @@
 
 ## 장면 1 — 🕐 D-7 08:20 · 알제, 카스바 입구의 제과점 (금요일)
 
-**1. PASTELERO:** Bonjour, bonjour. Mire, mire. Todo ★recién hecho esta mañana.
-*안녕하세요, 안녕하세요. 보세요, 보세요. 전부 오늘 아침에 갓 만든 겁니다.*
+**1. PASTELERO:** Buenos días, buenos días. Mire, mire. Todo ★recién hecho esta mañana.
+*좋은 아침입니다, 좋은 아침. 보세요, 보세요. 전부 오늘 아침에 갓 만든 겁니다.*
 
 **2. MARIO:** Huele fenomenal. ¿Qué lleva este pastel con forma de rombo?
 *냄새가 정말 좋네요. 마름모 모양 과자에는 뭐가 들어갑니까?*

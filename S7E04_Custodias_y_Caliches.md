@@ -223,8 +223,8 @@
 **61. MARIO:** Con una cucharadita, como los viejos. Dígame, señor Gaviria, ¿qué le pareció la sala principal? Antes me dijo que no sabía distinguir una pieza buena de otra muy buena, y yo creo que usted tiene mejor ojo del que presume.
 *작은 스푼으로 한 숟갈요, 노인들처럼. 가비리아 씨, 주 전시실은 어떠셨어요? 좋은 작품과 아주 좋은 작품을 구별 못 한다고 하셨지만 말씀보다 안목이 좋으신 것 같아요.*
 
-**62. GAVIRIA:** Ja, ja, qué va. Pero un amigo abogado de Bogotá me pidió que le mandara fotos del lote cuarenta y siete, y claro, uno no manda fotos de lo que no entiende. ¿Usted me autoriza a tomar una, sin flash?
-*하하, 천만에요. 보고타의 변호사 친구가 47번 로트 사진을 보내 달라고 해서요. 이해 못 하는 걸 사진으로 보낼 순 없잖아요. 플래시 없이 한 장 찍어도 될까요?*
+**62. GAVIRIA:** Ja, ja, qué va. Pero un amigo abogado de Bogotá me pidió que le mandara fotos del lote cuarenta y siete, y claro, uno no manda fotos de lo que no entiende. ¿Usted me autoriza a tomar una, sin luz artificial?
+*하하, 천만에요. 보고타의 변호사 친구가 47번 로트 사진을 보내 달라고 해서요. 이해 못 하는 걸 사진으로 보낼 순 없잖아요. 조명 없이 한 장 찍어도 될까요?*
 
 **63. MARIO:** Eso no me corresponde a mí. Pregúntele a doña Remedios, que es la que manda aquí cuando don Amadeo no está.
 *그건 제 소관이 아닙니다. 아마데오 대표님이 안 계실 땐 여기를 관리하는 도냐 레메디오스에게 물어보세요.*

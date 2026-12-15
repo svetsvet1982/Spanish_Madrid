@@ -48,19 +48,19 @@
 **8. MARIO:** Entendido, aunque ya sabes que se me da mejor hablar que enseñar. Cuéntame ahora quién es nuestro hombre: Eme Aydın, ¿no? Ramón me dijo que lleva veinte años moviéndose entre las ferias y los despachos.
 *알겠어, 보여 주는 것보다 말하는 게 내게 더 맞는다는 건 알지. 이제 우리 상대가 누군지 얘기해 줘. 에메 아이든 맞지? 라몬 말로는 이십 년째 박람회와 사무실을 오가고 있다던데.*
 
-**9. DANI:** Exacto. Cincuenta y cuatro años, nacido en Esmirna, educado en Londres, habla inglés, turco y un español muy bueno con muchos anglicismos. Tiene un stand de «servicios de consultoría para suministros» en el pabellón tres, y se pasa el día con el teléfono pegado a la oreja.
+**9. DANI:** Exacto. Cincuenta y cuatro años, nacido en Esmirna, educado en Londres, habla inglés, turco y un español muy bueno con muchas palabras inglesas. Tiene un estand de «servicios de consultoría para suministros» en el pabellón tres, y se pasa el día con el teléfono pegado a la oreja.
 *맞아요. 쉰네 살, 이즈미르 출생, 런던에서 교육받았고 영어, 터키어, 영어 단어 섞인 꽤 좋은 스페인어를 해요. 3번 전시관에 "공급 컨설팅 서비스" 부스가 있고 하루 종일 전화기를 귀에 붙이고 있어요.*
 
 **10. MARIO:** Una persona que está todo el día al teléfono es una persona que recibe más información de la que da. Esperemos que hoy nos dé un poco de esa información, aunque sea sin querer.
 *하루 종일 전화하는 사람은 주는 정보보다 받는 정보가 많은 사람이야. 오늘은 그 정보를 조금이라도, 의도치 않게라도 줬으면 좋겠네.*
 
-**11. DANI:** Ah, y una cosa más: Ramón dice que cuando hables con él, no te quedes en el stand más de veinte minutos seguidos. A partir de ahí, los vendedores empiezan a hacerse preguntas sobre ti.
+**11. DANI:** Ah, y una cosa más: Ramón dice que cuando hables con él, no te quedes en el estand más de veinte minutos seguidos. A partir de ahí, los vendedores empiezan a hacerse preguntas sobre ti.
 *아, 하나 더요. 라몬이 그와 얘기할 때 부스에 연속으로 이십 분 이상 머물지 말래요. 그 이후엔 판매원들이 당신에 대해 의문을 갖기 시작한다고요.*
 
 **12. MARIO:** Veinte minutos, anotado. Vamos a desayunar algo por el camino; no pienso hablar con un intermediario con el estómago vacío, que luego uno acepta comisiones por hambre.
 *이십 분, 적어 뒀어. 가는 길에 뭘 좀 먹자. 빈속으로 중개인과 얘기하지 않을 거야, 배고파서 수수료를 받아들이게 되기도 하니까.*
 
-**13. DANI:** He visto un puesto en la esquina de la estación de taxis. Dicen que los simits de aquí son los mejores del barrio, y huelen desde lejos.
+**13. DANI:** He visto un puesto en la esquina de la estación de taxis. Dicen que las rosquillas de aquí son las mejores del barrio, y huelen desde lejos.
 *택시 승강장 모퉁이에서 노점 하나 봤어요. 여기 시미트가 동네에서 제일 맛있다고 하고 멀리서도 냄새가 나요.*
 
 
@@ -69,23 +69,23 @@
 ## 장면 2 — 앙카라, 거리 노점 (같은 날 08:30)
 
 
-**14. SIMITCI:** Günaydın, buenos días, amigos. ¿Simit? Calientes, recién salidos del horno. Un simit, una lira; dos simits y un té, tres liras con cincuenta.
-*귄아이든, 안녕하세요, 손님들. 시미트 드실래요? 방금 오븐에서 나와 따끈해요. 하나에 1리라, 둘에 차 한 잔 해서 3.5리라입니다.*
+**14. SIMITCI:** Buenos días, amigos. ¿Rosquillas de sésamo? Calientes, recién salidas del horno. Una rosquilla, una lira; dos rosquillas y un té, tres liras con cincuenta.
+*안녕하세요, 손님들. 참깨 링빵 드실래요? 방금 오븐에서 나와 따끈해요. 하나에 1리라, 둘에 차 한 잔 해서 3.5리라입니다.*
 
-**15. MARIO:** Buenos días. Póngame dos simits y dos tés, por favor. ¿Los tés son pequeños o grandes? En mi país los cafés grandes son siempre más pequeños de lo que uno espera.
-*안녕하세요. 시미트 두 개와 차 두 잔 주세요. 차는 작은 건가요, 큰 건가요? 우리나라에서는 큰 커피가 늘 기대보다 작거든요.*
+**15. MARIO:** Buenos días. Póngame dos rosquillas y dos tés, por favor. ¿Los tés son pequeños o grandes? En mi país los cafés grandes son siempre más pequeños de lo que uno espera.
+*안녕하세요. 참깨 링빵 두 개와 차 두 잔 주세요. 차는 작은 건가요, 큰 건가요? 우리나라에서는 큰 커피가 늘 기대보다 작거든요.*
 
 **16. SIMITCI:** Aquí el té es pequeño, pero se rellena todas las veces que quiera. Es la costumbre. ¿Vienen de España? Mi primo vive en Barcelona y siempre dice que allí todo el mundo come a las tres de la tarde.
 *여기 차는 작지만 원하는 만큼 계속 채워 드립니다. 관습이죠. 스페인에서 오셨어요? 제 사촌이 바르셀로나에 사는데 거기선 다들 오후 세 시에 밥을 먹는다고 해요.*
 
-**17. DANI:** Es verdad, y cenamos a las diez. Sus simits tienen un olor increíble. ¿Les pone usted el sésamo por fuera o lo mezcla con la masa?
-*맞아요, 저녁은 열 시에 먹고요. 시미트 냄새가 정말 대단하네요. 참깨를 겉에 묻히시나요, 반죽에 섞으시나요?*
+**17. DANI:** Es verdad, y cenamos a las diez. Sus rosquillas tienen un olor increíble. ¿Les pone usted el sésamo por fuera o lo mezcla con la masa?
+*맞아요, 저녁은 열 시에 먹고요. 참깨 링빵 냄새가 정말 대단하네요. 참깨를 겉에 묻히시나요, 반죽에 섞으시나요?*
 
-**18. SIMITCI:** Por fuera, siempre por fuera. Lo mojamos primero en un jarabe de uva, y luego lo pasamos por el sésamo. Mi abuelo hacía lo mismo hace cincuenta años, y a mi nieto le enseñaré igual.
+**18. SIMITCI:** Por fuera, siempre por fuera. Las mojamos primero en un jarabe de uva, y luego las pasamos por el sésamo. Mi abuelo hacía lo mismo hace cincuenta años, y a mi nieto le enseñaré igual.
 *겉에, 늘 겉에요. 포도 시럽에 먼저 적신 뒤 참깨를 묻혀요. 할아버지가 오십 년 전에 그렇게 했고 손자에게도 똑같이 가르칠 겁니다.*
 
-**19. MARIO:** Es una tradición hermosa. Tome, aquí tiene cinco liras. Quédese con el cambio y póngame un tercer simit para el camino, que mi compañero siempre dice que tiene hambre cuando todavía no ha empezado a trabajar.
-*아름다운 전통이네요. 여기 5리라입니다. 거스름돈은 가지시고 가는 길에 먹을 세 번째 시미트도 하나 주세요. 제 동료는 일을 시작하기도 전에 늘 배고프다고 하거든요.*
+**19. MARIO:** Es una tradición hermosa. Tome, aquí tiene cinco liras. Quédese con el cambio y póngame una tercera rosquilla para el camino, que mi compañero siempre dice que tiene hambre cuando todavía no ha empezado a trabajar.
+*아름다운 전통이네요. 여기 5리라입니다. 거스름돈은 가지시고 가는 길에 먹을 세 번째 링빵도 하나 주세요. 제 동료는 일을 시작하기도 전에 늘 배고프다고 하거든요.*
 
 **20. SIMITCI:** Muchas gracias, señor. Les deseo un buen día de feria. Si ven a un hombre con un abrigo marrón y un teléfono pegado a la oreja, no le compren nada sin regatear; todo el mundo en la feria le conoce.
 *정말 감사합니다, 손님. 박람회에서 좋은 하루 보내세요. 갈색 코트에 전화기를 귀에 붙인 남자를 보시면 깎지 않고는 아무것도 사지 마세요. 박람회에서 모두가 그를 압니다.*
@@ -99,8 +99,8 @@
 **23. MARIO:** (ríe) Tiene muy ★buen ojo, amigo. Gracias por el té; es el más agradable que me han servido desde que salí de Madrid. Que le vaya muy bien el día.
 *(웃으며) 눈이 아주 좋으시네요, 친구분. 차 고맙습니다. 마드리드를 떠난 뒤 받은 것 중 가장 좋았어요. 오늘 하루 잘 되시길.*
 
-**24. DANI:** (ya andando) Un hombre de un puesto de simits ha descubierto en diez segundos lo que nosotros llevamos tres meses fingiendo no ser. A veces pienso que el mejor servicio de inteligencia son los vendedores de calle.
-*(걸으며) 시미트 노점 아저씨가 십 초 만에 우리가 석 달째 아닌 척하던 걸 알아냈어요. 가끔 최고의 정보기관은 길거리 상인이라고 생각해요.*
+**24. DANI:** (ya andando) Un hombre de un puesto de rosquillas ha descubierto en diez segundos lo que nosotros llevamos tres meses fingiendo no ser. A veces pienso que el mejor servicio de inteligencia son los vendedores de calle.
+*(걸으며) 링빵 노점 아저씨가 십 초 만에 우리가 석 달째 아닌 척하던 걸 알아냈어요. 가끔 최고의 정보기관은 길거리 상인이라고 생각해요.*
 
 **25. MARIO:** Por eso hay que aprender de ellos. Escuchan, observan, y no cuentan nada hasta que alguien les paga con una propina. Vamos, que la puerta del pabellón ya está abierta.
 *그래서 그들에게 배워야 해. 듣고 관찰하고 누가 팁을 줄 때까지 아무것도 말하지 않지. 가자, 전시관 문이 이미 열렸어.*
@@ -128,7 +128,7 @@
 **30. AZAFATA:** La lista no es pública, señor, pero puedo decirle que la sala B está reservada desde las once por un expositor del pabellón tres, y que la sala C la ocupa un grupo de visitantes de varios países hasta el mediodía.
 *목록은 공개가 아니지만 B 회의실은 11시부터 3관의 한 참가사가 예약했고, C 회의실은 정오까지 여러 나라 방문객 단체가 쓴다고 말씀드릴 수 있습니다.*
 
-**31. DANI:** (a Mario, ★por lo bajo) Es el stand de Aydın, seguro. Tiene sala B a las once. Lo vi en el catálogo: «E. Aydın & Asociados, pabellón tres, stand veintidós».
+**31. DANI:** (a Mario, ★por lo bajo) Es el estand de Aydın, seguro. Tiene sala B a las once. Lo vi en el catálogo: «E. Aydın & Asociados, pabellón tres, estand veintidós».
 *(마리오에게 낮은 목소리로) 아이든 부스예요, 틀림없어요. 11시에 B실이 있어요. 카탈로그에서 봤어요. "E. 아이든 & 어소시에이츠, 3관, 22번 부스".*
 
 **32. MARIO:** (igualmente bajo) Perfecto. Entonces tenemos hasta las once para dar una vuelta y mirar cómo se mueve. Si lo vemos con alguien, apunta la hora, el abrigo y la tarjeta que se intercambian.
@@ -152,7 +152,7 @@
 ## 장면 4 — 앙카라, 3번 전시관 (같은 날 09:50)
 
 
-**37. MARIO:** Dani, mira el stand veintidós, el de la lona azul. Hay un hombre con un abrigo marrón que habla con dos visitantes a la vez y con un tercero por teléfono. Ese debe de ser nuestro hombre.
+**37. MARIO:** Dani, mira el estand veintidós, el de la lona azul. Hay un hombre con un abrigo marrón que habla con dos visitantes a la vez y con un tercero por teléfono. Ese debe de ser nuestro hombre.
 *다니, 22번 부스 봐. 파란 천막 말이야. 갈색 코트를 입은 남자가 방문객 둘과 동시에 말하면서 세 번째와 전화로 얘기해. 저 사람이 우리 상대일 거야.*
 
 **38. DANI:** Y en el mostrador tiene un chico joven que apunta todo en una libreta, no en el ordenador. Cuando alguien se va, le da un caramelo envuelto con una tarjeta pegada, y la libreta se cierra.
@@ -161,13 +161,13 @@
 **39. MARIO:** Una libreta con un caramelo. Es una manera original de que nadie se acuerde del orden en que se recibe a las visitas. Anota que el chico mira el reloj cada cuatro minutos exactos.
 *사탕 달린 공책이라. 방문 순서를 아무도 기억하지 못하게 하는 독특한 방식이군. 청년이 정확히 4분마다 시계를 본다고 적어 둬.*
 
-**40. DANI:** Anotado. Mira ahora a la derecha: una pareja de visitantes con trajes grises acaba de dejar el stand, y el señor Aydın los acompaña hasta el pasillo con la mano en la espalda. Tiene un trato con ellos, o quiere tenerlo.
+**40. DANI:** Anotado. Mira ahora a la derecha: una pareja de visitantes con trajes grises acaba de dejar el estand, y el señor Aydın los acompaña hasta el pasillo con la mano en la espalda. Tiene un trato con ellos, o quiere tenerlo.
 *적었어요. 이제 오른쪽 봐요. 회색 정장 방문객 한 쌍이 방금 부스를 떠났고 아이든 씨가 등에 손을 얹고 복도까지 배웅해요. 그들과 거래가 있거나 갖고 싶은 거죠.*
 
 **41. MARIO:** Fíjate cómo se despide: no da la mano, la toma con las dos y la mantiene un segundo más de lo normal. Es un gesto que se aprende para que el otro se sienta importante, y se olvida al cabo de diez minutos.
 *작별하는 모습 봐. 악수가 아니라 두 손으로 잡고 평소보다 일 초 더 오래 잡고 있어. 상대가 중요한 사람처럼 느끼게 배운 몸짓이고 십 분이면 잊혀.*
 
-**42. DANI:** Oye, ¿no te parece raro que el stand tenga seis sillas y ningún folleto sobre servicios? Solo hay carpetas cerradas, y encima de la mesa solo hay un jarrón con rosas.
+**42. DANI:** Oye, ¿no te parece raro que el estand tenga seis sillas y ningún folleto sobre servicios? Solo hay carpetas cerradas, y encima de la mesa solo hay un jarrón con rosas.
 *이상하지 않아요? 부스에 의자가 여섯 개인데 서비스 안내 책자가 하나도 없어요. 닫힌 서류철뿐이고 탁자 위엔 장미 꽃병만 있어요.*
 
 **43. MARIO:** No es raro, es coherente. Un intermediario no vende servicios, vende acceso, y el acceso no se pone en un folleto. Por eso la mesa solo tiene flores: las flores no comprometen a nadie.
@@ -179,7 +179,7 @@
 **45. MARIO:** Con una pregunta tonta y profesional: le preguntaré por el calendario de licitaciones, algo que no puede ser secreto, y dejaré que sea él quien me pregunte quién soy. Los intermediarios no se resisten a una pregunta que acaba en su propio nombre.
 *멍청하면서 전문적인 질문으로. 입찰 일정을 물어볼 거야, 비밀일 수 없는 거지. 그리고 내가 누군지는 그가 묻게 둘 거야. 중개인은 자기 이름으로 끝나는 질문을 거부하지 못해.*
 
-**46. DANI:** Y yo me quedo en el pasillo con un café y un catálogo, a la altura del stand veinticuatro, desde donde veo la puerta de la sala B. Si algo se mueve, te escribo una sola palabra: «azúcar».
+**46. DANI:** Y yo me quedo en el pasillo con un café y un catálogo, a la altura del estand veinticuatro, desde donde veo la puerta de la sala B. Si algo se mueve, te escribo una sola palabra: «azúcar».
 *저는 24번 부스 높이의 복도에서 커피와 카탈로그를 들고 B실 문이 보이는 데 있을게요. 뭔가 움직이면 한 단어만 보낼게요. "설탕".*
 
 **47. MARIO:** Muy bien. Y si yo te escribo «sal», es que he entrado en la conversación que quería. Que no se te caiga el café.
@@ -200,19 +200,19 @@
 **50. MARIO:** Perdone que le interrumpa, ¿es usted el señor Aydın? Me han hablado de usted en Madrid como alguien que conoce todos los calendarios de licitación de la región, y quería ★entablar conversación antes de que me engulla la feria.
 *끼어들어 죄송합니다, 아이든 씨 맞으십니까? 마드리드에서 이 지역 모든 입찰 일정을 아는 분이라고 들었고, 박람회에 삼켜지기 전에 대화를 트고 싶었습니다.*
 
-**51. AYDIN:** ¡Hello, hello, my friend! Sí, sí, soy yo. Eme Aydın, para servirle. Pase, pase, siéntese. ¿Café o té? ¿Con azúcar? Aquí en la feria el café es malísimo, pero el mío lo traen de mi casa.
+**51. AYDIN:** ¡Buenos días, buenos días, amigo mío! Sí, sí, soy yo. Eme Aydın, para servirle. Pase, pase, siéntese. ¿Café o té? ¿Con azúcar? Aquí en la feria el café es malísimo, pero el mío lo traen de mi casa.
 *안녕하세요, 안녕하세요, 친구분! 네, 저예요. 에메 아이든, 모시겠습니다. 들어오세요, 앉으세요. 커피요, 차요? 설탕은요? 여기 박람회 커피는 형편없지만 제 건 집에서 가져옵니다.*
 
 **52. MARIO:** Muchas gracias. Té, sin azúcar. Me llamo Mario Ibáñez, y trabajo como consultor para varias empresas europeas que preparan ofertas. Hoy no quiero venderle nada, solo conocer cómo funciona el calendario antes de las fiestas.
 *정말 고맙습니다. 설탕 없는 차로요. 마리오 이바녜스이고 입찰을 준비하는 유럽 회사 여럿의 컨설턴트로 일합니다. 오늘은 아무것도 팔 생각 없고 연휴 전에 일정이 어떻게 돌아가는지 알고 싶을 뿐입니다.*
 
-**53. AYDIN:** No problem, no problem. Ibáñez, Ibáñez... me suena el apellido, pero en mi mundo todos los apellidos suenan, y ninguno se queda. Dígame, ¿qué tipo de licitación le interesa? Hay licitaciones de papel, de tinta y de aire.
+**53. AYDIN:** No hay problema, no hay problema. Ibáñez, Ibáñez... me suena el apellido, pero en mi mundo todos los apellidos suenan, y ninguno se queda. Dígame, ¿qué tipo de licitación le interesa? Hay licitaciones de papel, de tinta y de aire.
 *문제없습니다. 이바녜스, 이바녜스... 성이 귀에 익은데 제 세계에서는 모든 성이 귀에 익고 아무것도 남지 않죠. 어떤 종류의 입찰에 관심이 있습니까? 종이 입찰, 잉크 입찰, 공기 입찰이 있습니다.*
 
 **54. MARIO:** Supongo que las de aire son las que nunca llegan a publicarse y se deciden antes en una comida. Me interesa justamente esa categoría, pero sin ensuciarme las manos: solo quiero saber a qué sala van los proveedores cuando algo se decide.
 *공기 입찰은 공고되지 않고 식사 자리에서 미리 결정되는 거겠죠. 바로 그 범주에 관심이 있지만 손을 더럽히진 않고, 뭔가 결정될 때 공급업체들이 어느 방으로 가는지만 알고 싶습니다.*
 
-**55. AYDIN:** (ríe) Very good, very good. Eso es una definición excelente: «sin ensuciarme las manos». Yo la repetiré en mis conferencias. ¿Puedo preguntarle quién le habló de mí en Madrid?
+**55. AYDIN:** (ríe) Muy bien, muy bien. Eso es una definición excelente: «sin ensuciarme las manos». Yo la repetiré en mis conferencias. ¿Puedo preguntarle quién le habló de mí en Madrid?
 *(웃으며) 아주 좋아요. "손을 더럽히지 않고"라니 훌륭한 정의입니다. 제 강연에서 되풀이하겠습니다. 마드리드에서 누가 제 얘기를 했는지 물어봐도 될까요?*
 
 **56. MARIO:** Alguien que prefiere no ser nombrado. No es por misterio, sino por educación: en mi trabajo he aprendido que nombrar a un amigo es la manera más rápida de dejar de tenerlo.
@@ -236,13 +236,13 @@
 **62. MARIO:** Me siento halagado, y espero merecerlo. Dani, mi colega, me cuenta que tengo un sentido del humor muy escaso, pero él cobra por contradecirme.
 *영광이고 자격이 있길 바랍니다. 동료 다니는 제 유머 감각이 매우 부족하다고 하지만 그는 저를 반박하는 걸로 월급을 받으니까요.*
 
-**63. AYDIN:** He is your colleague? Vi a un joven con un café en el pasillo, cerca del stand veinticuatro, que llevaba media hora mirando el mismo catálogo. Parecía muy interesado en las páginas pares.
+**63. AYDIN:** ¿Es su colega? Vi a un joven con un café en el pasillo, cerca del estand veinticuatro, que llevaba media hora mirando el mismo catálogo. Parecía muy interesado en las páginas pares.
 *동료입니까? 24번 부스 근처 복도에서 삼십 분째 같은 카탈로그를 보는 청년을 봤습니다. 짝수 페이지에 아주 관심이 있어 보이더군요.*
 
 **64. MARIO:** (sin pestañear) Es él. Lee los catálogos desde el final, dice que así los precios le sorprenden menos. Es una costumbre que ha heredado de un tío suyo que era auditor.
 *(눈 하나 깜빡하지 않고) 그 친구 맞아요. 카탈로그를 끝에서부터 읽는데 그래야 가격에 덜 놀란다더군요. 감사원이던 삼촌에게서 물려받은 습관입니다.*
 
-**65. AYDIN:** An auditor in the family. Qué peligroso. Pero venga, siéntese de nuevo, que quiero enseñarle el directorio. Y luego usted me cuenta con calma ese rumor del apoyo logístico que lleva en la punta de la lengua.
+**65. AYDIN:** Un auditor en la familia. Qué peligroso. Pero venga, siéntese de nuevo, que quiero enseñarle el directorio. Y luego usted me cuenta con calma ese rumor del apoyo logístico que lleva en la punta de la lengua.
 *가족 중에 감사관이라니, 위험하네요. 자, 다시 앉으세요, 명부를 보여 드리고 싶습니다. 그리고 나서 혀끝에 걸려 있는 그 물류 지원 소문을 차근차근 들려주세요.*
 
 
@@ -253,7 +253,7 @@
 
 > 🕵️ 첩보 기술: **두 번째 미끼의 변형** — 같은 문서를 약간 바꾼 '변형본'으로 만들어 수신자마다 다른 세부(회사 이름, 비율)를 넣는다. 나중에 한 세부가 되돌아오면 어느 경로로 샜는지 가려낼 수 있다.
 
-**66. AYDIN:** Please, take the corner table; it's quiet and there is a plug for the tablet. Dígame, señor Ibáñez, ¿por qué sonríe? No me diga que mi café le parece mejor que el de la sala de reuniones.
+**66. AYDIN:** Tome la mesa del rincón, por favor; es tranquila y hay un enchufe para la tableta. Dígame, señor Ibáñez, ¿por qué sonríe? No me diga que mi café le parece mejor que el de la sala de reuniones.
 *구석 자리 앉으세요, 조용하고 태블릿용 콘센트도 있습니다. 말씀하세요, 이바녜스 씨, 왜 웃으세요? 제 커피가 회의실 커피보다 낫다고는 하지 마세요.*
 
 **67. MARIO:** Sonrío porque me ha recordado una conversación de ayer en Riad. Allí también me ofrecieron café con dátiles, y el anfitrión me dijo que las cosas importantes empiezan con la segunda taza. Usted ha tardado menos.
@@ -295,7 +295,7 @@
 **79. MARIO:** Una opinión que me parece muy sensata, y que ya me había rondado la cabeza. Le agradezco que me lo diga sin rodeos. ¿Cree usted que me conviene hablar con alguien más antes de volver a Madrid?
 *아주 현명한 의견이고 이미 머릿속을 맴돌던 거였습니다. 돌려 말하지 않아 주셔서 감사합니다. 마드리드로 돌아가기 전에 다른 누군가와 얘기하는 게 좋을까요?*
 
-**80. AYDIN:** I would say yes, pero no esta semana. Esta semana todos mienten por Navidad. En enero, cuando vuelvan a tener hambre, ya nadie recordará qué dijo. Entonces será el momento de ★tender un puente.
+**80. AYDIN:** Yo diría que sí, pero no esta semana. Esta semana todos mienten por Navidad. En enero, cuando vuelvan a tener hambre, ya nadie recordará qué dijo. Entonces será el momento de ★tender un puente.
 *그렇다고 생각하지만 이번 주는 아닙니다. 이번 주엔 모두 성탄 때문에 거짓말을 해요. 1월에 다시 배가 고파지면 아무도 뭐라고 했는지 기억하지 못할 겁니다. 그때가 다리를 놓을 때입니다.*
 
 **81. MARIO:** Tomo nota. Veo que usted sabe cuándo ★sacar partido de una conversación y cuándo es mejor callar. Esa es una habilidad que echo de menos en Madrid.
@@ -316,7 +316,7 @@
 **84. DANI:** Lo mandó. Hizo un gesto rápido hacia arriba con el pulgar. Después se metió en una furgoneta negra con una matrícula que acaba en cuarenta y ocho, y no pude ver quién conducía.
 *보냈어요. 엄지로 빠르게 위로 올렸고 그다음 번호판이 48로 끝나는 검은 승합차에 탔는데 누가 운전하는지는 못 봤어요.*
 
-**85. MARIO:** ¿Y el chico de la libreta? ¿Siguió en el stand cuando salió Aydın?
+**85. MARIO:** ¿Y el chico de la libreta? ¿Siguió en el estand cuando salió Aydın?
 *공책 청년은? 아이든이 나갈 때 부스에 계속 있었어?*
 
 **86. DANI:** Sí, y llamó a alguien enseguida. Hablaba ★con tacto y a media voz, como quien da una mala noticia a un familiar. Después se guardó la libreta.
@@ -391,7 +391,7 @@
 ## 장면 9 — 앙카라, 카페 «Tomurcuk», 서점 거리 (12월 24일 수요일 09:00)
 
 
-**106. AYDIN:** Good morning, my friends. Siéntense, siéntense. No se asusten por la tarjeta; es mi manera de invitar a las personas que quiero conocer fuera de la feria. Aquí nadie escucha, y los libros absorben las conversaciones como una esponja.
+**106. AYDIN:** Buenos días, amigos míos. Siéntense, siéntense. No se asusten por la tarjeta; es mi manera de invitar a las personas que quiero conocer fuera de la feria. Aquí nadie escucha, y los libros absorben las conversaciones como una esponja.
 *좋은 아침입니다, 친구들. 앉으세요, 앉으세요. 명함에 놀라지 마세요. 박람회 밖에서 알고 싶은 사람을 초대하는 제 방식입니다. 여기선 아무도 듣지 않고 책들이 대화를 스펀지처럼 빨아들입니다.*
 
 **107. MARIO:** Buenos días, señor Aydın. Reconozco que me sorprendió que el chico de la libreta le metiera un caramelo en el bolsillo a mi colega. No es un método muy usual de convocar a nadie.
@@ -406,7 +406,7 @@
 **110. AYDIN:** (ríe ★de buena gana) Qué joven tan directo. Me gusta. Mi asistente me dijo que ayer usted miraba las páginas pares del catálogo, y yo pensé: este muchacho lee como un auditor, no como un turista.
 *(마음껏 웃으며) 참 직설적인 청년이군요. 마음에 듭니다. 제 보좌가 어제 카탈로그의 짝수 페이지를 보셨다고 해서 이 청년은 관광객이 아니라 감사관처럼 읽는다고 생각했어요.*
 
-**111. MARIO:** Es una manía de familia. Pero dígame, señor Aydın, ¿para qué nos ha citado? Ayer en la feria teníamos una conversación agradable, y hoy parece que quiere decirnos algo que no cabía en el stand.
+**111. MARIO:** Es una manía de familia. Pero dígame, señor Aydın, ¿para qué nos ha citado? Ayer en la feria teníamos una conversación agradable, y hoy parece que quiere decirnos algo que no cabía en el estand.
 *집안 버릇입니다. 그런데 말씀해 보세요, 아이든 씨, 왜 부르셨습니까? 어제 박람회에서 대화가 즐거웠는데 오늘은 부스에 못 담은 얘기를 하시려는 것 같습니다.*
 
 **112. AYDIN:** Exacto. Quiero decirle una cosa, ★a las claras, para que no haya malentendidos: ayer, cuando usted me enseñó esa circular, yo ya sabía que usted vendría. Hace cuatro días que sé quién es usted.
@@ -424,25 +424,25 @@
 **116. MARIO:** (sin mover un músculo de la cara) Es un honor que alguien me dedique tanta atención, señor Aydın. Pero un historial es solo una lista de fechas. Lo que importa no es lo que usted sabe de mí, sino quién se lo contó.
 *(얼굴 근육 하나 움직이지 않고) 누가 제게 이렇게 신경 써 주다니 영광입니다, 아이든 씨. 하지만 이력은 날짜의 목록일 뿐입니다. 중요한 건 당신이 저에 대해 아는 게 아니라 누가 말해 줬느냐입니다.*
 
-**117. AYDIN:** Eso se lo diré con gusto, pero no gratis, mi friend. En este negocio nada se da, todo se intercambia. Usted me enseñó una circular que dice «Serval», y yo le he enseñado que sé algo de usted. ¿Le parece un trato justo?
+**117. AYDIN:** Eso se lo diré con gusto, pero no gratis, amigo mío. En este negocio nada se da, todo se intercambia. Usted me enseñó una circular que dice «Serval», y yo le he enseñado que sé algo de usted. ¿Le parece un trato justo?
 *기꺼이 말씀드리죠, 하지만 공짜는 아닙니다, 친구. 이 업계에서 거저 주는 건 없고 모든 걸 교환합니다. 당신은 "세르발"이라고 적힌 회람을 보여 줬고 저는 당신에 대해 아는 게 있다는 걸 보여 줬어요. 공정한 거래 같습니까?*
 
 **118. MARIO:** Justo, no; equilibrado, tal vez. Lo que usted ha demostrado es que el pez conoce los anzuelos, y que alguien le habló del pescador antes de que yo me acercara al agua. Dígame quién, y hablaremos de lo que quiera.
 *공정하진 않고 균형은 맞을 수도 있겠습니다. 당신이 보여 준 건 물고기가 낚싯바늘을 안다는 것과 제가 물에 다가가기 전에 누군가 낚시꾼 얘기를 해 줬다는 겁니다. 누구인지 말해 주면 원하는 얘기는 뭐든 하겠습니다.*
 
-**119. AYDIN:** (sonríe, mirando por la ventana a un vendedor de libros) Hoy no, my friend. Hoy es Nochebuena; las historias importantes se cuentan después de las fiestas. Pero le doy una pista: su historial no me lo dio nadie de Riad ni de Madrid.
+**119. AYDIN:** (sonríe, mirando por la ventana a un vendedor de libros) Hoy no, amigo mío. Hoy es Nochebuena; las historias importantes se cuentan después de las fiestas. Pero le doy una pista: su historial no me lo dio nadie de Riad ni de Madrid.
 *(창밖의 책 장수를 보며 미소) 오늘은 아닙니다, 친구. 오늘은 성탄 전야이고 중요한 이야기는 연휴 뒤에 합니다. 하지만 힌트를 드리죠. 당신의 이력은 리야드에서도 마드리드에서도 아무도 준 게 아닙니다.*
 
 **120. DANI:** Entonces, ¿de dónde? Si no fue Cuesta ni Karam, hay un tercer jugador que conoce cada paso de Mario, y que quiere que nosotros sepamos que lo conoce.
 *그럼 어디서요? 쿠에스타도 카람도 아니라면 마리오의 모든 걸음을 아는 세 번째 선수가 있고 그 사람은 우리가 안다는 걸 알리고 싶어 하는 거네요.*
 
-**121. AYDIN:** You are very clever, young man. Pero la inteligencia sin paciencia es como un coche sin frenos. Les propongo algo: vuélvanse a Madrid, coman su turrón, y llamen a este número el día treinta. Entonces les cuento el resto.
+**121. AYDIN:** Es usted muy listo, joven. Pero la inteligencia sin paciencia es como un coche sin frenos. Les propongo algo: vuélvanse a Madrid, coman su turrón, y llamen a este número el día treinta. Entonces les cuento el resto.
 *똑똑한 청년이군요. 하지만 인내 없는 지성은 브레이크 없는 차와 같습니다. 제안하죠. 마드리드로 돌아가 투론을 드시고 30일에 이 번호로 전화하세요. 그때 나머지를 얘기하겠습니다.*
 
 **122. MARIO:** El treinta. De acuerdo. Pero le advierto que en Madrid también hay quien nos espera con un papel, y que mi respuesta puede cambiar según quién me lo entregue primero.
 *30일이군요. 알겠습니다. 하지만 마드리드에도 서류를 들고 우릴 기다리는 사람이 있고 누가 먼저 건네느냐에 따라 제 대답이 달라질 수 있습니다.*
 
-**123. AYDIN:** I understand. Feliz Navidad, señor Ibáñez Castro. Y recuerde que el nombre de su madre en la partida de bautismo no es Carmen María, sino Carmen Rosa. Hay datos que llegan con un error pequeño, y es ese error el que identifica al archivo.
+**123. AYDIN:** Lo entiendo. Feliz Navidad, señor Ibáñez Castro. Y recuerde que el nombre de su madre en la partida de bautismo no es Carmen María, sino Carmen Rosa. Hay datos que llegan con un error pequeño, y es ese error el que identifica al archivo.
 *이해합니다. 메리 크리스마스, 이바녜스 카스트로 씨. 그리고 세례 기록상 어머니 이름은 카르멘 마리아가 아니라 카르멘 로사라는 걸 기억하세요. 작은 오류와 함께 도착하는 자료가 있고 그 오류가 문서고를 식별해 줍니다.*
 
 **124. MARIO:** (solo, mientras Aydın paga y se va) Me ha dicho el error para que yo sepa que él conoce el archivo, y a la vez me lo ha regalado como pista. Alguien que da un regalo con una mano y una amenaza con la otra es alguien que quiere que yo vuelva.

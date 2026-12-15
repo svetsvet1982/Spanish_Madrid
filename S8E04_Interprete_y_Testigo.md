@@ -14,7 +14,7 @@
 | **DANI 다니** | CNI 후배 요원, 30세 |
 | **LOURDES 루르데스 아라곤** | 40대, 세우타 경찰 수사관 (가상) |
 | **FÁTIMA 파티마 벤수사** | 30대, 통역·사회복지사 (아랍어·프랑스어·스페인어) |
-| **IBRAHIMA 이브라히마** | 30대 중반, 증인 (프랑스어·월로프어 사용, 전직 초등학교 교사, 성(姓) 비공개) |
+| **IBRAHIMA 이브라히마** | 30대 중반, 증인 (억양 있는 스페인어·월로프어 사용, 전직 초등학교 교사, 성(姓) 비공개) |
 | **FARMACÉUTICA 약사** | 세우타 약국 약사, 50대 |
 
 ---
@@ -134,8 +134,8 @@
 **35. LOURDES:** Eso lo vamos a ★poner por escrito: «La intérprete no añade ni quita». Así, si algún abogado pregunta mañana, el papel responde por ella.
 *그건 문서로 남기겠습니다. "통역사는 더하지도 빼지도 않는다". 내일 어느 변호사가 물어도 종이가 대신 대답할 겁니다.*
 
-**36. FÁTIMA:** Hay otra cosa. El señor es de Senegal, habla francés ★con soltura y usa el wolof para las palabras que le pesan. Si cambia de lengua de repente, no lo corrijáis: significa que ha llegado a algo importante.
-*또 하나 있어요. 그분은 세네갈 사람이고 프랑스어를 유창하게 하며, 마음이 무거운 단어는 월로프어로 말합니다. 갑자기 언어를 바꾸면 고쳐 주지 마세요. 중요한 대목에 도달했다는 뜻이에요.*
+**36. FÁTIMA:** Hay otra cosa. El señor es de Senegal, habla español ★con soltura cuando se siente seguro, pero con acento, y usa el wolof para las palabras que le pesan. Si cambia de lengua de repente, no lo corrijáis: significa que ha llegado a algo importante.
+*또 하나 있어요. 그분은 세네갈 사람이고 자신 있을 때는 스페인어를 유창하게 하지만 억양이 있으며, 마음이 무거운 단어는 월로프어로 말합니다. 갑자기 언어를 바꾸면 고쳐 주지 마세요. 중요한 대목에 도달했다는 뜻이에요.*
 
 **37. MARIO:** Entendido. Y si pronuncia una palabra en wolof que usted no conoce, yo no la invento: la apuntamos tal como la oímos y la comprobamos después con alguien que hable esa lengua.
 *알겠습니다. 월로프어 단어를 통역사님이 모르시면 저희가 지어내지 않고 들린 그대로 적은 뒤 그 언어를 하는 사람에게 확인하죠.*
@@ -158,11 +158,11 @@
 
 > 🕵️ 첩보 기술: **면담 첫 5분** — 질문보다 환경이 먼저다. 앉는 자리, 문의 방향, 마실 것, 통역사의 소개와 동의서 읽기, 중단할 권리를 분명히 한 뒤에야 첫 사실 질문을 한다. 시작에서 쓴 시간이 나머지 진술의 신뢰를 정한다
 
-**42. FÁTIMA:** (en francés) Bonjour, monsieur Ibrahima. Je m'appelle Fátima et je suis l'interprète. Je traduis ce que chacun dit, sans rien ajouter.
-*(프랑스어로) 안녕하세요, 이브라히마 씨. 저는 파티마이고 통역사입니다. 각자가 하는 말을 아무것도 더하지 않고 옮깁니다.*
+**42. FÁTIMA:** (despacio) Buenos días, señor Ibrahima. Me llamo Fátima y soy la intérprete. Traduzco lo que cada uno dice, sin añadir nada, y repito con palabras sencillas lo importante para el acta.
+*(천천히) 안녕하세요, 이브라히마 씨. 저는 파티마이고 통역사입니다. 각자가 하는 말을 아무것도 더하지 않고 옮기며, 중요한 건 조서를 위해 쉬운 말로 다시 말씀드립니다.*
 
-**43. IBRAHIMA:** (en francés) Bonjour. Merci d'être là. Je préfère que vous me disiez tout ce que vous écrivez.
-*(프랑스어로) 안녕하세요. 와 주셔서 감사합니다. 적으시는 건 전부 저에게 말해 주셨으면 합니다.*
+**43. IBRAHIMA:** (con acento, despacio) Buenos días. Gracias por estar aquí. Prefiero que me digan todo lo que escriben.
+*(억양이 있는 스페인어로, 천천히) 안녕하세요. 와 주셔서 감사합니다. 적으시는 건 전부 저에게 말해 주셨으면 합니다.*
 
 **44. FÁTIMA:** Dice que prefiere que le leamos todo lo que escribimos. Es una petición razonable y creo que debemos aceptarla.
 *적는 건 전부 읽어 달라고 합니다. 합리적인 요청이고 받아들여야 한다고 생각해요.*
@@ -170,37 +170,37 @@
 **45. MARIO:** Por supuesto. Dígale que me llamo Mario, que trabajo con la policía de Ceuta y que no tengo ninguna intención de apresurarle.
 *물론입니다. 제 이름은 마리오이고 세우타 경찰과 일하며 그를 재촉할 생각이 전혀 없다고 전해 주세요.*
 
-**46. FÁTIMA:** (en francés) Il s'appelle Mario. Il travaille avec la police et il dit qu'il ne vous pressera pas.
-*(프랑스어로) 이분은 마리오이고 경찰과 일하며 당신을 재촉하지 않겠다고 합니다.*
+**46. FÁTIMA:** (despacio) Se llama Mario. Trabaja con la policía y dice que no le va a meter prisa.
+*(천천히) 이분은 마리오이고 경찰과 일하며 당신을 재촉하지 않겠다고 합니다.*
 
-**47. IBRAHIMA:** (en francés) Jërëjëf. Prenez le temps que vous voulez; moi aussi, je prends mon temps.
-*(프랑스어로) 제레제프. 원하는 만큼 시간을 쓰세요. 저도 천천히 말하겠습니다.*
+**47. IBRAHIMA:** (con acento, despacio) Gracias. Tómense el tiempo que quieran; yo también voy despacio.
+*(억양이 있는 스페인어로, 천천히) 고맙습니다. 원하는 만큼 시간을 쓰세요. 저도 천천히 말하겠습니다.*
 
-**48. MARIO:** ¿«Jërëjëf»? Reconozco que no sé qué ha dicho. Me suena a una palabra con peso.
-*"제레제프"요? 무슨 말인지 모르겠습니다. 무게가 있는 말처럼 들리는데요.*
+**48. MARIO:** Ha dicho «gracias» con mucha calma. Me da la impresión de que cada palabra le cuesta un esfuerzo. ¿Es por el idioma?
+*"고맙습니다"라고 아주 차분하게 말했네요. 한마디 한마디가 힘겨워 보이는데, 언어 때문입니까?*
 
-**49. FÁTIMA:** Es «gracias» en wolof. Lo ha dicho primero en su lengua porque es una forma de cortesía, y después ha cambiado al francés para ★hacerse entender con nosotros.
-*월로프어로 "감사합니다"예요. 예의의 표현이라 먼저 모국어로 했고, 그다음에 우리와 소통하려고 프랑스어로 바꿨습니다.*
+**49. FÁTIMA:** Sí. Habla un español aprendido por el camino y ★se hace entender con frases cortas, pero a veces se traba. Entonces le ayudo yo, siempre sin cambiar lo que quiere decir.
+*네. 길에서 배운 스페인어라 짧은 문장으로 의사를 전달하지만 가끔 막힙니다. 그럴 땐 그가 하려는 말을 바꾸지 않고 제가 도와요.*
 
 **50. MARIO:** Pues dígale que ahora el agradecido soy yo. Dígale también que voy a leerle la hoja de consentimiento despacio, y que puede ★dar su consentimiento solo para la parte que desee.
 *그럼 이제 감사를 드리는 쪽은 저라고 전해 주세요. 동의서를 천천히 읽어 드릴 것이고 원하는 부분에 대해서만 동의를 할 수 있다고도요.*
 
-**51. FÁTIMA:** (en francés) Vous pouvez accepter seulement une partie de ce texte. Rien ne vous oblige à tout accepter.
-*(프랑스어로) 이 글의 일부만 받아들일 수도 있습니다. 전부 받아들여야 할 의무는 없습니다.*
+**51. FÁTIMA:** (despacio) Puede aceptar solo una parte de este texto. Nada le obliga a aceptarlo todo.
+*(천천히) 이 글의 일부만 받아들일 수도 있습니다. 전부 받아들여야 할 의무는 없습니다.*
 
-**52. IBRAHIMA:** (en francés) J'accepte de raconter comment j'ai obtenu mes papiers. Je n'accepte pas que mon nom de famille soit écrit dans un document que n'importe qui peut lire.
-*(프랑스어로) 제 서류를 어떻게 구했는지는 이야기하겠습니다. 제 성이 아무나 읽을 수 있는 문서에 적히는 건 받아들이지 않습니다.*
+**52. IBRAHIMA:** (con acento, despacio) Acepto contar cómo conseguí mis papeles. No acepto que mi apellido quede escrito en un documento que cualquiera pueda leer.
+*(억양이 있는 스페인어로, 천천히) 제 서류를 어떻게 구했는지는 이야기하겠습니다. 제 성이 아무나 읽을 수 있는 문서에 적히는 건 받아들이지 않습니다.*
 
 **53. LOURDES:** Es perfectamente compatible. En el expediente figurará como T-14, y el apellido solo lo verá la jueza instructora. Que se lo diga con esas palabras.
 *전혀 문제없어요. 기록에는 T-14로 나오고 성은 예심 판사만 볼 겁니다. 그 말 그대로 전해 주세요.*
 
-**54. FÁTIMA:** (en francés) Dans le dossier, vous serez le témoin T-14. Seule la juge verra votre nom complet.
-*(프랑스어로) 기록에는 증인 T-14로 올라가며 전체 성은 판사만 보게 됩니다.*
+**54. FÁTIMA:** (despacio) En el expediente será el testigo T-14. Solo la jueza verá su nombre completo.
+*(천천히) 기록에는 증인 T-14로 올라가며 전체 성은 판사만 보게 됩니다.*
 
-**55. IBRAHIMA:** (en francés) Alors je commence. J'étais instituteur à Thiès. Je suis parti parce que mon père était malade et que l'école ne payait plus les salaires depuis huit mois.
-*(프랑스어로) 그럼 시작하겠습니다. 저는 티에스의 초등학교 교사였습니다. 아버지가 아프셨고 학교가 여덟 달째 월급을 주지 못해서 떠났습니다.*
+**55. IBRAHIMA:** (con acento, despacio) Entonces empiezo. Era maestro en Thies. Me fui porque mi padre estaba enfermo y la escuela llevaba ocho meses sin pagar los sueldos.
+*(억양이 있는 스페인어로, 천천히) 그럼 시작하겠습니다. 저는 티에스의 교사였습니다. 아버지가 아프셨고 학교가 여덟 달째 월급을 주지 못해서 떠났습니다.*
 
-**56. FÁTIMA:** Dice que era maestro de escuela primaria en Thiès. Salió de allí porque su padre estaba enfermo y el colegio llevaba ocho meses sin pagar los sueldos.
+**56. FÁTIMA:** Dice que era maestro de escuela primaria en Thies. Salió de allí porque su padre estaba enfermo y el colegio llevaba ocho meses sin pagar los sueldos.
 *티에스에서 초등학교 교사였다고 합니다. 아버지가 아프셨고 학교가 여덟 달째 월급을 주지 못해서 떠났답니다.*
 
 **57. MARIO:** Gracias por empezar por ahí. Dígale que no tengo prisa y que me gustaría saber primero en qué fecha se fue de su casa, si la recuerda.
@@ -210,11 +210,11 @@
 
 ## 장면 5 — 같은 방 (화요일 10:55)
 
-**58. FÁTIMA:** (en francés) Quand êtes-vous parti de chez vous? Si vous ne vous rappelez pas la date exacte, dites-moi ce que vous vous rappelez.
-*(프랑스어로) 집을 언제 떠나셨습니까? 정확한 날짜가 기억나지 않으면 기억나는 것을 말해 주세요.*
+**58. FÁTIMA:** (despacio) ¿Cuándo salió de su casa? Si no recuerda la fecha exacta, dígame lo que recuerde.
+*(천천히) 집을 언제 떠나셨습니까? 정확한 날짜가 기억나지 않으면 기억나는 것을 말해 주세요.*
 
-**59. IBRAHIMA:** (en francés) C'était la veille de la fête du village, le dernier jeudi de septembre. Je m'en souviens parce que ma fille avait une robe neuve.
-*(프랑스어로) 마을 축제 전날, 9월 마지막 목요일이었습니다. 제 딸이 새 원피스를 입고 있어서 기억합니다.*
+**59. IBRAHIMA:** (con acento, despacio) Fue el día antes de la fiesta del pueblo, el último jueves de septiembre. Me acuerdo porque mi hija llevaba un vestido nuevo.
+*(억양이 있는 스페인어로, 천천히) 마을 축제 전날, 9월 마지막 목요일이었습니다. 제 딸이 새 원피스를 입고 있어서 기억합니다.*
 
 **60. FÁTIMA:** Dice que fue ★la víspera de la fiesta del pueblo, el último jueves de septiembre, y que lo recuerda porque su hija llevaba un vestido nuevo.
 *마을 축제 전날인 9월 마지막 목요일이었고, 딸이 새 원피스를 입고 있어서 기억한다고 합니다.*
@@ -222,11 +222,11 @@
 **61. MARIO:** Anoto «último jueves de septiembre». Ahora, ¿quién le ofreció ayuda con los papeles? Le pido que me lo cuente con sus palabras, sin prisa.
 *"9월 마지막 목요일"이라고 적습니다. 그럼 서류에 대해 누가 도움을 제안했습니까? 본인 말로 천천히 들려주세요.*
 
-**62. FÁTIMA:** (en francés) Qui vous a proposé de l'aide pour les papiers? Racontez-le avec vos mots.
-*(프랑스어로) 서류에 대해 누가 도움을 제안했습니까? 당신의 말로 이야기해 주세요.*
+**62. FÁTIMA:** (despacio) ¿Quién le ofreció ayuda con los papeles? Cuéntelo con sus palabras.
+*(천천히) 서류에 대해 누가 도움을 제안했습니까? 당신의 말로 이야기해 주세요.*
 
-**63. IBRAHIMA:** (en francés) Un homme qu'on appelait «le monsieur des guichets». Il ne donnait jamais son nom. Il disait: «Pour le prix d'un billet de bus, je vous trouve une feuille officielle».
-*(프랑스어로) "창구 아저씨"라고 불리던 남자였습니다. 이름은 절대 말하지 않았어요. "버스표 값으로 공식 문서 한 장을 구해 주겠다"고 했습니다.*
+**63. IBRAHIMA:** (con acento, despacio) Un hombre al que llamaban «el señor de las ventanillas». Nunca daba su nombre. Decía: «Por el precio de un billete de autobús le consigo un papel oficial».
+*(억양이 있는 스페인어로, 천천히) "창구의 남자"라고 불리던 사람이었습니다. 이름은 절대 말하지 않았어요. "버스표 값으로 공식 서류 한 장을 구해 주겠다"고 했습니다.*
 
 **64. FÁTIMA:** Habla de un hombre al que llamaban «el señor de las ventanillas». Nunca decía su nombre. Ofrecía conseguirle un papel oficial por el precio de un billete de autobús.
 *"창구의 남자"라고 불리던 사람이라고 합니다. 이름은 말하지 않았고, 버스표 값으로 공식 서류를 구해 주겠다고 했대요.*
@@ -234,8 +234,8 @@
 **65. MARIO:** Pregúntele con calma cuánto pagó al final, porque un precio que sube sin explicación también deja huella en el papel.
 *결국 얼마를 냈는지 차분히 물어봐 주세요. 이유 없이 오르는 가격도 서류에 흔적을 남기니까요.*
 
-**66. IBRAHIMA:** (en francés) Au début, c'était peu. Ensuite, chaque fois qu'on me demandait un tampon, le chiffre changeait. J'ai payé quatre-vingt-dix mille francs la première fois et le double la deuxième.
-*(프랑스어로) 처음엔 적었습니다. 그다음엔 도장을 요구할 때마다 금액이 바뀌었고요. 처음에 9만 프랑을 냈고 두 번째에는 두 배를 냈습니다.*
+**66. IBRAHIMA:** (con acento, despacio) Al principio, poco. Luego, cada vez que me pedían un sello, la cifra cambiaba. Pagué noventa mil francos la primera vez y el doble la segunda.
+*(억양이 있는 스페인어로, 천천히) 처음엔 적었습니다. 그다음엔 도장을 요구할 때마다 금액이 바뀌었고요. 처음에 9만 프랑을 냈고 두 번째에는 두 배를 냈습니다.*
 
 **67. FÁTIMA:** Al principio fue poco. Después, cada vez que pedían un sello, la cifra cambiaba. Pagó noventa mil francos la primera vez y el doble la segunda.
 *처음엔 적었대요. 그 뒤로 도장을 요구할 때마다 금액이 바뀌었고, 처음에 9만 프랑을, 두 번째에 그 두 배를 냈다고 합니다.*
@@ -243,11 +243,11 @@
 **68. DANI:** ¿Le dieron algún recibo, aunque fuera una nota a mano? Para nosotros un recibo, ★por pequeño que sea, demuestra que hubo un pago.
 *영수증이나 손으로 쓴 메모라도 받았나요? 저희에게는 아무리 작은 영수증도 지불이 있었음을 증명해 주거든요.*
 
-**69. FÁTIMA:** (en francés) Avez-vous reçu un reçu ou un petit papier écrit à la main?
-*(프랑스어로) 영수증이나 손으로 쓴 작은 종이를 받으셨습니까?*
+**69. FÁTIMA:** (despacio) ¿Le dieron un recibo o un papelito escrito a mano?
+*(천천히) 영수증이나 손으로 쓴 작은 종이를 받으셨습니까?*
 
-**70. IBRAHIMA:** (en francés) Oui. Un petit morceau de papier plié en quatre, avec une date et deux lettres. Je l'ai gardé dans le livre de mon fils, entre deux pages.
-*(프랑스어로) 네. 네 번 접은 작은 종이에 날짜와 글자 두 개가 적혀 있었어요. 아들의 책 두 쪽 사이에 끼워 보관했습니다.*
+**70. IBRAHIMA:** (con acento, despacio) Sí. Un papelito doblado en cuatro, con una fecha y dos letras. Lo guardé en el libro de mi hijo, entre dos páginas.
+*(억양이 있는 스페인어로, 천천히) 네. 네 번 접은 작은 종이에 날짜와 글자 두 개가 적혀 있었어요. 아들의 책 두 쪽 사이에 끼워 보관했습니다.*
 
 **71. FÁTIMA:** Dice que sí: un papelito doblado en cuatro, con una fecha y dos letras, que guardó entre dos páginas de un libro de su hijo.
 *네, 네 번 접은 작은 종이에 날짜와 글자 두 개가 있었고, 아들의 책 두 쪽 사이에 끼워 두었다고 합니다.*
@@ -255,8 +255,8 @@
 **72. MARIO:** ¿Dos letras? ¿Cuáles eran? Le pido que no las adivine si no está seguro; con una duda honesta me basta.
 *글자 두 개요? 뭐였습니까? 확실하지 않으면 짐작하지 말아 주세요. 솔직한 의심이면 충분합니다.*
 
-**73. IBRAHIMA:** (en francés) Un «Z» et un «R», je crois. Le «Z» était grand, le «R», petit. Ça ne ressemblait pas à une écriture normale.
-*(프랑스어로) "Z"와 "R"이었던 것 같아요. Z는 크고 R은 작았습니다. 보통 글씨 같지 않았어요.*
+**73. IBRAHIMA:** (con acento, despacio) Una «Z» y una «R», creo. La «Z» era grande, la «R», pequeña. No parecía una letra normal.
+*(억양이 있는 스페인어로, 천천히) "Z"와 "R"이었던 것 같아요. Z는 크고 R은 작았습니다. 보통 글씨 같지 않았어요.*
 
 **74. FÁTIMA:** Cree que eran una «Z» y una «R». La «Z» grande y la «R» pequeña. Añade que no parecía una letra normal.
 *Z와 R이었던 것 같답니다. Z는 크고 R은 작았고, 평범한 글씨 같지 않았대요.*
@@ -267,8 +267,8 @@
 **76. MARIO:** Lo anoto y ★no me precipito. Una letra repetida es una pregunta, no una respuesta. Pregúntele si conserva todavía ese papelito.
 *적어 두되 서두르지 않겠습니다. 반복되는 글자는 답이 아니라 질문이에요. 그 종이를 아직 가지고 있는지 물어봐 주세요.*
 
-**77. IBRAHIMA:** (en francés) Je l'ai ici. Dans la poche intérieure. Je ne l'ai montré à personne.
-*(프랑스어로) 여기 있습니다. 안쪽 주머니에요. 아무에게도 보여 주지 않았습니다.*
+**77. IBRAHIMA:** (con acento, despacio) Lo tengo aquí. En el bolsillo interior. No se lo he enseñado a nadie.
+*(억양이 있는 스페인어로, 천천히) 여기 있습니다. 안쪽 주머니에요. 아무에게도 보여 주지 않았습니다.*
 
 **78. FÁTIMA:** Lo tiene aquí, en el bolsillo interior, y no se lo ha enseñado a nadie.
 *여기 안주머니에 있고 아무에게도 보여 주지 않았답니다.*
@@ -280,11 +280,11 @@
 **79. MARIO:** Dígale que no hace falta que nos lo entregue. Podemos fotografiarlo sobre la mesa, delante de él, y devolvérselo en el momento.
 *우리에게 줄 필요는 없다고 전해 주세요. 그의 앞에서 탁자 위에 놓고 사진을 찍은 뒤 바로 돌려드릴 수 있습니다.*
 
-**80. FÁTIMA:** (en francés) Vous n'avez pas à nous le donner. On peut le photographier ici et vous le rendre tout de suite.
-*(프랑스어로) 저희에게 주실 필요는 없습니다. 여기서 사진을 찍고 바로 돌려드릴 수 있습니다.*
+**80. FÁTIMA:** (despacio) No tiene que dárnoslo. Podemos fotografiarlo aquí y devolvérselo enseguida.
+*(천천히) 저희에게 주실 필요는 없습니다. 여기서 사진을 찍고 바로 돌려드릴 수 있습니다.*
 
-**81. IBRAHIMA:** (en francés) D'accord. C'est la seule preuve que j'ai de ce que j'ai payé. Je veux qu'elle reste à moi.
-*(프랑스어로) 좋습니다. 제가 낸 돈에 대해 가진 유일한 증거예요. 제 것으로 남았으면 합니다.*
+**81. IBRAHIMA:** (con acento, despacio) De acuerdo. Es la única prueba que tengo de lo que pagué. Quiero que siga siendo mía.
+*(억양이 있는 스페인어로, 천천히) 좋습니다. 제가 낸 돈에 대해 가진 유일한 증거예요. 제 것으로 남았으면 합니다.*
 
 **82. DANI:** (en voz baja) Hecho. Cuatro fotos con una regla al lado para que se vea el tamaño, y la hora de cada una anotada en el registro.
 *(낮은 목소리로) 됐어요. 크기가 보이도록 자를 옆에 두고 네 장 찍었고, 각 시각을 기록부에 적었습니다.*
@@ -292,11 +292,11 @@
 **83. MARIO:** Gracias, Dani. Pregúntele ahora, con mucho respeto, dónde entregó el dinero y quién lo recibió, sin que nadie le sugiera una respuesta.
 *고마워요, 다니. 이제 아주 정중하게, 어디에서 돈을 건넸고 누가 받았는지 물어봐 주세요. 누구도 답을 암시하지 않고요.*
 
-**84. FÁTIMA:** (en francés) Où avez-vous remis l'argent et qui l'a reçu? Dites seulement ce dont vous êtes sûr.
-*(프랑스어로) 돈을 어디에서 건넸고 누가 받았습니까? 확실한 것만 말씀하세요.*
+**84. FÁTIMA:** (despacio) ¿Dónde entregó el dinero y quién lo recibió? Diga solo lo que tenga seguro.
+*(천천히) 돈을 어디에서 건넸고 누가 받았습니까? 확실한 것만 말씀하세요.*
 
-**85. IBRAHIMA:** (en francés) Dans un petit bureau, derrière une boutique de téléphones, à Casablanca. Il y avait un employé, un homme jeune, qui comptait et recomptait, et au fond un patron que je n'ai vu que de dos.
-*(프랑스어로) 카사블랑카 휴대전화 가게 뒤쪽 작은 사무실이었습니다. 직원 한 명, 젊은 남자가 계속 돈을 세었고 안쪽에는 등만 본 사장이 있었어요.*
+**85. IBRAHIMA:** (con acento, despacio) En una oficina pequeña, detrás de una tienda de teléfonos, en Casablanca. Había un empleado joven que contaba y volvía a contar el dinero y, al fondo, un jefe al que solo vi de espaldas.
+*(억양이 있는 스페인어로, 천천히) 카사블랑카 휴대전화 가게 뒤쪽 작은 사무실이었습니다. 직원 한 명, 젊은 남자가 계속 돈을 세었고 안쪽에는 등만 본 사장이 있었어요.*
 
 **86. FÁTIMA:** Fue en una oficina pequeña, detrás de una tienda de teléfonos, en Casablanca. Había un empleado joven que contaba el dinero y, al fondo, un jefe al que solo vio de espaldas.
 *카사블랑카의 휴대전화 가게 뒤 작은 사무실이었고, 돈을 세는 젊은 직원과 안쪽의 등만 본 사장이 있었다고 합니다.*
@@ -304,8 +304,8 @@
 **87. MARIO:** Una tienda de teléfonos en Casablanca. Pregúntele si recuerda el nombre del barrio o de la calle, aunque sea una referencia: una mezquita, una panadería.
 *카사블랑카의 휴대전화 가게요. 동네나 거리 이름을 기억하는지, 모스크나 빵집 같은 기준점이라도 물어봐 주세요.*
 
-**88. IBRAHIMA:** (en francés) Il y avait une pharmacie verte en face, et un grand panneau avec un lion. C'est tout. Je ne veux pas inventer un nom de rue.
-*(프랑스어로) 맞은편에 초록색 약국이 있었고 사자 그림이 있는 큰 간판이 있었습니다. 그게 전부예요. 거리 이름을 지어내고 싶지 않습니다.*
+**88. IBRAHIMA:** (con acento, despacio) Enfrente había una farmacia verde y un cartel grande con un león. Eso es todo. No quiero inventar el nombre de una calle.
+*(억양이 있는 스페인어로, 천천히) 맞은편에 초록색 약국이 있었고 사자 그림이 있는 큰 간판이 있었습니다. 그게 전부예요. 거리 이름을 지어내고 싶지 않습니다.*
 
 **89. FÁTIMA:** Dice que enfrente había una farmacia verde y un cartel grande con un león. Nada más. No quiere inventarse el nombre de una calle.
 *맞은편에 초록 약국과 사자가 그려진 큰 간판이 있었고 그게 전부라고 합니다. 거리 이름을 지어내고 싶지 않대요.*
@@ -313,11 +313,11 @@
 **90. MARIO:** Es la mejor respuesta que podía darme: lo que sabe, lo dice; lo que no sabe, lo deja vacío. Dígale que eso hace su declaración más fuerte, no más débil.
 *그건 제가 들을 수 있는 최고의 답입니다. 아는 건 말하고 모르는 건 비워 두니까요. 그게 진술을 약하게 하는 게 아니라 강하게 만든다고 전해 주세요.*
 
-**91. FÁTIMA:** (en francés) Votre honnêteté rend votre déclaration plus solide, pas plus faible.
-*(프랑스어로) 당신의 정직함이 진술을 약하게 하는 게 아니라 더 단단하게 만듭니다.*
+**91. FÁTIMA:** (despacio) Su sinceridad hace que su declaración sea más sólida, no más débil.
+*(천천히) 당신의 정직함이 진술을 약하게 하는 게 아니라 더 단단하게 만듭니다.*
 
-**92. IBRAHIMA:** (en francés) Mon père disait toujours: un homme qui ne ment pas n'a pas besoin d'une bonne mémoire.
-*(프랑스어로) 아버지는 늘 말씀하셨어요. 거짓말하지 않는 사람은 좋은 기억력이 필요 없다고요.*
+**92. IBRAHIMA:** (con acento, despacio) Mi padre decía siempre: el hombre que no miente no necesita una buena memoria.
+*(억양이 있는 스페인어로, 천천히) 아버지는 늘 말씀하셨어요. 거짓말하지 않는 사람은 좋은 기억력이 필요 없다고요.*
 
 **93. LOURDES:** Qué buen refrán. Lo copiaré en la pared del despacho, junto al cartel de la mesa de los plazos.
 *좋은 속담이네요. 사무실 벽, 기한표 옆에 베껴 붙여야겠어요.*
@@ -372,17 +372,17 @@
 
 ## 장면 8 — 같은 방 (화요일 12:30)
 
-**108. FÁTIMA:** (en francés) Voulez-vous continuer? Vous pouvez aussi arrêter ici et revenir demain.
-*(프랑스어로) 계속하시겠습니까? 여기서 멈추고 내일 다시 오셔도 됩니다.*
+**108. FÁTIMA:** (despacio) ¿Quiere continuar? También puede parar aquí y volver mañana.
+*(천천히) 계속하시겠습니까? 여기서 멈추고 내일 다시 오셔도 됩니다.*
 
-**109. IBRAHIMA:** (en francés) Je continue. Il reste une chose que j'ai gardée pour la fin, parce qu'elle est difficile à dire.
-*(프랑스어로) 계속하겠습니다. 마지막으로 남겨 둔 게 하나 있어요. 말하기 어려워서요.*
+**109. IBRAHIMA:** (con acento, despacio) Continúo. Queda una cosa que he guardado para el final, porque es difícil de decir.
+*(억양이 있는 스페인어로, 천천히) 계속하겠습니다. 마지막으로 남겨 둔 게 하나 있어요. 말하기 어려워서요.*
 
 **110. MARIO:** Dígale que no tiene que contarnos nada que no quiera; pero si decide hacerlo, aquí hay tiempo, agua y un oído que no juzga.
 *원하지 않는 건 말하지 않아도 된다고, 하지만 말하기로 하면 여기에 시간과 물과 판단하지 않는 귀가 있다고 전해 주세요.*
 
-**111. IBRAHIMA:** (en francés) Chaque fois que je payais, l'employé jeune ouvrait un cahier. Un cahier blanc, à couverture souple, avec un élastique rouge. Il écrivait une ligne et il me faisait signer à côté.
-*(프랑스어로) 돈을 낼 때마다 젊은 직원이 공책을 열었어요. 부드러운 표지에 빨간 고무줄이 달린 하얀 공책이었습니다. 한 줄을 적고 그 옆에 저에게 서명을 하게 했죠.*
+**111. IBRAHIMA:** (con acento, despacio) Cada vez que pagaba, el empleado joven abría un cuaderno. Un cuaderno blanco, de tapa blanda, con una goma roja. Escribía una línea y me hacía firmar al lado.
+*(억양이 있는 스페인어로, 천천히) 돈을 낼 때마다 젊은 직원이 공책을 열었어요. 부드러운 표지에 빨간 고무줄이 달린 하얀 공책이었습니다. 한 줄을 적고 그 옆에 저에게 서명을 하게 했죠.*
 
 **112. FÁTIMA:** Dice que cada vez que pagaba, el empleado joven abría un cuaderno blanco, de tapa blanda y con una goma roja. Escribía una línea y le hacía firmar al lado.
 *돈을 낼 때마다 젊은 직원이 빨간 고무줄이 달린 부드러운 표지의 하얀 공책을 열어 한 줄을 적고 그 옆에 서명하게 했다고 합니다.*
@@ -393,8 +393,8 @@
 **114. MARIO:** Lo sé. Pero no interrumpimos. Pregúntele si pudo leer algo de lo que escribían en ese cuaderno, aunque fuera una palabra.
 *알아. 하지만 끊지 않는다. 그 공책에 적힌 것 중에 한 단어라도 읽을 수 있었는지 물어봐 주세요.*
 
-**115. IBRAHIMA:** (en francés) Des noms, mais pas les noms: des initiales, des dates et des numéros de vol. Je me suis vu écrit comme «T», avec le jour de mon départ.
-*(프랑스어로) 이름들이었지만 이름 그대로는 아니었고 약호와 날짜와 항공편 번호였습니다. 저는 "T"로 적혀 있었고 출발일이 함께 있었어요.*
+**115. IBRAHIMA:** (con acento, despacio) Nombres, pero no los nombres: iniciales, fechas y números de vuelo. Me vi escrito como «T», con el día de mi salida.
+*(억양이 있는 스페인어로, 천천히) 이름들이었지만 이름 그대로는 아니었고 약호와 날짜와 항공편 번호였습니다. 저는 "T"로 적혀 있었고 출발일이 함께 있었어요.*
 
 **116. FÁTIMA:** Eran nombres, pero no exactamente: iniciales, fechas y números de vuelo. A él lo apuntaron como «T», con el día de su salida.
 *이름이지만 이름 그대로는 아니고 약호와 날짜, 항공편 번호였다고 합니다. 그는 "T"로 적혔고 출발일이 함께 있었대요.*
@@ -405,8 +405,8 @@
 **118. LOURDES:** No lo sabemos todavía y nadie debe afirmarlo en voz alta. Una pregunta así no puede responderla un testigo; la responde un perito calígrafo.
 *아직은 모르고 누구도 소리 내어 단정하면 안 돼요. 그런 질문은 증인이 아니라 필적 감정인이 답합니다.*
 
-**119. IBRAHIMA:** (en francés) Je ne sais pas où est ce cahier blanc. Mais je sais qu'on le rangeait chaque soir dans un sac à dos gris, et que le sac partait avec le jeune homme.
-*(프랑스어로) 그 하얀 공책이 어디에 있는지는 모릅니다. 하지만 매일 저녁 회색 배낭에 넣었고 그 배낭은 젊은 직원과 함께 떠났다는 건 압니다.*
+**119. IBRAHIMA:** (con acento, despacio) No sé dónde está ese cuaderno blanco. Pero sé que lo guardaban cada tarde en una mochila gris, y que la mochila se iba con el joven.
+*(억양이 있는 스페인어로, 천천히) 그 하얀 공책이 어디에 있는지는 모릅니다. 하지만 매일 저녁 회색 배낭에 넣었고 그 배낭은 젊은 직원과 함께 떠났다는 건 압니다.*
 
 **120. FÁTIMA:** No sabe dónde está el cuaderno blanco. Sí sabe que cada tarde lo guardaban en una mochila gris y que la mochila se iba con el chico joven.
 *하얀 공책이 어디 있는지는 모르지만 매일 오후 회색 배낭에 넣었고 배낭은 젊은 직원과 함께 떠났다는 건 안다고 합니다.*
@@ -414,21 +414,21 @@
 **121. MARIO:** Con eso me basta por hoy. Dígale que ha hecho algo muy valioso: ha convertido un recuerdo en un dato que otros pueden comprobar.
 *오늘은 그걸로 충분합니다. 그는 아주 값진 일을 했다고, 기억을 다른 사람이 확인할 수 있는 자료로 바꿨다고 전해 주세요.*
 
-**122. IBRAHIMA:** (en francés) Merci. Je n'ai pas eu l'impression d'être un numéro. C'est rare.
-*(프랑스어로) 감사합니다. 번호처럼 취급받는다는 느낌이 들지 않았어요. 드문 일입니다.*
+**122. IBRAHIMA:** (con acento, despacio) Gracias. No he tenido la impresión de ser un número. Es raro.
+*(억양이 있는 스페인어로, 천천히) 감사합니다. 번호처럼 취급받는다는 느낌이 들지 않았어요. 드문 일입니다.*
 
 ---
 
 ## 장면 9 — 센터 사무실 (화요일 13:45)
 
-**123. LOURDES:** Vamos a leerle el acta completa, frase por frase, en francés. Si cambia una palabra, la cambiamos; si quiere borrar una línea, la borramos.
-*조서 전체를 프랑스어로 한 줄씩 읽어 드릴 겁니다. 단어 하나를 바꾸고 싶으면 바꾸고, 한 줄을 지우고 싶으면 지울 거예요.*
+**123. LOURDES:** Vamos a leerle el acta completa, frase por frase y despacio. Si cambia una palabra, la cambiamos; si quiere borrar una línea, la borramos.
+*조서 전체를 한 줄씩 천천히 읽어 드릴 겁니다. 단어 하나를 바꾸고 싶으면 바꾸고, 한 줄을 지우고 싶으면 지울 거예요.*
 
-**124. FÁTIMA:** Yo leeré el texto en español y después la versión francesa en voz alta, y el testigo firmará solo la versión que haya entendido.
-*제가 스페인어 본문을 읽고 이어서 프랑스어 번역을 소리 내어 읽겠습니다. 증인은 자기가 이해한 판본에만 서명할 거예요.*
+**124. FÁTIMA:** Yo leeré el texto oficial en voz alta y después una versión con palabras más sencillas, y el testigo firmará solo la versión que haya entendido.
+*제가 공식 본문을 소리 내어 읽고 이어서 더 쉬운 말로 된 판본을 읽겠습니다. 증인은 자기가 이해한 판본에만 서명할 거예요.*
 
-**125. DANI:** ¿Y si queda una duda entre la versión francesa y la española?
-*프랑스어본과 스페인어본 사이에 의문이 남으면요?*
+**125. DANI:** ¿Y si queda una duda entre la versión sencilla y la oficial?
+*쉬운 판본과 공식 판본 사이에 의문이 남으면요?*
 
 **126. FÁTIMA:** Se escribe una nota al margen: «traducción discutida, ver audio». Así nadie puede decir luego que el testigo firmó algo que no leyó.
 *여백에 "번역 논의됨, 녹음 참조"라고 적습니다. 그래야 나중에 증인이 읽지 않은 걸 서명했다고 아무도 말하지 못해요.*

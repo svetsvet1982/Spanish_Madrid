@@ -168,8 +168,8 @@
 
 ## 장면 4 — 마드리드→바르셀로나, 전화 (같은 날 13:10)
 
-**43. LAIA:** Bon dia, Mario. O buenas tardes, ya no sé qué hora es. Llevo dos días contestando llamadas de gente que me llama traidora y gente que me llama heroína. Y, ★huelga decir, los dos grupos son los mismos que no han leído el texto entero.
-*봉 디아, 마리오. 아니면 안녕하세요인가, 이제 몇 시인지도 모르겠네요. 이틀째 저를 배신자라고 부르는 사람들과 영웅이라고 부르는 사람들의 전화를 받고 있어요. 말할 필요도 없이 두 집단 모두 기사를 끝까지 읽지 않은 사람들이고요.*
+**43. LAIA:** Buenos días, Mario. O buenas tardes, ya no sé qué hora es. Llevo dos días contestando llamadas de gente que me llama traidora y gente que me llama heroína. Y, ★huelga decir, los dos grupos son los mismos que no han leído el texto entero.
+*안녕하세요, 마리오. 아니면 안녕하세요인가, 이제 몇 시인지도 모르겠네요. 이틀째 저를 배신자라고 부르는 사람들과 영웅이라고 부르는 사람들의 전화를 받고 있어요. 말할 필요도 없이 두 집단 모두 기사를 끝까지 읽지 않은 사람들이고요.*
 
 **44. MARIO:** Buenas tardes, Laia. ¿Y el periódico? ¿Resiste?
 *안녕하세요, 라이아. 신문사는요? 버팁니까?*
@@ -198,8 +198,8 @@
 **52. MARIO:** Tiene sentido. Mañana, si ves algo raro, el número que tienes sigue siendo válido. Dani contesta a cualquier hora.
 *일리가 있어요. 내일 이상한 걸 보면 갖고 있는 번호는 계속 유효해요. 다니가 아무 때나 받습니다.*
 
-**53. LAIA:** Perfecto. Gràcies, Mario. Descansa si puedes. Y pon el despertador a las cuatro, que lo sé yo y lo sabes tú.
-*좋아요. 그라시에스, 마리오. 가능하면 쉬어요. 그리고 알람은 네 시로 맞춰요. 나도 알고 당신도 알잖아요.*
+**53. LAIA:** Perfecto. Gracias, Mario. Descansa si puedes. Y pon el despertador a las cuatro, que lo sé yo y lo sabes tú.
+*좋아요. 고마워요, 마리오. 가능하면 쉬어요. 그리고 알람은 네 시로 맞춰요. 나도 알고 당신도 알잖아요.*
 
 
 ---

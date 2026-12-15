@@ -91,7 +91,7 @@
 **21. DANI:** ¿Nunca ha visto más de mil trescientos? Es que en cierto documento se habla de tres mil trescientos camiones diarios para el año que viene.
 *1,300대 이상은 본 적이 없다고요? 어떤 문서에는 내년에 하루 3,300대라고 쓰여 있어서요.*
 
-**22. WRONA:** Tres mil trescientos significaría que una cola de camiones llegaría desde aquí hasta la ciudad de Chełm. Dígame, señor, ¿ha visto usted alguna vez una cola así? Yo no, y llevo veintidós años aquí.
+**22. WRONA:** Tres mil trescientos significaría que una cola de camiones llegaría desde aquí hasta la ciudad de Chelm. Dígame, señor, ¿ha visto usted alguna vez una cola así? Yo no, y llevo veintidós años aquí.
 *3,300대면 화물차 줄이 여기서 헤움 시까지 이어진다는 뜻입니다. 말해 보세요, 그런 줄을 보신 적 있습니까? 저는 없습니다, 여기 22년째인데요.*
 
 **23. MARIO:** No vamos a discutir con usted la longitud de las colas, capitán. Solo queremos medir lo que existe, no lo que alguien necesite que exista.
@@ -192,8 +192,8 @@
 
 ## 장면 4 — 헤움 시내 장터 (금요일 13:30)
 
-**53. VENDEDORA:** Dzień dobry. Buenas tardes, señores. ¿Qué buscáis? Tengo manzanas, miel de tilo y salchichas ahumadas.
-*진도브리. 안녕하세요, 손님들. 뭘 찾으세요? 사과랑 보리수 꿀, 훈제 소시지가 있어요.*
+**53. VENDEDORA:** Buenas tardes, señores. ¿Qué buscáis? Tengo manzanas, miel de tilo y salchichas ahumadas.
+*안녕하세요, 손님들. 뭘 찾으세요? 사과랑 보리수 꿀, 훈제 소시지가 있어요.*
 
 **54. DANI:** La miel me interesa. ¿A cuánto está el tarro pequeño?
 *꿀이 궁금해요. 작은 병은 얼마예요?*
@@ -228,8 +228,8 @@
 **64. MARIO:** En efectivo, que hoy la tarjeta no está de humor. Aquí tiene cincuenta, y quédese con lo que sobra, que usted nos ha atendido muy bien.
 *현금으로 낼게요, 오늘 카드는 기분이 안 좋은가 보네요. 여기 50즐로티요, 남는 건 가지세요, 잘 응대해 주셨으니까요.*
 
-**65. VENDEDORA:** Dziękuję bardzo. Gracias a vosotros. Y si volvéis mañana, os guardo una bolsa de frambuesas, que acaban de llegar.
-*젠쿠예 바르조. 감사합니다. 내일 또 오시면 방금 들어온 산딸기 한 봉지 챙겨 둘게요.*
+**65. VENDEDORA:** Muchas gracias. Gracias a vosotros. Y si volvéis mañana, os guardo una bolsa de frambuesas, que acaban de llegar.
+*정말 감사합니다. 감사합니다. 내일 또 오시면 방금 들어온 산딸기 한 봉지 챙겨 둘게요.*
 
 **66. DANI:** Yo prometo volver mañana, aunque sea solo por las frambuesas. Esta ciudad tiene un encanto que no esperaba.
 *저는 내일 또 올게요, 산딸기 때문만이라도요. 이 도시는 기대하지 않았던 매력이 있어요.*

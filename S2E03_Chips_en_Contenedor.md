@@ -12,7 +12,7 @@
 |---|---|
 | **MARIO** 마리오 이바녜스 | 38세, CNI 요원, 감사 연락관 신분 |
 | **MERITXELL** 메리첼 솔레르 | 항만청 계약 담당 |
-| **JORDI** 조르디 | Terminal Sud 야드 근무조장 (신규) |
+| **JORDI** 조르디 | Terminal Sur 야드 근무조장 (신규) |
 | **ELENA** 엘레나 | 계근대(저울) 담당 직원 (신규) |
 | **VENDEDORA** 상인 | 보케리아 시장 과일·견과 가게 주인 |
 | **DANI** 다니 | CNI 후배 요원 (전화) |
@@ -61,7 +61,7 @@
 
 ---
 
-## 장면 2 — Terminal Sud, 정문 (수요일 08:40)
+## 장면 2 — Terminal Sur, 정문 (수요일 08:40)
 
 **13. MERITXELL:** Puntual. Eso es raro en el puerto.
 *시간 잘 지키시네요. 항구에선 드문 일이에요.*
@@ -72,7 +72,7 @@
 **15. MERITXELL:** Le presento a Jordi, jefe de turno de la explanada. Él le acompañará todo el día.
 *야드 근무조장 조르디를 소개합니다. 오늘 하루 동행할 거예요.*
 
-**16. JORDI:** Bon dia. Encantado. Primero, lo primero: ★es obligatorio llevar casco. Y este chaleco.
+**16. JORDI:** Buenos días. Encantado. Primero, lo primero: ★es obligatorio llevar casco. Y este chaleco.
 *안녕하세요. 반갑습니다. 우선 첫째, 헬멧 착용은 의무입니다. 그리고 이 조끼도요.*
 
 **17. MARIO:** ¿Es ★chaleco reflectante o chaleco de payaso?
@@ -105,7 +105,7 @@
 
 ---
 
-## 장면 3 — Terminal Sud, 계근대 (수요일 09:15)
+## 장면 3 — Terminal Sur, 계근대 (수요일 09:15)
 
 > 🕵️ 첩보 기술: **중량·서류 대조** — 서류에 적힌 중량(신고)과 저울에 찍힌 중량(실측)을 컨테이너 번호별로 나란히 적는다.
 
@@ -166,7 +166,7 @@
 
 ---
 
-## 장면 4 — Terminal Sud, 야드 (수요일 10:00)
+## 장면 4 — Terminal Sur, 야드 (수요일 10:00)
 
 **44. JORDI:** Aquí tiene la explanada. Mire con calma.
 *야드입니다. 천천히 보세요.*
@@ -216,7 +216,7 @@
 
 ---
 
-## 장면 5 — Terminal Sud, 야드 사무실 (수요일 10:50)
+## 장면 5 — Terminal Sur, 야드 사무실 (수요일 10:50)
 
 **59. ELENA:** Aquí tiene los pesajes. Quinientas treinta y dos líneas.
 *계량 기록입니다. 오백삼십이 줄이에요.*
@@ -266,7 +266,7 @@
 
 ---
 
-## 장면 6 — Terminal Sud, 회의실 (수요일 11:40)
+## 장면 6 — Terminal Sur, 회의실 (수요일 11:40)
 
 **74. MARIO:** (solo) Veamos la primera columna. El contenedor uno declaraba dieciocho mil cuatrocientos kilos y la báscula marcó dieciocho mil trescientos, así que todo parece normal.
 *(혼잣말) 첫 번째 열을 보자. 1번 컨테이너는 18,400킬로로 신고됐고 저울에는 18,300킬로가 찍혔으니 정상으로 보인다.*
@@ -415,8 +415,8 @@
 
 ## 장면 9 — 바르셀로나, 호텔 407호 (수요일 22:40)
 
-**118. LUCÍA:** (mensaje) «¿Primer informe de Terminal Sud? Sin adjetivos».
-*(문자) "Terminal Sud 첫 보고? 형용사 없이."*
+**118. LUCÍA:** (mensaje) «¿Primer informe de Terminal Sur? Sin adjetivos».
+*(문자) "Terminal Sur 첫 보고? 형용사 없이."*
 
 **119. MARIO:** (mensaje) «He revisado cincuenta y tres pesajes: cincuenta y dos están dentro del margen y solo uno no lo está, el contenedor treinta y siete».
 *(문자) "계량 오십삼 건을 검토했습니다. 오십이 건은 오차 범위 안이고, 딱 한 건, 37번 컨테이너만 아닙니다."*

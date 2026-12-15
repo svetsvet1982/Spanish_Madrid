@@ -143,14 +143,14 @@
 **36. INÉS:** Y muchas veces lo más valioso. Bien, ★sin más dilación vamos a verlo. Dejen los folios sobre la mesa, uno junto a otro, que primero los miro sin leer, solo para entender cómo está escrito el conjunto.
 *그리고 가끔은 가장 소중하죠. 자, 지체 없이 봅시다. 낱장을 탁자에 나란히 놓으세요. 먼저 읽지 않고 전체가 어떻게 쓰였는지만 이해하려고 보겠어요.*
 
-**37. INÉS:** Mmm. Aquí tengo tres letras distintas en la copia de Ceuta y dos en la de Dakar. Hay un margen en francés a lápiz, en el folio diecisiete de Dakar, y dice: «voir cl. 9.3 — Z d'accord». ¿Tienen alguna idea de a qué se refiere la «cl.»?
-*음. 세우타 사본에는 필체가 세 가지, 다카르 사본에는 두 가지네요. 다카르 17쪽에 연필로 쓴 프랑스어 여백 주석이 있는데 "voir cl. 9.3 — Z d'accord"라고 되어 있어요. "cl."이 무엇을 가리키는지 짐작되시나요?*
+**37. INÉS:** Mmm. Aquí tengo tres letras distintas en la copia de Ceuta y dos en la de Dakar. Hay un margen a lápiz, en el folio diecisiete de Dakar, con una letra que no es la del resto, y dice: «ver cl. 9.3 — Z conforme». ¿Tienen alguna idea de a qué se refiere la «cl.»?
+*음. 세우타 사본에는 필체가 세 가지, 다카르 사본에는 두 가지네요. 다카르 17쪽에 나머지와 다른 필체로 연필로 쓴 여백 주석이 있는데 "ver cl. 9.3 — Z conforme"라고 되어 있어요. "cl."이 무엇을 가리키는지 짐작되시나요?*
 
-**38. MARIO:** Ninguna que quiera afirmar todavía. Puede ser «clause», «classeur», «client»... La dejo como la encontró, con su duda.
-*아직은 단정하고 싶은 게 없습니다. "clause"일 수도, "classeur"나 "client"일 수도 있죠. 발견한 그대로, 의문과 함께 두세요.*
+**38. MARIO:** Ninguna que quiera afirmar todavía. Puede ser «cláusula», «clasificador», «cliente»... La dejo como la encontró, con su duda.
+*아직은 단정하고 싶은 게 없습니다. "cláusula"(조항)일 수도, "clasificador"(분류철)나 "cliente"(고객)일 수도 있죠. 발견한 그대로, 의문과 함께 두세요.*
 
-**39. INÉS:** Así lo haré. La traduciré como «véase cl. 9.3 — Z conforme» y pondré una nota diciendo que «cl.» puede ser abreviatura de «clause», «cláusula», pero que el original no lo desarrolla.
-*그렇게 하겠습니다. "véase cl. 9.3 — Z conforme"로 번역하고, "cl."은 "clause", 즉 "cláusula"의 약어일 수 있으나 원문이 풀어 쓰지 않았다는 주석을 달게요.*
+**39. INÉS:** Así lo haré. La transcribiré tal cual, «ver cl. 9.3 — Z conforme», y pondré una nota diciendo que «cl.» puede ser abreviatura de «cláusula», pero que el original no lo desarrolla.
+*그렇게 하겠습니다. 그대로 옮겨 "ver cl. 9.3 — Z conforme"라고 적고, "cl."은 "cláusula"의 약어일 수 있으나 원문이 풀어 쓰지 않았다는 주석을 달게요.*
 
 **40. DANI:** Eso es exactamente lo que necesitamos. Una duda anotada, sin convertirla en una conclusión.
 *바로 우리가 필요한 거예요. 결론으로 바꾸지 않은, 기록된 의문이요.*
@@ -413,8 +413,8 @@
 **118. PRESENTADOR:** (televisión) ...y en el ámbito internacional, el texto consolidado del Acuerdo de Cooperación Fronteriza del Sur ha sido presentado esta mañana a las delegaciones. Según la versión final, el artículo nueve incorpora un nuevo apartado, el 9.3, que regula la autorización de operadores logísticos en puertos de frontera...
 *(텔레비전) ...국제 소식입니다. 남부 국경 협력 협정의 통합본이 오늘 아침 각국 대표단에 제출됐습니다. 최종본에 따르면 제9조에 새 항인 9.3이 추가돼 국경 항만의 물류 사업자 허가를 규정합니다...*
 
-**119. MARIO:** (para sí) Cláusula nueve, apartado tres. «Voir cl. 9.3 — Z d'accord.» Lo escribió alguien en un margen de Dakar mucho antes de que esa cláusula existiera en el texto público.
-*(혼잣말) 제9조 3항. "Voir cl. 9.3 — Z d'accord." 그 조항이 공개 문서에 존재하기 훨씬 전에 누군가 다카르의 여백에 썼다.*
+**119. MARIO:** (para sí) Cláusula nueve, apartado tres. «Ver cl. 9.3 — Z conforme.» Lo escribió alguien en un margen de Dakar mucho antes de que esa cláusula existiera en el texto público.
+*(혼잣말) 제9조 3항. "Ver cl. 9.3 — Z conforme." 그 조항이 공개 문서에 존재하기 훨씬 전에 누군가 다카르의 여백에 썼다.*
 
 **120. MARTA:** ¿Qué pasa, Mario? Te has quedado blanco, como si hubieras visto pasar a alguien por la pantalla.
 *무슨 일이야, 오빠? 화면에 누가 지나가는 걸 본 것처럼 얼굴이 하얘졌어.*
@@ -432,8 +432,8 @@
 **123. DANI:** (teléfono) No hace falta que mire, Mario. Ya te dije el viernes que el artículo nueve termina en el 9.2. Pero vi la noticia hace una hora y me quedé helado.
 *(전화) 볼 필요 없어요, 마리오. 금요일에 제9조는 9.2항에서 끝난다고 말했잖아요. 하지만 한 시간 전에 뉴스를 보고 얼어붙었어요.*
 
-**124. MARIO:** (teléfono) La nota de Dakar, la de la traductora: «voir cl. 9.3 — Z d'accord». Alguien conocía esa cláusula antes que el público.
-*(전화) 다카르의 그 주석, 번역가가 번역한 "voir cl. 9.3 — Z d'accord". 누군가 대중보다 먼저 그 조항을 알고 있었어.*
+**124. MARIO:** (teléfono) La nota de Dakar, la que transcribió la traductora: «ver cl. 9.3 — Z conforme». Alguien conocía esa cláusula antes que el público.
+*(전화) 다카르의 그 주석, 번역가가 옮겨 적은 "ver cl. 9.3 — Z conforme". 누군가 대중보다 먼저 그 조항을 알고 있었어.*
 
 **125. DANI:** (teléfono) Eso o la numeración de un borrador previo. Tenemos que comparar las versiones, cada coma, cada plazo, cada anexo. Pero no creo que sea una casualidad.
 *(전화) 그게 아니면 이전 초안의 번호 체계일 수도 있죠. 버전을 비교해야 해요. 모든 쉼표, 기한, 부속서를요. 하지만 우연 같지는 않아요.*

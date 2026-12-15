@@ -400,7 +400,7 @@
 **114. FARMACÉUTICA:** Hay unas masticables sin receta; las que son más fuertes se venden ★con receta. Le doy las masticables y las tiritas. Son once euros con cuarenta.
 *처방전 없는 씹어 먹는 게 있고, 더 센 건 처방전으로만 팝니다. 씹는 것과 반창고로 드릴게요. 십일 유로 사십 센트입니다.*
 
-**115. MARIO:** Aquí tiene. Y, por favor, deme el ticket; mi jefe me pide justificar hasta el café de la máquina.
+**115. MARIO:** Aquí tiene. Y, por favor, deme el tique; mi jefe me pide justificar hasta el café de la máquina.
 *여기요. 그리고 영수증 꼭 주세요, 상사가 자판기 커피까지 정산하라고 해서요.*
 
 **116. FARMACÉUTICA:** Aquí está, y con el sello de la farmacia. Que se mejore y, sobre todo, que descanse.

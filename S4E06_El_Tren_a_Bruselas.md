@@ -305,11 +305,11 @@
 **83. MARIO:** Sí, pero en una cafetería de la planta baja, la que tiene las mesas junto a la pared. Y no en la que está justo enfrente de la puerta, que es la que llena de gente.
 *응, 하지만 일 층 카페로 가. 벽 쪽에 테이블이 있는 곳. 문 바로 맞은편 사람 많은 곳은 말고.*
 
-**84. CAMARERO:** Hola, bon dia. ¿Qué os pongo?
-*안녕하세요, 본 디아. 뭘 드릴까요?*
+**84. CAMARERO:** Hola, buenos días. ¿Qué os pongo?
+*안녕하세요, 좋은 아침입니다. 뭘 드릴까요?*
 
-**85. DANI:** Bon dia. Un cortado y un zumo de naranja natural. Y una botella de agua grande para el tren, por favor.
-*본 디아. 코르타도 하나, 생오렌지주스 하나요. 그리고 기차에서 마실 큰 물병 하나 부탁합니다.*
+**85. DANI:** Buenos días. Un cortado y un zumo de naranja natural. Y una botella de agua grande para el tren, por favor.
+*좋은 아침입니다. 코르타도 하나, 생오렌지주스 하나요. 그리고 기차에서 마실 큰 물병 하나 부탁합니다.*
 
 **86. CAMARERO:** Ahora mismo. ¿Un bocadillo de tortilla para el viaje? Os lo hago para llevar, que el tren a París no tiene mucho que ofrecer.
 *바로 드리죠. 여행용으로 토르티야 샌드위치는요? 포장해 드릴게요. 파리행 기차는 별로 줄 게 없거든요.*
@@ -411,8 +411,8 @@
 **115. MARIO:** Mirar las fotos y asentir. Es lo que hace la mitad de los turistas, y el que lo hace con convicción pasa por local.
 *사진을 보고 고개를 끄덕이는 거지. 관광객 절반이 하는 일이고 확신을 갖고 하는 사람은 현지인으로 통해.*
 
-**116. DANI:** (con acento francés exagerado) «Bonsoir, Monsieur. Un journal, s'il vous plaît». ¿Lo hago bien?
-*(과장된 프랑스어 억양으로) "봉수아르, 무슈. 잡지 하나 주세요." 잘하고 있나요?*
+**116. DANI:** (con acento francés exagerado) «Buenas tardes, señor. Un periódico, por favor». ¿Lo hago bien?
+*(과장된 프랑스어 억양으로) "안녕하세요, 선생님. 신문 하나 주세요." 잘하고 있나요?*
 
 **117. MARIO:** Como un estudiante de primero. Lo importante es que te entiendan, no que te aplaudan.
 *일 학년 학생 같아. 중요한 건 박수 받는 게 아니라 알아듣게 하는 거야.*

@@ -51,23 +51,23 @@
 
 ## 장면 2 — 택시 안 (목요일 08:20)
 
-**9. MOUSSA:** Bonjour, messieurs. ¿A dónde vamos? Hablo español un poco, porque mi hermano trabaja en Las Palmas y me enseñó con mensajes de voz. Si me equivoco, ustedes me corrigen sin problema.
+**9. MOUSSA:** Buenos días, señores. ¿A dónde vamos? Hablo español un poco, porque mi hermano trabaja en Las Palmas y me enseñó con mensajes de voz. Si me equivoco, ustedes me corrigen sin problema.
 *안녕하세요, 신사분들. 어디로 모실까요? 스페인어를 조금 합니다. 형이 라스팔마스에서 일해서 음성 메시지로 가르쳐 줬어요. 틀리면 부담 없이 고쳐 주세요.*
 
-**10. MARIO:** Bonjour, monsieur. Vamos a la calle de la Corniche, a una asociación que se llama Casa Teranga. ¿La conoce?
-*안녕하세요. 코르니슈 거리의 카사 테랑가라는 단체로 가려고 합니다. 아십니까?*
+**10. MARIO:** Buenos días, señor. Vamos al paseo marítimo, a una asociación que se llama Casa Teranga. ¿La conoce?
+*안녕하세요. 해안 산책로의 카사 테랑가라는 단체로 가려고 합니다. 아십니까?*
 
-**11. MOUSSA:** Claro que la conozco. Teranga quiere decir hospitalidad en wolof. Es la palabra más importante de mi país: cuando alguien llega a tu casa, le das de comer antes de preguntarle cómo se llama.
-*물론 압니다. 테랑가는 월로프어로 환대라는 뜻이에요. 우리나라에서 가장 중요한 말입니다. 누가 집에 오면 이름을 묻기 전에 먼저 먹을 걸 내주죠.*
+**11. MOUSSA:** Claro que la conozco. Su nombre quiere decir hospitalidad en mi lengua. Es la idea más importante de mi país: cuando alguien llega a tu casa, le das de comer antes de preguntarle cómo se llama.
+*물론 압니다. 그 이름은 우리말로 환대라는 뜻이에요. 우리나라에서 가장 중요한 생각입니다. 누가 집에 오면 이름을 묻기 전에 먼저 먹을 걸 내주죠.*
 
-**12. DANI:** Qué bonito. En España hacemos algo parecido, pero con las tapas. ¿Y cómo se saluda en wolof? Me gustaría decir algo a la gente de la asociación.
-*정말 아름답네요. 스페인에서도 비슷하게 하는데, 타파스로 합니다. 월로프어로는 어떻게 인사하죠? 단체 분들께 한마디 하고 싶어서요.*
+**12. DANI:** Qué bonito. En España hacemos algo parecido, pero con las tapas. ¿Y cómo se saluda aquí a la gente? Me gustaría decir algo a la gente de la asociación.
+*정말 아름답네요. 스페인에서도 비슷하게 하는데, 타파스로 합니다. 여기서는 사람들에게 어떻게 인사하죠? 단체 분들께 한마디 하고 싶어서요.*
 
-**13. MOUSSA:** «Nanga def» es «¿cómo estás?», y la respuesta es «maa ngi fi», que significa «aquí estoy». Y para dar las gracias se dice «jërëjëf», pero esa palabra tiene una ë que se escapa si uno no ha nacido aquí.
-*"낭가 데프"는 "어떻게 지내세요?"이고 대답은 "마 응기 피", "여기 있어요"라는 뜻이에요. 감사하다는 "저레제프"인데, 여기서 태어나지 않으면 ë 소리가 자꾸 빠져나갑니다.*
+**13. MOUSSA:** Aquí no se saluda con prisa. Primero se pregunta «¿cómo ha amanecido usted y cómo está su familia?», y se responde «aquí estoy, gracias a Dios». Y para dar las gracias se aprieta la mano y se mira a los ojos, que eso no se aprende con la lengua sino con la paciencia.
+*여기서는 서둘러 인사하지 않아요. 먼저 "잘 주무셨습니까, 가족은 잘 지내십니까?"라고 묻고 "신 덕분에 잘 있습니다"라고 답합니다. 감사할 땐 손을 꼭 잡고 눈을 바라보는데, 그건 혀가 아니라 인내로 배우는 거죠.*
 
-**14. MARIO:** Nanga def, maa ngi fi, jërëjëf. Me lo apunto, y ya me estoy equivocando con la tercera. ¿A esta hora siempre hay tanto tráfico?
-*낭가 데프, 마 응기 피, 저레제프. 적어 둡니다. 벌써 세 번째에서 틀리고 있네요. 이 시간엔 항상 이렇게 차가 막힙니까?*
+**14. MARIO:** ¿Cómo ha amanecido usted, cómo está su familia, aquí estoy, gracias a Dios. Me lo apunto, y ya me estoy equivocando con el orden. ¿A esta hora siempre hay tanto tráfico?
+*잘 주무셨습니까, 가족은 잘 지내십니까, 신 덕분에 잘 있습니다. 적어 둡니다. 벌써 순서를 틀리고 있네요. 이 시간엔 항상 이렇게 차가 막힙니까?*
 
 **15. MOUSSA:** Siempre. En Dakar el tráfico es como la vida: nadie sabe cuándo llega, pero todos llegan. ¿Quieren que les ponga música o prefieren silencio?
 *항상요. 다카르의 교통은 인생 같아요. 언제 도착할지는 아무도 모르지만 모두 도착하죠. 음악을 틀어 드릴까요, 조용한 게 좋으세요?*
@@ -78,8 +78,8 @@
 **17. MOUSSA:** Entonces les pongo a Youssou, que es lo que escucho cuando estoy contento y cuando estoy triste. Para las dos cosas sirve.
 *그럼 유수를 틀어 드리죠. 기쁠 때도 슬플 때도 듣는 노래입니다. 둘 다에 맞아요.*
 
-**18. MARIO:** Una pregunta más, monsieur Moussa. ¿Cuánto es la carrera hasta la Corniche? Prefiero saberlo antes de llegar.
-*한 가지 더 여쭙겠습니다, 무사 씨. 코르니슈까지 요금이 얼마입니까? 도착하기 전에 알아 두고 싶어서요.*
+**18. MARIO:** Una pregunta más, señor Moussa. ¿Cuánto es la carrera hasta el paseo marítimo? Prefiero saberlo antes de llegar.
+*한 가지 더 여쭙겠습니다, 무사 씨. 해안 산책로까지 요금이 얼마입니까? 도착하기 전에 알아 두고 싶어서요.*
 
 **19. MOUSSA:** Dos mil quinientos francos, y si me dicen que el viaje les ha gustado, me dan tres mil. Es una tarifa muy científica.
 *2,500프랑입니다. 여행이 마음에 드셨다고 하시면 3,000을 주시고요. 아주 과학적인 요금이죠.*
@@ -89,14 +89,14 @@
 
 ## 장면 3 — 카사 테랑가, 응접실 (목요일 09:00)
 
-**20. DIOUF:** Bienvenidos, señores. Soy Amadou Diouf, coordinador de Casa Teranga. Nanga def.
-*환영합니다, 신사분들. 카사 테랑가 조정관 아마두 디우프입니다. 낭가 데프.*
+**20. DIOUF:** Bienvenidos, señores. Soy Amadou Diouf, coordinador de Casa Teranga. ¿Cómo han amanecido?
+*환영합니다, 신사분들. 카사 테랑가 조정관 아마두 디우프입니다. 잘 주무셨습니까?*
 
-**21. MARIO:** Maa ngi fi, señor Diouf. Jërëjëf por recibirnos. Con la «ë» no he tenido mucha suerte, pero lo hemos practicado en el taxi.
-*마 응기 피, 디우프 씨. 맞아 주셔서 저레제프. ë 발음은 별로 운이 없었지만 택시에서 연습했습니다.*
+**21. MARIO:** Aquí estamos, señor Diouf, gracias a Dios. Y gracias por recibirnos. Con el orden de los saludos no he tenido mucha suerte, pero lo hemos practicado en el taxi.
+*신 덕분에 잘 있습니다, 디우프 씨. 맞아 주셔서 감사합니다. 인사 순서는 별로 운이 없었지만 택시에서 연습했습니다.*
 
-**22. DIOUF:** Ja, ja. Muy bien, mejor que muchos diplomáticos. Siéntense. Mi colega les va a servir attaya, que es el té de menta que se prepara tres veces: el primero amargo como la vida, el segundo dulce como el amor y el tercero suave como la muerte.
-*하하. 아주 좋습니다. 많은 외교관보다 낫군요. 앉으세요. 동료가 아타야를 내드릴 겁니다. 세 번 우리는 민트 차인데, 첫 잔은 삶처럼 쓰고, 둘째는 사랑처럼 달고, 셋째는 죽음처럼 부드럽습니다.*
+**22. DIOUF:** Ja, ja. Muy bien, mejor que muchos diplomáticos. Siéntense. Mi colega les va a servir el té de menta, que se prepara tres veces: el primero amargo como la vida, el segundo dulce como el amor y el tercero suave como la muerte.
+*하하. 아주 좋습니다. 많은 외교관보다 낫군요. 앉으세요. 동료가 민트 차를 내드릴 겁니다. 세 번 우려내는데, 첫 잔은 삶처럼 쓰고, 둘째는 사랑처럼 달고, 셋째는 죽음처럼 부드럽습니다.*
 
 **23. DANI:** Entonces habrá que tomarse los tres para entender la ceremonia. ¿Siempre se hace así?
 *그럼 의식을 이해하려면 세 잔을 다 마셔야겠네요. 항상 이렇게 하나요?*
@@ -160,7 +160,7 @@
 **41. DIOUF:** Eso sí lo puedo dar. Pero antes tengo que consultar con mi colega Fatou, que es la responsable de los consentimientos. Ella es quien decide qué se publica y qué no, y no hay jefe que le cambie el criterio.
 *그건 드릴 수 있습니다. 하지만 그 전에 동의 절차 담당인 동료 파투와 상의해야 합니다. 무엇을 공개하고 하지 않을지는 그분이 결정하고, 어떤 상사도 그 기준을 바꿀 수 없습니다.*
 
-**42. FATOU:** (entrando) Bonjour, messieurs. Perdone que entre sin llamar: Amadou me ha avisado por mensaje. Les explico enseguida cómo trabajamos con el consentimiento, porque es lo primero que tienen que entender.
+**42. FATOU:** (entrando) Buenos días, señores. Perdone que entre sin llamar: Amadou me ha avisado por mensaje. Les explico enseguida cómo trabajamos con el consentimiento, porque es lo primero que tienen que entender.
 *(들어오며) 안녕하세요, 신사분들. 노크 없이 들어와 죄송합니다. 아마두가 문자로 알려 줬어요. 동의 절차를 어떻게 다루는지 바로 설명드릴게요. 가장 먼저 이해하셔야 하는 일이니까요.*
 
 **43. MARIO:** Encantado, señorita Sow. Nos interesa mucho, porque no queremos hacer nada que pueda perjudicar a quien confió en ustedes.
@@ -229,29 +229,29 @@
 
 ## 장면 6 — 사무실 뒤 골목, 길거리 음식 노점 (목요일 13:15)
 
-**61. MAME:** ¡Bonjour, Amadou! ¿Los de siempre? Veo que traes amigos nuevos. Hoy tengo thiéboudienne, fataya y bissap bien frío.
-*안녕, 아마두! 늘 먹던 걸로? 새 친구들을 데려왔네. 오늘은 티에부디엔, 파타야, 그리고 아주 차가운 비사프가 있어요.*
+**61. MAME:** ¡Buenos días, Amadou! ¿Lo de siempre? Veo que traes amigos nuevos. Hoy tengo arroz con pescado, empanadillas de pescado y zumo de hibisco bien frío.
+*안녕, 아마두! 늘 먹던 걸로? 새 친구들을 데려왔네. 오늘은 생선 쌀 요리, 생선 튀김 파이, 그리고 아주 차가운 히비스커스 주스가 있어요.*
 
 **62. DIOUF:** Mame, estos señores vienen de España. Quiero que prueben todo, pero sin asustarse. Enséñales lo que es cada cosa.
 *마메, 이분들은 스페인에서 오셨어요. 다 맛보시게 하고 싶은데 겁먹지 않게요. 각각이 뭔지 알려 줘요.*
 
-**63. MAME:** El thiéboudienne es arroz con pescado y verduras, el plato nacional. La fataya es una empanadilla frita rellena de pescado con un poco de picante. Y el bissap es un zumo de flor de hibisco, con azúcar y menta.
-*티에부디엔은 생선과 채소를 넣은 쌀 요리로 국민 음식이에요. 파타야는 생선을 넣고 약간 매콤하게 튀긴 작은 파이고요. 비사프는 설탕과 민트를 넣은 히비스커스 꽃 주스예요.*
+**63. MAME:** El arroz con pescado y verduras es el plato nacional. La empanadilla es frita, está rellena de pescado y lleva un poco de picante. Y el zumo de hibisco es de flor, con azúcar y menta.
+*생선과 채소를 넣은 쌀 요리는 국민 음식이에요. 파이는 튀긴 것이고 생선이 들어 있으며 약간 매콤해요. 히비스커스 주스는 꽃으로 만들고 설탕과 민트를 넣어요.*
 
-**64. DANI:** ¡★Se me hace la boca agua! Yo quiero probar las tres cosas. ¿Cuánto cuesta la fataya? Y por favor, que no pique demasiado, que soy de Valladolid.
-*입에 침이 고여요! 세 가지 다 먹어 보고 싶어요. 파타야는 얼마예요? 그리고 너무 맵지 않게 해 주세요. 저는 바야돌리드 사람이라서요.*
+**64. DANI:** ¡★Se me hace la boca agua! Yo quiero probar las tres cosas. ¿Cuánto cuesta la empanadilla? Y por favor, que no pique demasiado, que soy de Valladolid.
+*입에 침이 고여요! 세 가지 다 먹어 보고 싶어요. 파이는 얼마예요? 그리고 너무 맵지 않게 해 주세요. 저는 바야돌리드 사람이라서요.*
 
-**65. MAME:** Ja, ja, ¿de Valladolid? Entonces te pongo la salsa aparte, y tú decides cuánta. Doscientos cincuenta francos cada fataya, y el plato de arroz mil quinientos.
-*하하, 바야돌리드요? 그럼 소스는 따로 줄게요. 얼마나 넣을지는 직접 정하세요. 파타야는 하나에 250프랑, 밥 한 접시는 1,500프랑이에요.*
+**65. MAME:** Ja, ja, ¿de Valladolid? Entonces te pongo la salsa aparte, y tú decides cuánta. Doscientos cincuenta francos cada empanadilla, y el plato de arroz mil quinientos.
+*하하, 바야돌리드요? 그럼 소스는 따로 줄게요. 얼마나 넣을지는 직접 정하세요. 파이는 하나에 250프랑, 밥 한 접시는 1,500프랑이에요.*
 
-**66. MARIO:** Para mí el plato de arroz, con poco picante, y un bissap. ¿Y qué es esto que huele tan bien, ahí en la sartén?
-*저는 밥 한 접시를 덜 맵게, 그리고 비사프 한 잔요. 그런데 저 프라이팬에서 이렇게 좋은 냄새가 나는 건 뭡니까?*
+**66. MARIO:** Para mí el plato de arroz, con poco picante, y un zumo de hibisco. ¿Y qué es esto que huele tan bien, ahí en la sartén?
+*저는 밥 한 접시를 덜 맵게, 그리고 히비스커스 주스 한 잔요. 그런데 저 프라이팬에서 이렇게 좋은 냄새가 나는 건 뭡니까?*
 
-**67. MAME:** Es dibi, carne a la parrilla con cebolla y mostaza. Se come con pan, de pie, mirando a la gente pasar. Es la comida de los que no tienen tiempo, pero la prepara alguien que sí lo tiene.
-*디비예요. 양파와 겨자를 곁들인 구운 고기죠. 빵과 함께 서서 사람들 지나가는 걸 보며 먹어요. 시간 없는 사람들의 음식이지만 만드는 사람은 시간이 있죠.*
+**67. MAME:** Es carne a la parrilla con cebolla y mostaza. Se come con pan, de pie, mirando a la gente pasar. Es la comida de los que no tienen tiempo, pero la prepara alguien que sí lo tiene.
+*양파와 겨자를 곁들인 구운 고기예요. 빵과 함께 서서 사람들 지나가는 걸 보며 먹죠. 시간 없는 사람들의 음식이지만 만드는 사람은 시간이 있어요.*
 
-**68. DANI:** Esto está para ★chuparse los dedos. Mario, prueba la fataya, que es como una empanadilla de las nuestras, pero con carácter.
-*이거 손가락까지 빨아 먹을 맛이에요. 마리오, 파타야 드셔 보세요. 우리 엠파나디야 같지만 개성이 있어요.*
+**68. DANI:** Esto está para ★chuparse los dedos. Mario, prueba la empanadilla, que es como una de las nuestras, pero con carácter.
+*이거 손가락까지 빨아 먹을 맛이에요. 마리오, 파이 드셔 보세요. 우리 엠파나디야 같지만 개성이 있어요.*
 
 **69. MARIO:** Tienes razón, está buenísima. Señora Mame, ¿lleva usted mucho tiempo aquí, en esta esquina?
 *맞아, 정말 맛있네. 마메 여사님, 이 모퉁이에 오래 계셨습니까?*
@@ -262,8 +262,8 @@
 **71. DIOUF:** No es un regalo, Mame. Fue un préstamo que nunca me has dejado devolver y que yo no he querido cobrar.
 *선물이 아니에요, 마메. 한 번도 못 갚게 하신 빌려준 거고 저도 받고 싶지 않았죠.*
 
-**72. MAME:** Pues siéntense, que se enfría. Y cuando acaben, os pongo un café Touba, que es café con pimienta de la selva. Despierta a un muerto.
-*자, 앉아요. 식어요. 다 드시면 투바 커피를 내올게요. 정글 후추를 넣은 커피예요. 죽은 사람도 깨워요.*
+**72. MAME:** Pues siéntense, que se enfría. Y cuando acaben, os pongo un café especiado con pimienta de la selva. Despierta a un muerto.
+*자, 앉아요. 식어요. 다 드시면 정글 후추를 넣은 향신료 커피를 내올게요. 죽은 사람도 깨워요.*
 
 **73. DANI:** ¿Café con pimienta? Qué mezcla más rara. Me la tomo, por si acaso no vuelvo a Dakar en mi vida.
 *후추 커피요? 참 이상한 조합이네요. 평생 다카르에 다시 못 올 수도 있으니 마셔 볼게요.*
@@ -271,8 +271,8 @@
 **74. MARIO:** Señor Diouf, gracias por la comida. Y gracias por no haberse limitado a enseñarnos documentos. Cuando uno trabaja con papeles se olvida de que detrás hay una ciudad que cocina.
 *점심 감사합니다, 디우프 씨. 그리고 서류만 보여 주는 데 그치지 않으셔서 감사합니다. 서류를 다루다 보면 그 뒤에 요리하는 도시가 있다는 걸 잊게 되니까요.*
 
-**75. DIOUF:** Por eso les he traído aquí. Quien no entiende la teranga no puede leer un registro de este puerto: todo lo que está escrito allí lo escribió alguien que también comió, rió y tuvo familia.
-*그래서 여기로 모셨습니다. 테랑가를 이해하지 못하는 사람은 이 항구의 기록을 읽을 수 없습니다. 거기 적힌 모든 것은 먹고 웃고 가족이 있던 누군가가 쓴 것이니까요.*
+**75. DIOUF:** Por eso les he traído aquí. Quien no entiende la hospitalidad no puede leer un registro de este puerto: todo lo que está escrito allí lo escribió alguien que también comió, rió y tuvo familia.
+*그래서 여기로 모셨습니다. 환대를 이해하지 못하는 사람은 이 항구의 기록을 읽을 수 없습니다. 거기 적힌 모든 것은 먹고 웃고 가족이 있던 누군가가 쓴 것이니까요.*
 
 **76. DANI:** Señor Diouf, ¿puedo preguntarle algo personal? ¿Por qué Mame no cobra a la gente de su asociación?
 *디우프 씨, 개인적인 걸 여쭤도 될까요? 마메 여사는 왜 단체 사람들에게 돈을 받지 않으세요?*
@@ -292,8 +292,8 @@
 **81. MARIO:** Entonces volveremos. Si no es esta vez, será la próxima. ¿Cuánto le debemos, señora?
 *그럼 다시 오겠습니다. 이번이 아니면 다음에요. 얼마를 드리면 됩니까, 여사님?*
 
-**82. MAME:** Hoy nada: invita Amadou, y si le llevo la cuenta a él, el mes que viene me descuenta el café. Id con Dios, y que os acompañe la teranga.
-*오늘은 아무것도요. 아마두가 사는 거고, 그에게 계산서를 올리면 다음 달에 커피값을 빼 주거든요. 신과 함께 가세요. 테랑가가 함께하길.*
+**82. MAME:** Hoy nada: invita Amadou, y si le llevo la cuenta a él, el mes que viene me descuenta el café. Id con Dios, y que os acompañe la buena suerte.
+*오늘은 아무것도요. 아마두가 사는 거고, 그에게 계산서를 올리면 다음 달에 커피값을 빼 주거든요. 신과 함께 가세요. 행운이 함께하길.*
 
 
 ---
@@ -336,7 +336,7 @@
 **94. MARIO:** Queda escrito. Y queda cumplido: es lo que haremos siempre.
 *적어 두겠습니다. 그리고 지킬 겁니다. 언제나 그렇게 하겠습니다.*
 
-**95. FATOU:** Señor Ibáñez, una última cosa antes de que cierre el archivo: la ficha doce lleva una nota de la trabajadora social que la abrió, Aïssatou, con una frase. Dice: «Llegaron cansados pero tranquilos; preguntaron primero dónde podían lavarse las manos».
+**95. FATOU:** Señor Ibáñez, una última cosa antes de que cierre el archivo: la ficha doce lleva una nota de la trabajadora social que la abrió, Aisatu, con una frase. Dice: «Llegaron cansados pero tranquilos; preguntaron primero dónde podían lavarse las manos».
 *이바녜스 씨, 기록실을 닫기 전에 마지막으로요. 12번 카드에는 카드를 연 사회복지사 아이사투의 문장 하나가 있어요. "피곤했지만 침착하게 도착했고, 먼저 손을 씻을 곳을 물었다"고요.*
 
 **96. MARIO:** Gracias por compartirlo, señorita Sow. Esa frase cuenta más sobre esas personas que todas nuestras columnas. La guardo en la memoria, no en el acta.
@@ -434,8 +434,8 @@
 **123. MARIO:** Lo tendré presente. Un papel que llega a manos de gente honesta merece ser leído con honestidad.
 *명심하겠습니다. 정직한 사람들 손에 도착한 종이는 정직하게 읽혀야 합니다.*
 
-**124. DIOUF:** Nos veremos pronto. Jërëjëf por todo, y cuiden ese mapa en papel: es el único que ha entrado en esta casa sin pedir nada que no pudiéramos dar.
-*곧 다시 뵙지요. 모든 것에 저레제프. 그리고 그 종이 지도를 잘 간수하세요. 저희가 줄 수 없는 건 요구하지 않고 이 집에 들어온 유일한 지도입니다.*
+**124. DIOUF:** Nos veremos pronto. Gracias por todo, y cuiden ese mapa en papel: es el único que ha entrado en esta casa sin pedir nada que no pudiéramos dar.
+*곧 다시 뵙지요. 모든 것에 감사드립니다. 그리고 그 종이 지도를 잘 간수하세요. 저희가 줄 수 없는 건 요구하지 않고 이 집에 들어온 유일한 지도입니다.*
 
 
 ---

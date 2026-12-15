@@ -59,7 +59,7 @@
 **12. MARIO:** ¿Me da el recibo, por favor? Mi jefa los colecciona.
 *영수증 주시겠어요? 제 상사가 모으거든요.*
 
-**13. FARMACÉUTICA:** Aquí tiene el ticket. Y duerma, que dormir es gratis.
+**13. FARMACÉUTICA:** Aquí tiene el tique. Y duerma, que dormir es gratis.
 *영수증 여기 있습니다. 그리고 주무세요, 잠은 공짜예요.*
 
 **14. MARIO:** Lo intentaré. Hoy tengo un día largo.
@@ -99,7 +99,7 @@
 **24. MARIO:** Me llevo el original. Y una batería externa pequeña.
 *정품으로 하겠습니다. 그리고 작은 보조 배터리도요.*
 
-**25. DEPENDIENTE:** Esa carga el móvil dos veces. ★Tenga a mano el ticket por si falla: tiene dos años de garantía.
+**25. DEPENDIENTE:** Esa carga el móvil dos veces. ★Tenga a mano el tique por si falla: tiene dos años de garantía.
 *그건 휴대폰을 두 번 충전해요. 고장 나면 영수증을 가까이 두세요. 2년 보증이에요.*
 
 **26. MARIO:** ★Menos mal que abrís temprano. Hoy necesito el móvil cargado todo el día.
@@ -108,10 +108,10 @@
 **27. DEPENDIENTE:** Son treinta y tres con cincuenta. ¿Efectivo o tarjeta?
 *33유로 50센트예요. 현금이세요, 카드세요?*
 
-**28. MARIO:** Tarjeta. Y el ticket, por favor.
+**28. MARIO:** Tarjeta. Y el tique, por favor.
 *카드요. 그리고 영수증 주세요.*
 
-**29. DEPENDIENTE:** Aquí lo tiene. Usted tiene pinta de guardar todos los tickets.
+**29. DEPENDIENTE:** Aquí lo tiene. Usted tiene pinta de guardar todos los tiques.
 *여기 있습니다. 손님은 영수증을 다 모아 두는 타입처럼 보여요.*
 
 ---
@@ -126,7 +126,7 @@
 **31. MARIO:** Dos horas y un ibuprofeno. ¿Repasamos el método?
 *두 시간과 이부프로펜 하나요. 방법을 복습할까?*
 
-**32. DANI:** Primero: nada de flash. El flash deja un reflejo blanco y se ve desde fuera.
+**32. DANI:** Primero: nada de flas. El flas deja un reflejo blanco y se ve desde fuera.
 *첫째, 플래시는 안 돼요. 플래시는 하얀 반사를 남기고 밖에서도 보여요.*
 
 **33. MARIO:** Luz natural de la ventana. Y el móvil en silencio.

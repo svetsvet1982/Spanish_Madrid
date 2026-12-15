@@ -327,7 +327,7 @@
 **93. MARIO:** ★Me pone un cortado, por favor. Y una tostada con tomate.
 *코르타도 한 잔 주세요. 그리고 토마토 토스트요.*
 
-**94. DANI:** Para mí un café con leche y un croissant. Y ★vamos a medias con la tostada, que hoy no he desayunado.
+**94. DANI:** Para mí un café con leche y un cruasán. Y ★vamos a medias con la tostada, que hoy no he desayunado.
 *저는 카페라테랑 크루아상요. 그리고 오늘 아침 못 먹었으니 토스트는 반반 나눠요.*
 
 **95. MARIO:** Vale. ★Estoy hecho polvo. Cuatro horas hablando para decir diez frases.
@@ -354,7 +354,7 @@
 **102. DANI:** Los artículos son peligrosos. Un «el» de más y adiós.
 *관사는 위험하죠. "el" 하나 더 붙으면 끝이에요.*
 
-**103. CAMARERO:** Cortado, café con leche, tostada y croissant. ¿Algo más?
+**103. CAMARERO:** Cortado, café con leche, tostada y cruasán. ¿Algo más?
 *코르타도, 카페라테, 토스트와 크루아상입니다. 더 필요하세요?*
 
 **104. MARIO:** La cuenta, por favor. Con factura.

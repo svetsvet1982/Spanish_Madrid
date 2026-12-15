@@ -26,11 +26,11 @@
 **1. MERITXELL:** Señor Ibáñez, le presento a Oriol Casals. Él lleva la informática de todo el puerto.
 *이바녜스 씨, 오리올 카살스를 소개합니다. 이 사람이 항만 전체 전산을 맡고 있어요.*
 
-**2. ORIOL:** Bon dia. Encantado. Meritxell me ha dicho que usted viene a auditar la seguridad.
-*안녕하세요(카탈루냐어). 반갑습니다. 메리첼이 그러는데 보안 감사하러 오셨다고요.*
+**2. ORIOL:** Buenos días. Encantado. Meritxell me ha dicho que usted viene a auditar la seguridad.
+*안녕하세요. 반갑습니다. 메리첼이 그러는데 보안 감사하러 오셨다고요.*
 
-**3. MARIO:** Bon dia. Soy el enlace de la auditoría. Necesito revisar los accesos de la Terminal Sud.
-*안녕하세요. 감사 연락관입니다. Terminal Sud의 접근 기록을 확인해야 합니다.*
+**3. MARIO:** Buenos días. Soy el enlace de la auditoría. Necesito revisar los accesos de la Terminal Sur.
+*안녕하세요. 감사 연락관입니다. Terminal Sur의 접근 기록을 확인해야 합니다.*
 
 **4. MERITXELL:** Los contratos solo se abren desde el sistema, ya se lo dije. Oriol le abrirá lo que haga falta.
 *계약서는 전산에서만 열립니다, 말씀드렸죠. 필요한 건 오리올이 열어 드릴 겁니다.*
@@ -44,23 +44,23 @@
 **7. ORIOL:** Perfecto. Mi sala está al fondo. Perdone el desorden, aquí trabajamos de verdad.
 *좋아요. 제 방은 끝에 있어요. 어수선해서 죄송합니다, 여기선 진짜 일을 하거든요.*
 
-**8. MERITXELL:** Yo vuelvo a mi despacho. Si necesita algo, ara mateix, me llama.
-*저는 사무실로 돌아갈게요. 필요하면 지금 바로(카탈루냐어) 전화 주세요.*
+**8. MERITXELL:** Yo vuelvo a mi despacho. Si necesita algo, ahora mismo me llama.
+*저는 사무실로 돌아갈게요. 필요하면 지금 바로 전화 주세요.*
 
-**9. MARIO:** ¿«Ara mateix»? No he entendido.
-*"아라 마테익스"요? 못 알아들었어요.*
+**9. MARIO:** ¿Ahora mismo? ¿A cualquier hora?
+*지금 바로요? 아무 때나요?*
 
-**10. MERITXELL:** Perdón. «Ahora mismo». Se me escapa el catalán cuando tengo prisa.
-*죄송해요. "지금 바로"라는 뜻이에요. 급하면 카탈루냐어가 튀어나와요.*
+**10. MERITXELL:** A cualquier hora de oficina. Perdón, se me escapa el tono de jefa cuando tengo prisa.
+*근무 시간이라면 언제든지요. 죄송해요, 급하면 상사 말투가 튀어나와서요.*
 
-**11. ORIOL:** No se preocupe, se acostumbrará. Aquí todo el mundo mezcla.
-*걱정 마세요, 곧 익숙해질 겁니다. 여기선 다들 섞어 써요.*
+**11. ORIOL:** No se preocupe, se acostumbrará. Aquí todo el mundo va con prisa.
+*걱정 마세요, 곧 익숙해질 겁니다. 여기선 다들 바쁘게 움직여요.*
 
-**12. MARIO:** Entonces tendré que aprender rápido. «Gràcies» ya lo sé.
-*그럼 빨리 배워야겠네요. "그라시에스"는 이미 압니다.*
+**12. MARIO:** Entonces tendré que espabilar. Tomo nota.
+*그럼 정신 바짝 차려야겠네요. 적어 두겠습니다.*
 
-**13. MERITXELL:** Pues con «gràcies» y «adéu» va a ir muy lejos en Barcelona.
-*"그라시에스"와 "아데우"만 알아도 바르셀로나에서 멀리 가실 거예요.*
+**13. MERITXELL:** Pues con eso y un buen café va a ir muy lejos en Barcelona.
+*그거랑 맛있는 커피만 있으면 바르셀로나에서 멀리 가실 거예요.*
 
 ---
 
@@ -190,7 +190,7 @@
 
 ## 장면 4 — 바르셀로나, 항구 근처 식당 (월요일 14:00)
 
-**52. CAMARERO:** Bon dia. ¿Qué van a tomar? Tenemos el menú del día a catorce euros.
+**52. CAMARERO:** Buenos días. ¿Qué van a tomar? Tenemos el menú del día a catorce euros.
 *안녕하세요. 뭘 드시겠어요? 오늘의 메뉴는 14유로입니다.*
 
 **53. ORIOL:** Yo tomo la escalivada de primero y el bacalao de segundo.
@@ -324,8 +324,8 @@
 
 ## 장면 6 — 바르셀로나, 호텔 프런트와 방 (월요일 21:00)
 
-**94. NURIA:** Bona nit, senyor Ibáñez. Tiene un mensaje en la recepción.
-*안녕하세요(카탈루냐어 저녁 인사), 이바녜스 님. 프런트에 메시지가 와 있어요.*
+**94. NURIA:** Buenas noches, señor Ibáñez. Tiene un mensaje en la recepción.
+*안녕하세요, 이바녜스 님. 프런트에 메시지가 와 있어요.*
 
 **95. MARIO:** ¿De quién?
 *누구한테서요?*

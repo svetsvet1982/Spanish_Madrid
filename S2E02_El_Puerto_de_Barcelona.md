@@ -78,8 +78,8 @@
 
 ## 장면 2 — 호텔 407호 (월요일 14:30)
 
-**18. MARIO:** (solo) Cuatrocientos siete. Ventana al puerto. Y ninguna cámara en el techo.
-*(혼잣말) 407호. 항구 쪽 창. 천장에 카메라는 없다.*
+**18. MARIO:** (solo) Es la habitación cuatrocientos siete, tiene una ventana que da al puerto y, por suerte, no veo ninguna cámara en el techo.
+*(혼잣말) 407호다. 항구 쪽으로 창이 나 있고, 다행히 천장에는 카메라가 보이지 않는다.*
 
 **19. MARIO:** (solo) Reviso el enchufe, el espejo, la lámpara. Nada raro.
 *(혼잣말) 콘센트, 거울, 램프를 점검한다. 이상 없다.*
@@ -295,8 +295,8 @@
 **82. MARIO:** Entonces dígame lo que sí tiene. ¿Cuántos contratos de seguridad hay en la terminal?
 *그럼 가지고 계신 걸 말씀해 주세요. 터미널에 보안 계약이 몇 건입니까?*
 
-**83. MERITXELL:** Tres. Vigilancia física, control de accesos y sistemas informáticos.
-*세 건입니다. 물리 경비, 출입 통제, 전산 시스템.*
+**83. MERITXELL:** Son tres contratos: uno de vigilancia física, otro de control de accesos y otro de sistemas informáticos.
+*계약은 세 건입니다. 물리 경비, 출입 통제, 그리고 전산 시스템 계약이에요.*
 
 **84. MARIO:** ¿Y todos los lleva la misma empresa?
 *모두 같은 업체가 맡고 있습니까?*
@@ -427,8 +427,8 @@
 **121. MARIO:** (solo) Paso el pase por el lector del ★nivel de acceso dos. Rojo. Denegado.
 *(혼잣말) 2등급 리더기에 방문증을 갖다 댄다. 빨간 불. 거부.*
 
-**122. MARIO:** (solo) Registro: nivel dos, rojo, once cincuenta y cinco. Primer intento.
-*(혼잣말) 기록: 2등급, 적색, 11시 55분. 첫 번째 시도.*
+**122. MARIO:** (solo) Lo dejo apuntado para mí: a las once cincuenta y cinco probé el acceso de nivel dos y salió en rojo. Ese fue el primer intento.
+*(혼잣말) 나중을 위해 적어 둔다. 열한 시 오십오 분에 2등급 출입을 시도했는데 적색이 떴다. 그것이 첫 번째 시도였다.*
 
 **123. MARIO:** (solo) Todo queda grabado. Mejor un rojo de verdad que un verde regalado.
 *(혼잣말) 모든 게 기록된다. 거저 받은 녹색보다 진짜 적색이 낫다.*

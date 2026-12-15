@@ -213,14 +213,14 @@
 **58. MARIO:** (solo) Un hombre con gorra gris lleva dos minutos mirando el panel. No sube a ningún tren.
 *(혼잣말) 회색 모자의 남자가 이 분째 안내판만 본다. 어느 열차에도 타지 않는다.*
 
-**59. MARIO:** (solo) Anoto: gorra gris, abrigo azul, ocho cuarenta y siete.
-*(혼잣말) 기록: 회색 모자, 파란 외투, 여덟 시 사십칠 분.*
+**59. MARIO:** (solo) Voy a anotar en mi libreta lo que veo: un hombre con gorra gris y abrigo azul que ha pasado a las ocho cuarenta y siete, y no me gusta cómo mira.
+*(혼잣말) 보이는 걸 수첩에 적어 둔다. 회색 모자에 파란 외투를 입은 남자가 여덟 시 사십칠 분에 지나갔는데, 눈빛이 마음에 들지 않는다.*
 
 **60. MARIO:** (solo) A lo mejor solo espera a su madre. Pero apunto.
 *(혼잣말) 어머니를 기다리는 걸지도 몰라. 그래도 적어 둔다.*
 
-**61. MARIO:** (solo) Coche seis, asiento doce. Ventanilla. Mi sitio favorito.
-*(혼잣말) 6호차 12번 좌석. 창가. 내가 좋아하는 자리.*
+**61. MARIO:** (solo) Me han dado el coche seis, asiento doce, junto a la ventanilla, que es mi sitio favorito para viajar.
+*(혼잣말) 6호차 12번 좌석, 창가 자리를 받았다. 내가 여행할 때 가장 좋아하는 자리다.*
 
 **62. REVISOR:** Buenos días. Billete, por favor.
 *안녕하세요. 승차권 부탁드립니다.*
@@ -295,8 +295,8 @@
 **82. MARIO:** Un café con leche y ★algo para picar. ¿Qué tiene?
 *카페라테 하나랑 간단히 집어 먹을 것요. 뭐 있어요?*
 
-**83. CAMARERO:** Bocadillo de tortilla, de jamón, de queso y poco más.
-*토르티야 샌드위치, 하몽, 치즈 그리고 그 정도예요.*
+**83. CAMARERO:** Tenemos bocadillos de tortilla, de jamón y de queso, y poco más, la verdad; esto es un tren, no un restaurante.
+*샌드위치는 토르티야, 하몽, 치즈가 있고, 솔직히 그 정도예요. 여긴 기차지 식당이 아니니까요.*
 
 **84. MARIO:** De tortilla. ¿Está caliente?
 *토르티야로요. 따뜻한가요?*

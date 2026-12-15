@@ -169,8 +169,8 @@
 **45. MARIO:** Y un sobre acolchado para el envío. También con ticket.
 *그리고 발송용 완충 봉투도. 그것도 영수증 챙기고.*
 
-**46. DANI:** Regla de oro.
-*황금률이죠.*
+**46. DANI:** Claro, siempre con ticket: esa es nuestra regla de oro, y si algo sale mal, los recibos serán nuestra prueba.
+*물론이죠, 항상 영수증을 챙기는 게 우리의 황금률이니까요. 일이 틀어지면 영수증이 우리의 증거가 될 거예요.*
 
 **47. MARIO:** Dani, una cosa más. Si me pasa algo, ¿a quién avisarías primero?
 *다니, 하나 더. 내게 무슨 일이 생기면 누구에게 먼저 알리겠어?*

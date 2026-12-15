@@ -87,8 +87,8 @@
 **20. MARIO:** A nadie. Primero ★hacemos una copia de seguridad. Tres, para ser exactos.
 *아무한테도요. 먼저 백업을 해요. 정확히 세 부.*
 
-**21. DANI:** Papel, USB y una más en la nube, ¿no?
-*종이, USB, 그리고 클라우드에도 하나 더죠?*
+**21. DANI:** Entonces guardamos una copia en papel, otra en un USB y una más en la nube, ¿no?
+*그러니까 종이로 한 부, USB에 한 부, 클라우드에도 한 부 보관하는 거죠?*
 
 **22. MARIO:** Nube no. Papel y dos memorias, en tres sitios distintos. ★Más vale prevenir que curar.
 *클라우드는 안 돼. 종이와 USB 둘, 서로 다른 세 곳에. 사후 치료보다 예방이 낫지.*
@@ -314,14 +314,14 @@
 **89. LUCÍA:** Rodrigo Vidal es asesor del ministro. Es lógico que firme. ★Ni mucho menos es una conspiración.
 *로드리고 비달은 장관 보좌관이야. 서명하는 건 당연해. 음모는 결코 아니지.*
 
-**90. MARIO:** Y J.M.R., siete veces.
-*J.M.R.은 일곱 번입니다.*
+**90. MARIO:** Y el código aparece firmado por J.M.R. siete veces.
+*그리고 이 코드는 J.M.R.의 서명으로 일곱 번 나옵니다.*
 
 **91. LUCÍA:** José María Ríos. Un corredor de barcos. Un pesado, pero legal.
 *호세 마리아 리오스. 선박 브로커야. 귀찮은 사람이지만 합법이지.*
 
-**92. MARIO:** Y una vez, L.F.
-*그리고 한 번, L.F.*
+**92. MARIO:** Y además, una sola vez, aparece la firma de L.F.
+*그리고 그 밖에 L.F.의 서명이 딱 한 번 나옵니다.*
 
 **93. LUCÍA:** (silencio) ¿Cómo has dicho?
 *(침묵) 뭐라고 했지?*
@@ -443,8 +443,8 @@
 **128. MARIO:** ¿Y qué dicen?
 *뭐라고 나와?*
 
-**129. DANI:** (mensaje) Usuario: LFERRER. Hora: 23:40. Terminal: la de su despacho.
-*(문자) 사용자: LFERRER. 시각: 23시 40분. 단말기: 팀장님 사무실 것.*
+**129. DANI:** (mensaje) El usuario que hizo esa entrada es LFERRER, a las 23:40, y lo hizo desde la terminal de su despacho.
+*(문자) 그 입력을 한 사용자는 LFERRER이고, 23시 40분에 팀장님 사무실 단말기에서 했어요.*
 
 **130. MARIO:** Entonces es ella.
 *그럼 그녀네.*
@@ -455,8 +455,8 @@
 **132. MARIO:** ¿Qué archivo?
 *무슨 파일?*
 
-**133. DANI:** (mensaje) Su informe de gastos de marzo. Hay un recibo del catorce, a las 23:52, restaurante «El Cántaro», Madrid.
-*(문자) 3월 경비 보고서요. 14일 23시 52분, 마드리드 식당 "엘 칸타로" 영수증이 있어요.*
+**133. DANI:** (mensaje) He mirado su informe de gastos de marzo. Hay un recibo del catorce, a las 23:52, del restaurante «El Cántaro», en Madrid.
+*(문자) 3월 경비 보고서를 봤어요. 14일 23시 52분에 마드리드의 식당 "엘 칸타로"에서 끊은 영수증이 있어요.*
 
 **134. MARIO:** Doce minutos después. De Cádiz a Madrid en doce minutos... imposible.
 *12분 뒤. 카디스에서 마드리드까지 12분이라니... 불가능해.*
@@ -473,8 +473,8 @@
 **138. MARIO:** Nada. Ni una palabra. Mañana a las ocho, ella pedirá mi factura de domingo.
 *아무것도. 한마디도 하지 마. 내일 8시에 그녀는 일요일 영수증을 달라고 할 거야.*
 
-**139. LUCÍA:** (mensaje) Ibáñez, mañana, a las 7:30, mi despacho. Trae todo lo que hayas guardado. Sin recibo, no vale.
-*(문자) 이바녜스, 내일 7시 30분, 내 사무실. 갖고 있는 건 전부 가져와. 영수증 없이는 인정 안 돼.*
+**139. LUCÍA:** (mensaje) Ibáñez, mañana a las 7:30 te espero en mi despacho. Trae todo lo que hayas guardado, porque sin recibo no vale.
+*(문자) 이바녜스, 내일 7시 30분에 내 사무실에서 기다리겠다. 갖고 있는 건 전부 가져와. 영수증 없이는 인정 안 돼.*
 
 **140. MARIO:** (solo) «Todo lo que hayas guardado». No dijo «todo lo que tengas». Dijo «guardado».
 *(혼자) "네가 보관한 건 전부". "네가 가진 건"이라고 하지 않았어. "보관한"이라고 했어.*

@@ -418,8 +418,8 @@
 **121. MARIO:** ¿Por qué la bibliotecaria?
 *왜 사서죠?*
 
-**122. RAÚL:** Porque guarda todos los libros de salida de contenedores. No los de Cádiz: los de todo el país. Fecha, hora, matrícula del camión, destino.
-*모든 컨테이너 반출 기록을 보관하니까요. 카디스 것만이 아니라 전국 것을요. 날짜, 시간, 트럭 번호판, 목적지.*
+**122. RAÚL:** Porque guarda todos los libros de salida de contenedores. No solo los de Cádiz, sino los de todo el país, y en cada uno aparecen la fecha, la hora, la matrícula del camión y el destino.
+*그곳이 모든 컨테이너 반출 기록을 보관하니까요. 카디스 것만이 아니라 전국 것이고, 각 기록에는 날짜와 시간, 트럭 번호판, 목적지가 들어 있습니다.*
 
 **123. MARIO:** Una base de datos completa. Eso es lo que no se puede borrar desde un puerto pequeño.
 *완전한 데이터베이스네요. 작은 항구에서는 지울 수 없는 거죠.*
@@ -470,11 +470,11 @@
 **137. MARIO:** Llevo flan. Hoy me he enamorado del flan.
 *플랜 가져갈게. 오늘 플랜에 반했거든.*
 
-**138. MARIO:** (solo, escribe en su cuaderno) Raúl: nombre en clave «Marea». Condiciones: anonimato, traslado (sin promesa), no declarar (sin garantía). Contacto nuevo: Gloria Sanz, «la bibliotecaria».
-*(혼자 수첩에 적는다) 라울: 암호명 "마레아". 조건: 익명, 전보(약속 없음), 증언 안 함(보장 없음). 새 접선자: 글로리아 산스, "사서".*
+**138. MARIO:** (solo, escribe en su cuaderno) Anoto que Raúl será «Marea» en clave, y que sus condiciones son el anonimato, un posible traslado, sin promesa, y no declarar, sin garantía. Mi nuevo contacto es Gloria Sanz, «la bibliotecaria».
+*(혼자 수첩에 적는다) 라울의 암호명은 "마레아"로 적는다. 조건은 익명 보장, 전보 가능성(약속은 없음), 증언 면제(보장은 없음)다. 새 접선자는 글로리아 산스, "사서"다.*
 
-**139. MARIO:** (el móvil vibra, número desconocido) «Buen menú. Mañana, 18:40, Atocha, jardín tropical. ¿Tiene hora?».
-*(휴대폰이 진동한다, 모르는 번호) "좋은 점심이었죠. 내일 18시 40분, 아토차, 열대 정원. 몇 시예요?"*
+**139. MARIO:** (el móvil vibra, número desconocido) «Ha sido un buen menú. Mañana a las 18:40 la espero en Atocha, en el jardín tropical. ¿Tiene hora?».
+*(휴대폰이 진동한다, 모르는 번호) "좋은 점심이었습니다. 내일 18시 40분에 아토차 열대 정원에서 기다리겠습니다. 몇 시예요?"*
 
 **140. MARIO:** Raúl no le dio mi número a nadie... Y alguien sabe que he comido con él.
 *라울은 내 번호를 아무에게도 안 줬는데... 그리고 누군가 내가 그와 점심을 먹은 걸 알고 있어.*

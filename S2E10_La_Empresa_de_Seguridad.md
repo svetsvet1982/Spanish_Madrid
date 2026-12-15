@@ -203,8 +203,8 @@
 **56. MARIO:** ¿Qué teléfono pusieron?
 *어떤 전화번호를 적었지?*
 
-**57. ORIOL:** Un móvil que no es de Barcelona, empieza por seis, seis, seis... y un correo genérico.
-*바르셀로나가 아닌 휴대폰이야. 666으로 시작하고, 일반 이메일이고.*
+**57. ORIOL:** Un móvil que no es de Barcelona, porque empieza por seis, seis, seis, y además un correo genérico, de esos que cualquiera puede crear en un minuto.
+*바르셀로나 번호가 아닌 휴대폰인데, 666으로 시작하고, 게다가 누구나 일 분 만에 만들 수 있는 일반 이메일이야.*
 
 **58. MARIO:** Anótamelo. Y el nombre de la persona de contacto.
 *적어 줘. 담당자 이름도.*
@@ -389,8 +389,8 @@
 **112. MARIO:** (solo) Contrato de ocho millones, capital de tres mil, administrador fantasma y una sede de cartón.
 *(혼잣말) 팔백만 유로 계약, 삼천 유로 자본금, 유령 이사, 그리고 종이로 만든 본사.*
 
-**113. MARIO:** (teléfono) Dani. La dirección es un buzón de alquiler, el número cuarenta y siete. Nada más.
-*(전화) 다니. 주소는 임대 사서함이야, 47번. 그게 전부야.*
+**113. MARIO:** (teléfono) Dani, la dirección es solo un buzón de alquiler, el número cuarenta y siete, y no hay nada más detrás: ni oficina ni personal.
+*(전화) 다니, 주소는 그냥 임대 사서함, 47번이고 그 뒤에는 아무것도 없어. 사무실도 직원도 없다고.*
 
 **114. DANI:** Eso explica por qué nadie ha visto a Vilanova. Entonces el nombre es una pantalla.
 *그래서 아무도 빌라노바를 못 본 거네요. 그럼 이름은 가림막이군요.*

@@ -95,8 +95,8 @@
 **22. MARIO:** (solo) Doy la vuelta a la manzana. Si me sigue, no es casualidad.
 *(혼잣말) 블록을 한 바퀴 돈다. 따라오면 우연이 아니다.*
 
-**23. MARIO:** (solo) Calle de Lagasca, calle de Goya, calle de Serrano. Cinco minutos de más. Y él, a veinte metros... pero esta vez con una mujer de bufanda roja.
-*(혼잣말) 라가스카 거리, 고야 거리, 세라노 거리. 오 분을 더 썼다. 그는 이십 미터 뒤에... 이번엔 빨간 스카프를 맨 여자와 함께.*
+**23. MARIO:** (solo) Voy por la calle de Lagasca, luego por la de Goya y después por la de Serrano, y así gasto cinco minutos de más. Y él sigue a veinte metros... pero esta vez con una mujer de bufanda roja.
+*(혼잣말) 라가스카 거리로 갔다가 고야 거리, 이어서 세라노 거리로 돌아가며 오 분을 더 쓴다. 그런데 그는 여전히 이십 미터 뒤에... 이번엔 빨간 스카프를 맨 여자와 함께.*
 
 **24. MARIO:** (solo) Dos personas. Un equipo. Esto ya no es un fotógrafo de funerales.
 *(혼잣말) 두 사람. 한 팀이다. 이제 장례식 사진사가 아니다.*
@@ -181,14 +181,14 @@
 **48. MARIO:** (solo) La carta es de Aurelio. «Mario: si lees esto, ya no puedo explicarte nada. No confíes en el que te hace preguntas fáciles».
 *(혼잣말) 아우렐리오의 편지다. "마리오, 이걸 읽고 있다면 이제 설명할 수 없네. 쉬운 질문만 하는 자를 믿지 말게."*
 
-**49. MARIO:** (solo) Foto uno: dos hombres en un muelle. R.V. y otro, gordo, con sombrero. La nota dice: «J.M.R., corredor marítimo».
-*(혼잣말) 사진 1: 부두에 두 남자. R.V.와 모자 쓴 뚱뚱한 남자. 메모에는 "J.M.R., 해운 브로커".*
+**49. MARIO:** (solo) En la primera foto veo a dos hombres en un muelle: R.V. y otro, gordo, con sombrero. La nota dice: «J.M.R., corredor marítimo».
+*(혼잣말) 첫 번째 사진에는 부두에 두 남자가 보인다. R.V.와 모자 쓴 뚱뚱한 남자. 메모에는 "J.M.R., 해운 브로커"라고 적혀 있다.*
 
 **50. MARIO:** (solo) La letra de Aurelio, firme como una sentencia. No tiembla ni una línea.
 *(혼잣말) 아우렐리오의 글씨, 판결문처럼 단단하다. 한 줄도 떨리지 않는다.*
 
-**51. MARIO:** (solo) Foto dos: un contenedor con el número MSKU 4471, a la puerta de la aduana. Fecha impresa: catorce de marzo, las 02:10.
-*(혼잣말) 사진 2: 세관 정문 앞의 컨테이너 MSKU 4471. 날짜 인쇄: 3월 14일 새벽 2시 10분.*
+**51. MARIO:** (solo) En la segunda foto hay un contenedor con el número MSKU 4471 a la puerta de la aduana, y la fecha impresa dice catorce de marzo, las 02:10.
+*(혼잣말) 두 번째 사진에는 세관 정문 앞에 컨테이너 MSKU 4471이 있고, 인쇄된 날짜는 3월 14일 2시 10분이다.*
 
 **52. MARIO:** (solo) A las dos de la madrugada. Un turno donde nadie mira, y Aurelio lo fotografió.
 *(혼잣말) 새벽 두 시. 아무도 보지 않는 근무조를, 아우렐리오가 찍었다.*
@@ -196,11 +196,11 @@
 **53. MARIO:** (solo) Detrás de la foto, escrito a lápiz: «Esta es la carga que no existe».
 *(혼잣말) 사진 뒷면에 연필로 쓴 글: "이것이 존재하지 않는 화물이다."*
 
-**54. MARIO:** (solo) Foto tres: una oficina con un cartel. «Consignaciones Montoya, S.L.». Debajo, una mujer de espaldas con una carpeta azul.
-*(혼잣말) 사진 3: 간판이 있는 사무실. "몬토야 해운대리점". 그 아래 파란 서류철을 든 여자의 뒷모습.*
+**54. MARIO:** (solo) La tercera foto muestra una oficina con un cartel que dice «Consignaciones Montoya, S.L.», y debajo se ve a una mujer de espaldas con una carpeta azul.
+*(혼잣말) 세 번째 사진은 "몬토야 해운대리점"이라는 간판이 걸린 사무실이고, 그 아래로 파란 서류철을 든 여자의 뒷모습이 보인다.*
 
-**55. MARIO:** (solo) Foto cuatro, cinco y seis: matrículas de camiones, sin cara. Pero hay una sombra larga, de alguien que hacía la foto... desde un coche.
-*(혼잣말) 사진 4, 5, 6: 트럭 번호판. 얼굴은 없다. 하지만 사진 찍던 사람의 긴 그림자가 있다... 차 안에서.*
+**55. MARIO:** (solo) Las fotos cuatro, cinco y seis son de matrículas de camiones, sin ninguna cara. Pero hay una sombra larga de alguien que hacía la foto... desde un coche.
+*(혼잣말) 네 번째, 다섯 번째, 여섯 번째 사진은 얼굴 없이 트럭 번호판만 찍혔다. 하지만 사진을 찍던 사람의 긴 그림자가 보인다... 차 안에서.*
 
 **56. MARIO:** (solo) ★Por si acaso, memorizo las seis fotos y las dejo en la caja. Solo me llevo las páginas.
 *(혼잣말) 혹시 모르니 사진 여섯 장은 외워 두고 금고에 남긴다. 장부 페이지만 가져간다.*
@@ -215,8 +215,8 @@
 
 ## 장면 5 — 마드리드, 세라노 거리 (월요일 10:40)
 
-**59. MARIO:** (solo) Salgo del banco con una bolsa de plástico. Dentro: treinta y ocho páginas y seis fotos.
-*(혼잣말) 비닐봉지를 들고 은행을 나선다. 안에는 서른여덟 장과 사진 여섯 장.*
+**59. MARIO:** (solo) Salgo del banco con una bolsa de plástico, y dentro llevo treinta y ocho páginas y seis fotos.
+*(혼잣말) 비닐봉지를 들고 은행을 나선다. 안에는 서른여덟 장의 서류와 사진 여섯 장이 들어 있다.*
 
 **60. MARIO:** (solo) Hay una cafetería con cristales grandes. ★Miro ★de reojo: el hombre de la gabardina cruza la calle.
 *(혼잣말) 큰 유리창이 있는 카페가 있다. 곁눈질한다. 바바리코트 남자가 길을 건넌다.*
@@ -292,8 +292,8 @@
 
 ## 장면 7 — 마드리드, 뒷골목과 지하철 (월요일 11:30)
 
-**82. MARIO:** (solo) Trastienda, caja de botellas, puerta de metal. Calle de atrás: vacía.
-*(혼잣말) 안쪽 창고, 병 상자, 철문. 뒷길: 비어 있다.*
+**82. MARIO:** (solo) Estoy en la trastienda, entre cajas de botellas, y hay una puerta de metal al fondo. La calle de atrás está vacía.
+*(혼잣말) 안쪽 창고에서 병 상자들 사이에 서 있고, 안쪽 끝에는 철문이 하나 있다. 뒷길은 비어 있다.*
 
 **83. MARIO:** (solo) No corro. Quien corre se hace mirar. Camino normal, bolsa de vino en la mano, bolsa de plástico dentro de la bolsa.
 *(혼잣말) 뛰지 않는다. 뛰면 눈에 띈다. 평범하게 걷고, 와인 봉지를 들고, 비닐봉지는 그 안에 넣는다.*
@@ -353,11 +353,11 @@
 **100. MARIO:** ¿Vigilaron el edificio? ¿Con gabardina y bufanda roja?
 *건물을 감시했다고? 바바리코트에 빨간 스카프?*
 
-**101. DANI:** No lo sé. Yo solo vi un coche gris con la matrícula acabada en... siete, siete, cuatro.
-*모르겠어요. 번호가 7, 7, 4로 끝나는 회색 차만 봤어요.*
+**101. DANI:** No lo sé. Yo solo vi un coche gris, y la matrícula acababa en... siete, siete, cuatro, creo.
+*모르겠어요. 회색 차만 봤고, 번호판이 7, 7, 4로 끝났던 것 같아요.*
 
-**102. MARIO:** Siete, siete, cuatro. Lo guardo. Dani, un favor más: si alguien te pregunta por mí, no sabes nada. Estás ocupado con una factura.
-*7, 7, 4. 기억해 둘게. 다니, 부탁 하나 더. 누가 나에 대해 물으면 아무것도 모른다고 해. 영수증 때문에 바쁘다고.*
+**102. MARIO:** Siete, siete, cuatro, lo guardo en la cabeza. Dani, te pido un favor más: si alguien te pregunta por mí, no sabes nada. Estás ocupado con una factura.
+*7, 7, 4, 머릿속에 담아 둘게. 다니, 부탁 하나 더 할게. 누가 나에 대해 물으면 아무것도 모른다고 해. 영수증 때문에 바쁘다고.*
 
 **103. DANI:** Eso es verdad. Tengo trescientas facturas encima de la mesa.
 *그건 사실이에요. 책상에 영수증이 삼백 장 있거든요.*
@@ -436,8 +436,8 @@
 
 ## 장면 10 — 마드리드, 마리오의 집 (월요일 23:10)
 
-**126. MARIO:** (solo) La copia: treinta y ocho páginas. Las escondo en tres sitios: nueve en el libro de cocina de mamá, doce dentro de la funda del sofá, diecisiete detrás del cuadro de la abuela.
-*(혼잣말) 사본 서른여덟 장. 세 곳에 나눠 숨긴다. 어머니 요리책에 아홉 장, 소파 커버 안에 열두 장, 할머니 그림 뒤에 열일곱 장.*
+**126. MARIO:** (solo) Hago la copia de las treinta y ocho páginas y las escondo en tres sitios: nueve en el libro de cocina de mamá, doce dentro de la funda del sofá y diecisiete detrás del cuadro de la abuela.
+*(혼잣말) 서른여덟 장을 복사해서 세 곳에 숨긴다. 어머니 요리책에 아홉 장, 소파 커버 안에 열두 장, 할머니 그림 뒤에 열일곱 장.*
 
 **127. MARIO:** (solo) Las seis fotos se quedan en el banco. Y la llave... otra vez debajo del cajón.
 *(혼잣말) 사진 여섯 장은 은행에 둔다. 그리고 열쇠는... 다시 서랍 밑으로.*
@@ -448,8 +448,8 @@
 **129. MARIO:** (solo) Pero en mi informe no puse el número del expediente. Lo puse a lápiz, en una nota que no entregué.
 *(혼잣말) 하지만 내 보고서에는 파일 번호를 쓰지 않았다. 제출하지 않은 메모에 연필로 적었을 뿐이다.*
 
-**130. MARIO:** (mensaje) Marta, ya tengo el vino bueno: dieciocho euros, con lazo y con factura. El domingo lo pruebas.
-*(메시지) 마르타, 좋은 와인 샀어. 18유로, 리본에 영수증까지. 일요일에 맛봐.*
+**130. MARIO:** (mensaje) Marta, ya tengo el vino bueno. Me ha costado dieciocho euros, con lazo y con factura, y el domingo lo pruebas.
+*(메시지) 마르타, 좋은 와인 샀어. 18유로였고 리본에 영수증까지 받았어. 일요일에 맛봐.*
 
 **131. MARTA:** (mensaje) ¿Quién eres y qué has hecho con mi hermano?
 *(메시지) 누구세요, 우리 오빠를 어떻게 하셨어요?*

@@ -129,8 +129,8 @@
 **33. MARIO:** ¿Está listo el contenedor?
 *컨테이너 준비됐어요?*
 
-**34. ORIOL:** Sí. Lo registré como «piezas de plástico», igual que los otros. Número TGHU 5520.
-*네. 다른 것들처럼 "플라스틱 부품"으로 등록했어요. 번호는 TGHU 5520.*
+**34. ORIOL:** Sí, lo registré como «piezas de plástico», igual que los otros, y el número del contenedor es TGHU 5520.
+*네, 다른 것들처럼 "플라스틱 부품"으로 등록했고, 컨테이너 번호는 TGHU 5520입니다.*
 
 **35. MARIO:** ¿Y el sistema lo deja pasar sin revisión?
 *그러면 시스템이 검사 없이 통과시키나요?*

@@ -170,8 +170,8 @@
 
 ## 장면 4 — 카디스, 식당 (월요일 14:30)
 
-**45. CAMARERO:** Buenas tardes. Tenemos ★menú del día: primero, segundo, postre y bebida.
-*안녕하세요. 오늘의 정식이 있습니다. 첫 번째 요리, 두 번째 요리, 디저트, 음료예요.*
+**45. CAMARERO:** Buenas tardes. Hoy tenemos ★menú del día, que incluye un primer plato, un segundo, un postre y una bebida.
+*안녕하세요. 오늘은 오늘의 정식이 있는데, 첫 번째 요리와 두 번째 요리, 디저트, 음료가 포함되어 있습니다.*
 
 **46. MARIO:** ¿Qué hay de primero?
 *첫 번째 요리는 뭐가 있죠?*

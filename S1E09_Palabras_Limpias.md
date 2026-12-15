@@ -63,8 +63,8 @@
 
 ## 장면 2 — 마드리드, 카페 (금요일 09:15)
 
-**12. MARIO:** Primera frase: «¿Has comido ya?».
-*첫 번째 문장: "벌써 밥 먹었어?"*
+**12. MARIO:** Para la primera, usaremos esta frase: «¿Has comido ya?».
+*첫 번째로는 이 문장을 쓰자. "벌써 밥 먹었어?"*
 
 **13. DANI:** ¿Qué significa?
 *무슨 뜻이에요?*
@@ -75,14 +75,14 @@
 **15. DANI:** Fácil. Es una frase que mi tía pregunta cada tres minutos.
 *쉽네요. 우리 이모가 삼 분마다 묻는 말이에요.*
 
-**16. MARIO:** Segunda: «Llevo el paraguas».
-*두 번째: "우산 가져가."*
+**16. MARIO:** La segunda frase que te propongo es: «Llevo el paraguas».
+*두 번째로 제안하는 문장은 이거야. "우산 가져가."*
 
 **17. DANI:** «Estoy limpio y no me siguen». Aunque no llueva.
 *"나는 깨끗하고 미행도 없다." 비가 안 와도요.*
 
-**18. MARIO:** Tercera: «Hace mucho calor en la oficina».
-*세 번째: "사무실이 너무 더워."*
+**18. MARIO:** Y la tercera, para terminar, es: «Hace mucho calor en la oficina».
+*그리고 마지막 세 번째는 이거야. "사무실이 너무 더워."*
 
 **19. DANI:** «Necesito verte en el Retiro, en el mismo banco, en una hora».
 *"한 시간 뒤에 레티로 같은 벤치에서 보자."*
@@ -122,8 +122,8 @@
 **29. LUCÍA:** Ibáñez, tu informe de Cádiz. Léeme la línea siete.
 *이바녜스, 카디스 보고서. 일곱 번째 줄 읽어 봐.*
 
-**30. MARIO:** «Taxi, ciento cuarenta y seis euros, con espera».
-*"택시, 백사십육 유로, 대기 포함."*
+**30. MARIO:** La línea siete dice: «Taxi, ciento cuarenta y seis euros, con espera». Es lo que pagué ese día.
+*7번째 줄은 이렇습니다. "택시, 백사십육 유로, 대기 포함." 그날 제가 낸 금액입니다.*
 
 **31. LUCÍA:** Ciento cuarenta y seis euros. Ida y vuelta al aeropuerto de Jerez. ¿Para qué querías ir a Jerez, si el puerto está en Cádiz?
 *백사십육 유로. 헤레스 공항 왕복이네. 항구는 카디스인데 헤레스엔 왜 가려고 했지?*

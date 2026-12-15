@@ -223,8 +223,8 @@
 **63. DANI:** Menos mal. Entonces, ¿qué han oído?
 *다행이네요. 그럼 뭘 들었을까요?*
 
-**64. MARIO:** Mis llamadas con mi madre y con Marta. Mis monólogos. Y, la noche en que volvimos de Cádiz, mi conversación con Aurelio, grabada en mi cabeza, pero no en voz alta... Todo lo que pueda parecer una pista.
-*어머니와 마르타와의 통화. 나의 혼잣말. 그리고 카디스에서 돌아온 날 밤 내가 중얼거린 말들. 단서가 될 만한 건 전부.*
+**64. MARIO:** Han grabado mis llamadas con mi madre y con Marta, y también mis monólogos. Y, la noche en que volvimos de Cádiz, algunas cosas que dije sin pensar, aunque no en voz alta... En resumen, todo lo que pueda parecer una pista.
+*어머니와 마르타와의 통화, 그리고 내 혼잣말까지 녹음됐어. 카디스에서 돌아온 날 밤에는 무심코 중얼거린 말도 있었을 거고, 크게 말하진 않았지만... 한마디로 단서가 될 만한 건 전부야.*
 
 **65. DANI:** ¿Y por qué entrar ahora? Si te vigilaban desde antes, ¿por qué se arriesgaron el martes?
 *그런데 왜 지금 들어왔을까요? 전부터 감시했다면 왜 화요일에 위험을 무릅썼죠?*

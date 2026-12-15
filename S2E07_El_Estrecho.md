@@ -303,8 +303,8 @@
 **84. MARIO:** Toma. Rellena la tarjeta de entrada con letra clara.
 *자. 입국 카드를 읽기 쉬운 글씨로 작성해.*
 
-**85. DANI:** Nombre, nacionalidad, hotel... ¿Profesión?
-*이름, 국적, 호텔... 직업은요?*
+**85. DANI:** Vale, entonces repasemos lo que me van a preguntar: mi nombre, mi nacionalidad, el hotel donde nos alojamos y, sobre todo, la profesión. ¿Cuál es la mía?
+*좋아요, 그럼 질문받을 걸 복습하죠. 제 이름, 국적, 묵는 호텔, 그리고 무엇보다 직업이요. 제 직업은 뭐죠?*
 
 **86. MARIO:** Ayudante comercial. Ni más ni menos.
 *영업 보조. 그 이상도 이하도 아냐.*
@@ -327,8 +327,8 @@
 **92. MARIO:** Respira por la nariz. Cuenta hasta tres. Responde.
 *코로 숨 쉬어. 셋까지 세. 그리고 대답해.*
 
-**93. DANI:** Uno, dos, tres... Ya estoy tranquilo.
-*하나, 둘, 셋... 이제 차분해졌어요.*
+**93. DANI:** Lo hago: uno, dos, tres... Ya estoy mucho más tranquilo, jefe, gracias por el truco.
+*해 볼게요. 하나, 둘, 셋... 훨씬 차분해졌어요, 팀장님, 요령 고마워요.*
 
 **94. MARIO:** Tienes las manos temblando.
 *손이 떨리고 있잖아.*
@@ -447,8 +447,8 @@
 **128. DANI:** Mire cuánta gente esperando.
 *기다리는 사람이 정말 많네요.*
 
-**129. MARIO:** Familias, taxistas, hoteles...
-*가족, 택시 기사, 호텔 직원들...*
+**129. MARIO:** Mira a tu alrededor: hay familias con maletas, taxistas que gritan y empleados de hoteles esperando a los turistas, y todos parecen normales.
+*주변을 봐. 짐을 든 가족들, 소리치는 택시 기사들, 관광객을 기다리는 호텔 직원들이 있는데, 다들 평범해 보여.*
 
 **130. DANI:** Aquel hombre sonríe como si nos conociera.
 *저 남자는 우리를 아는 사람처럼 웃고 있어요.*

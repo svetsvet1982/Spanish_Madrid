@@ -28,8 +28,8 @@
 **2. MARIO:** ¿Taquígrafo? Qué elegante. ¿Quién me recibe?
 *속기사요? 격식 차렸네. 누가 날 맞이하지?*
 
-**3. DANI:** Aurora Beltrán, de Inspección Interna. Cincuenta y tantos años, cero sonrisas.
-*내부 감사국 아우로라 벨트란이요. 쉰 몇 살에 웃음은 영 없는 분.*
+**3. DANI:** Se llama Aurora Beltrán y es de Inspección Interna. Tiene cincuenta y tantos años y no sonríe nunca.
+*이름은 아우로라 벨트란이고 내부 감사국 소속이에요. 쉰 몇 살인데 웃는 법이 없어요.*
 
 **4. MARIO:** ¿Sabes el motivo?
 *이유는 알아?*
@@ -76,8 +76,8 @@
 **16. BELTRÁN:** Es una entrevista de revisión. Pero cada palabra se registra. ★Quede constancia de que usted ha venido voluntariamente.
 *검토 면담입니다. 하지만 모든 말이 기록됩니다. 본인이 자발적으로 출석했다는 점을 기록해 두세요.*
 
-**17. ESCRIBIENTE:** Constancia hecha. Lunes, ocho cuarenta y siete.
-*기록했습니다. 월요일 8시 47분.*
+**17. ESCRIBIENTE:** Constancia hecha. Hoy es lunes y son las ocho y cuarenta y siete de la mañana.
+*기록했습니다. 오늘은 월요일이고 아침 8시 47분입니다.*
 
 **18. BELTRÁN:** ★De acuerdo con el reglamento, puede acompañarse de un representante. ¿Lo desea?
 *규정에 따라 대리인을 동반할 수 있습니다. 원하십니까?*

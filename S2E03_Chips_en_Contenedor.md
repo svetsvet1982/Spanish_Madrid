@@ -239,8 +239,8 @@
 **65. MARIO:** (solo) Tomo la muestra ★al azar: una de cada diez líneas. Así nadie piensa que busco algo concreto.
 *(혼잣말) 무작위로 표본을 뽑는다. 열 줄에 한 줄. 그러면 아무도 특정한 걸 찾는다고 생각하지 않는다.*
 
-**66. MARIO:** (solo) Cincuenta y tres líneas. Voy a escribirlas en columnas: número, destino, peso declarado, peso medido.
-*(혼잣말) 쉰세 줄. 열로 적는다. 번호, 목적지, 신고 중량, 실측 중량.*
+**66. MARIO:** (solo) Son cincuenta y tres líneas, así que voy a escribirlas en columnas para no perderme: en cada una pondré el número, el destino, el peso declarado y el peso medido.
+*(혼잣말) 쉰세 줄이라 헷갈리지 않게 열로 정리하겠다. 줄마다 번호, 목적지, 신고 중량, 실측 중량을 적어 넣을 것이다.*
 
 **67. ELENA:** ¿Quiere que le ponga el café aquí?
 *커피를 여기로 가져다 드릴까요?*
@@ -268,14 +268,14 @@
 
 ## 장면 6 — Terminal Sud, 회의실 (수요일 11:40)
 
-**74. MARIO:** (solo) Veamos la primera columna. Contenedor uno, declarado dieciocho mil cuatrocientos kilos, medido dieciocho mil trescientos.
-*(혼잣말) 첫 번째 열을 보자. 1번 컨테이너, 신고 18,400킬로, 실측 18,300킬로.*
+**74. MARIO:** (solo) Veamos la primera columna. El contenedor uno declaraba dieciocho mil cuatrocientos kilos y la báscula marcó dieciocho mil trescientos, así que todo parece normal.
+*(혼잣말) 첫 번째 열을 보자. 1번 컨테이너는 18,400킬로로 신고됐고 저울에는 18,300킬로가 찍혔으니 정상으로 보인다.*
 
 **75. MARIO:** (solo) Diferencia, cien kilos. Menos del uno por ciento. Bien.
 *(혼잣말) 차이는 백 킬로. 일 퍼센트 미만. 좋다.*
 
-**76. MARIO:** (solo) Dos, tres, cuatro. Todos dentro del margen.
-*(혼잣말) 2, 3, 4번. 모두 오차 범위 안이다.*
+**76. MARIO:** (solo) Los contenedores dos, tres y cuatro también están todos dentro del margen, así que sigo adelante.
+*(혼잣말) 2, 3, 4번 컨테이너도 모두 오차 범위 안이라서 계속 진행한다.*
 
 **77. MARIO:** (solo) Ocho, nueve: ★no coincide con el albarán, pero la diferencia es el cuatro por ciento. Aceptable.
 *(혼잣말) 8, 9번: 인도 증서와 맞지 않지만 차이는 사 퍼센트다. 허용 범위.*
@@ -304,8 +304,8 @@
 **85. MARIO:** ¿De noche? ¿Hay turnos de noche?
 *밤에요? 야간 근무조가 있습니까?*
 
-**86. JORDI:** Dos. Pero en el segundo, nadie quiere ser jefe.
-*둘 있어요. 하지만 두 번째 조에서는 아무도 조장이 되고 싶어 하지 않죠.*
+**86. JORDI:** Hay dos turnos, pero en el segundo nadie quiere ser jefe, así que siempre acabo mandando yo.
+*조가 둘 있는데, 두 번째 조에서는 아무도 조장이 되고 싶어 하지 않아서 결국 늘 제가 지시하게 되죠.*
 
 **87. MARIO:** (solo) Segundo turno de noche. Lo apunto.
 *(혼잣말) 두 번째 야간 근무조. 적어 둔다.*
@@ -371,8 +371,8 @@
 **104. MARIO:** (solo) Cincuenta y tres líneas. Cincuenta y dos dentro del margen. Una, no.
 *(혼잣말) 쉰세 줄. 쉰두 건은 오차 범위 안. 한 건은 아니다.*
 
-**105. MARIO:** (solo) Contenedor número treinta y siete. Origen: Asia. Mercancía: «componentes de plástico para electrodomésticos».
-*(혼잣말) 37번 컨테이너. 출발지: 아시아. 품목: "가전용 플라스틱 부품".*
+**105. MARIO:** (solo) Es el contenedor número treinta y siete: viene de Asia y en los papeles figura como «componentes de plástico para electrodomésticos».
+*(혼잣말) 37번 컨테이너다. 아시아에서 왔고, 서류에는 "가전용 플라스틱 부품"으로 적혀 있다.*
 
 **106. MARIO:** (solo) Peso declarado: dieciséis mil doscientos kilos. Peso medido: doce mil novecientos.
 *(혼잣말) 신고 중량: 16,200킬로. 실측 중량: 12,900킬로.*
@@ -383,8 +383,8 @@
 **108. MARIO:** (solo) Repito la resta con la calculadora. Dieciséis mil doscientos menos doce mil novecientos. Tres mil trescientos.
 *(혼잣말) 계산기로 다시 뺀다. 16,200 빼기 12,900. 3,300.*
 
-**109. MARIO:** (solo) El precinto, según el albarán, intacto. El destino, según el sistema, «tránsito».
-*(혼잣말) 인도 증서상 봉인은 온전. 시스템상 목적지는 "환적".*
+**109. MARIO:** (solo) Según el albarán, el precinto está intacto, pero según el sistema el destino es «tránsito», y esas dos cosas no encajan.
+*(혼잣말) 인도 증서에는 봉인이 온전하다고 되어 있지만 시스템상 목적지는 "환적"이다. 이 두 가지는 맞아떨어지지 않는다.*
 
 **110. MARIO:** (solo) Y la alerta de la báscula... la hora: las dos y diez de la madrugada. Segundo turno.
 *(혼잣말) 그리고 계근대 경고... 시각은 새벽 두 시 십 분. 두 번째 조.*
@@ -404,8 +404,8 @@
 **115. MARIO:** (solo) Pero necesito comprobarlo ★ni más ni menos que con una segunda báscula.
 *(혼잣말) 하지만 두 번째 저울로, 딱 그 방법으로 확인해야 한다.*
 
-**116. MARIO:** (solo) Escribo en la libreta: «Contenedor treinta y siete. Quince por ciento por debajo». No: veinte. Veinte.
-*(혼잣말) 수첩에 적는다. "37번 컨테이너. 십오 퍼센트 미달." 아니, 이십. 이십.*
+**116. MARIO:** (solo) Escribo en la libreta: «Contenedor treinta y siete, quince por ciento por debajo». No, espera, me corrijo: es un veinte por ciento, veinte exacto.
+*(혼잣말) 수첩에 적는다. "37번 컨테이너, 15퍼센트 미달." 아니, 잠깐, 고친다. 20퍼센트다, 정확히 20.*
 
 **117. MARIO:** (solo) Un número que no encaja. Mi número favorito.
 *(혼잣말) 맞지 않는 숫자. 내가 제일 좋아하는 숫자.*
@@ -418,8 +418,8 @@
 **118. LUCÍA:** (mensaje) «¿Primer informe de Terminal Sud? Sin adjetivos».
 *(문자) "Terminal Sud 첫 보고? 형용사 없이."*
 
-**119. MARIO:** (mensaje) «Cincuenta y tres pesajes revisados. Cincuenta y dos dentro de margen. Uno, treinta y siete, no».
-*(문자) "계량 오십삼 건 검토. 오십이 건은 오차 범위 내. 한 건, 37번은 아님."*
+**119. MARIO:** (mensaje) «He revisado cincuenta y tres pesajes: cincuenta y dos están dentro del margen y solo uno no lo está, el contenedor treinta y siete».
+*(문자) "계량 오십삼 건을 검토했습니다. 오십이 건은 오차 범위 안이고, 딱 한 건, 37번 컨테이너만 아닙니다."*
 
 **120. LUCÍA:** (mensaje) «¿Cuánto fuera de margen?».
 *(문자) "오차를 얼마나 벗어났지?"*
@@ -453,8 +453,8 @@
 **128. MARIO:** (solo) Y ahí, en una de las pilas, un contenedor que pesa menos que su papel.
 *(혼잣말) 그리고 저기 어느 더미에, 서류보다 가벼운 컨테이너 하나가 있다.*
 
-**129. MARIO:** (solo) Cádiz fue un número: 4471. Barcelona, otro: treinta y siete.
-*(혼잣말) 카디스는 숫자 하나, 4471이었다. 바르셀로나는 또 하나, 37.*
+**129. MARIO:** (solo) En Cádiz, la clave fue un número, el 4471, y aquí en Barcelona la clave es otro número, el treinta y siete.
+*(혼잣말) 카디스에서는 열쇠가 4471이라는 숫자였고, 여기 바르셀로나의 열쇠는 또 다른 숫자, 37이다.*
 
 **130. MARIO:** (solo) Regla de siempre: un dato suelto es un accidente. Dos datos son una dirección.
 *(혼잣말) 늘 지키는 규칙. 데이터 하나는 사고, 둘이면 방향이다.*

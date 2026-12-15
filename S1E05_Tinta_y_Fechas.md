@@ -227,8 +227,8 @@
 **63. NACHO:** Sí, falta uno. Alguien perforó la hoja con otra máquina.
 *맞아요, 하나가 없네요. 누군가 다른 천공기로 뚫었어요.*
 
-**64. MARIO:** Otra máquina, otra hoja, otra tinta y otro sello. Demasiado «otro».
-*다른 기계, 다른 장, 다른 잉크, 다른 도장. "다른" 게 너무 많아요.*
+**64. MARIO:** Otra máquina, otra hoja, otra tinta y otro sello: en este expediente hay demasiado «otro» para que sea casualidad.
+*다른 기계, 다른 장, 다른 잉크, 다른 도장까지, 이 서류에는 우연이라고 하기엔 "다른" 게 너무 많아요.*
 
 **65. NACHO:** En mi trabajo, cuando todo es «otro», es que nadie quiere ser el mismo.
 *제 일에서는 모든 게 "다르다"면, 아무도 제 모습 그대로이고 싶지 않다는 뜻이죠.*

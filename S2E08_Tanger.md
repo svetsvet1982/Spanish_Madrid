@@ -143,8 +143,8 @@
 **37. MARIO:** Tienes razón. Evítalos.
 *맞아. 피해 다녀.*
 
-**38. DANI:** Apunto: calles anchas, salidas dobles, cero rincones.
-*적어 둘게요. 넓은 길, 이중 출구, 구석은 제로.*
+**38. DANI:** Voy a apuntarlo: las calles son anchas, hay salidas dobles y no hay rincones donde alguien pueda escondernos.
+*적어 둘게요. 길이 넓고 출구가 두 개씩 있고, 누가 우리를 숨겨 줄 만한 구석이 없어요.*
 
 **39. MARIO:** Y una regla más: no llevamos nada importante encima.
 *규칙이 하나 더 있어. 중요한 건 아무것도 몸에 지니지 않는다.*
@@ -199,8 +199,8 @@
 
 ## 장면 5 — 탕헤르, 메디나 시장 (월요일 17:30)
 
-**54. HASSAN:** Pasen, pasen, hermanos. Cerámica, cuero, lámparas...
-*들어오세요, 형제들. 도자기, 가죽, 램프...*
+**54. HASSAN:** ¡Pasen, pasen, hermanos! Tengo cerámica, cuero y lámparas, todo hecho a mano, y para ustedes hay un precio especial.
+*들어오세요, 형제들! 도자기, 가죽, 램프가 있는데 전부 수제이고, 손님들께는 특별 가격을 드리지요.*
 
 **55. MARIO:** Solo miramos. Esa lámpara, ¿cuánto vale?
 *구경만 하는 겁니다. 저 램프는 얼마입니까?*

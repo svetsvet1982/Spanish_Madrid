@@ -256,8 +256,8 @@
 **70. MARIO:** No le pido el nombre. Le pido el número del expediente.
 *이름은 묻지 않겠습니다. 서류 번호를 묻는 겁니다.*
 
-**71. RAÚL:** (en voz baja) Cuatro, cuatro, siete, uno. Pero no me lo ha oído.
-*(낮은 목소리로) 4, 4, 7, 1. 하지만 제 말은 못 들으신 겁니다.*
+**71. RAÚL:** (en voz baja) Me repito el número del expediente, cuatro, cuatro, siete, uno, para no olvidarlo. Pero él no me ha oído decirlo.
+*(낮은 목소리로) 잊지 않으려고 서류 번호를 속으로 되뇌고 있어요. 4, 4, 7, 1. 하지만 그는 내가 말하는 걸 못 들었습니다.*
 
 **72. MARIO:** ¿Qué número? Ya lo he olvidado.
 *무슨 번호요? 벌써 잊었네요.*
@@ -324,8 +324,8 @@
 **90. MARIO:** Una mesa para uno, y pescado frito. Lo mejor que tenga.
 *일 인석이랑 생선튀김요. 가장 좋은 걸로요.*
 
-**91. CAMARERO:** Pescaíto frito, adobo y una cerveza fría. Es lo mejor que tengo y lo único.
-*생선튀김, 아도보, 차가운 맥주. 제일 좋은 건데 유일한 것이기도 하죠.*
+**91. CAMARERO:** Hoy tenemos pescaíto frito, adobo y una cerveza fría para acompañar. Es lo mejor que tengo y lo único.
+*오늘은 생선튀김과 아도보, 그리고 곁들일 차가운 맥주가 있습니다. 제일 좋은 건데 유일한 것이기도 하죠.*
 
 **92. MARIO:** Me parece perfecto.
 *완벽하네요.*

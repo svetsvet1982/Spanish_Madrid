@@ -120,8 +120,8 @@
 **30. REGISTRADORA:** ¿Tiene el número de inscripción o el CIF?
 *등록 번호나 사업자 번호가 있으신가요?*
 
-**31. MARIO:** El CIF: B, ocho, seis, uno, uno, tres, nueve, nueve, cero.
-*사업자 번호요. B-86113990.*
+**31. MARIO:** Se lo dicto despacio para que no haya errores: el CIF es la letra B y después ocho, seis, uno, uno, tres, nueve, nueve, cero.
+*실수가 없도록 천천히 불러 드릴게요. 사업자 번호는 알파벳 B 다음에 팔, 육, 일, 일, 삼, 구, 구, 영입니다.*
 
 **32. REGISTRADORA:** Un momento. Tengo que comprobar su identidad y su motivo.
 *잠시만요. 신원과 사유를 확인해야 합니다.*
@@ -321,8 +321,8 @@
 **91. CAMARERO:** ¿Qué va a ser? Hoy hay menú de mediodía. Perdón, el menú del día.
 *뭘로 하시겠어요? 오늘은 점심 정식이 있어요. 아니, "오늘의 메뉴"요.*
 
-**92. MARIO:** Un menú, por favor. Primero, crema de calabaza; segundo, bacalao.
-*정식 하나 주세요. 첫 번째는 호박 크림 수프, 두 번째는 대구요.*
+**92. MARIO:** Quiero el menú, por favor. De primero tomaré la crema de calabaza y de segundo, el bacalao.
+*정식으로 주세요. 첫 번째 요리는 호박 크림 수프로 하고, 두 번째는 대구로 하겠습니다.*
 
 **93. CAMARERO:** ¿Y para beber?
 *마실 건요?*
@@ -379,8 +379,8 @@
 
 ## 장면 8 — 바르셀로나, 호텔 방 (목요일 17:30)
 
-**110. MARIO:** (solo) Escut Segur, Delta Mar, Lux Participaciones, Gestora Faro. Cuatro nombres, ninguna cara.
-*(혼잣말) 에스쿠트 세구르, 델타 마르, 룩스 파르티시파시오네스, 제스토라 파로. 이름 넷, 얼굴은 없어.*
+**110. MARIO:** (solo) Tengo cuatro nombres de sociedades, Escut Segur, Delta Mar, Lux Participaciones y Gestora Faro, y sin embargo todavía no he visto ni una sola cara.
+*(혼잣말) 회사 이름이 넷이다. 에스쿠트 세구르, 델타 마르, 룩스 파르티시파시오네스, 제스토라 파로. 그런데 아직 얼굴은 하나도 보지 못했다.*
 
 **111. MARIO:** (teléfono) Meritxell, perdone la hora. ¿Conoce a un tal Albert Roca?
 *(전화) 메리첼, 늦은 시간에 죄송합니다. 알베르트 로카라는 분을 아십니까?*

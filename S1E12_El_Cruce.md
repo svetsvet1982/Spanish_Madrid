@@ -118,8 +118,8 @@
 **29. MARIO:** El directo, por favor. ¿Con asiento? Prefiero ventanilla.
 *직행으로요. 좌석 지정되나요? 창가 쪽이 좋아요.*
 
-**30. EMPLEADA:** Sí, todos los billetes llevan ★asiento reservado. Ventanilla, coche cuatro, asiento doce. ¿Y la vuelta?
-*네, 모든 표에 좌석이 지정돼 있습니다. 창가, 4호차 12번 좌석이에요. 돌아오는 건요?*
+**30. EMPLEADA:** Sí, todos los billetes llevan ★asiento reservado. Le doy ventanilla, en el coche cuatro, asiento doce. ¿Y la vuelta?
+*네, 모든 표에 좌석이 지정돼 있습니다. 4호차 12번 창가 좌석으로 드릴게요. 돌아오는 건요?*
 
 **31. MARIO:** El domingo por la tarde. Lo más tarde que haya.
 *일요일 오후요. 가능한 가장 늦은 걸로요.*
@@ -268,8 +268,8 @@
 **75. GLORIA:** Estoy segura. Lo que no estoy es tranquila. Son cosas distintas.
 *확신은 있어요. 마음이 편하지 않을 뿐이죠. 다른 거예요.*
 
-**76. GLORIA:** (el camarero se aleja) Ahora, ★de pasada: mi bolso, su bolsillo, un pañuelo. Dos segundos.
-*(웨이터가 멀어진다) 이제 지나가는 김에요. 제 가방, 당신 주머니, 휴지 한 장. 이 초예요.*
+**76. GLORIA:** (el camarero se aleja) Ahora, ★de pasada, y en dos segundos: dejo caer mi bolso junto a usted, usted me coge un pañuelo y su bolsillo se queda con la entrega.
+*(웨이터가 멀어진다) 이제 지나가는 김에, 이 초 만에 합니다. 제 가방을 당신 옆에 떨어뜨리면 당신이 휴지를 집어 주고, 전달물은 당신 주머니로 들어가는 겁니다.*
 
 **77. MARIO:** Cuando quiera.
 *언제든 하세요.*
@@ -363,20 +363,20 @@
 **104. MARIO:** Una contraseña con memoria. Es la mejor. Pruébala.
 *기억이 담긴 비밀번호군. 제일 좋은 거지. 입력해 봐.*
 
-**105. DANI:** Dentro. Ciento veinte mil líneas. Fecha de entrada, fecha de salida, matrícula del camión, destino y código de autorización.
-*열렸어요. 십이만 줄이에요. 반입일, 반출일, 트럭 번호판, 목적지, 승인 코드.*
+**105. DANI:** Estoy dentro. El archivo tiene ciento veinte mil líneas, y cada una incluye la fecha de entrada, la de salida, la matrícula del camión, el destino y el código de autorización.
+*들어왔어요. 파일은 십이만 줄이고, 각 줄에는 반입일과 반출일, 트럭 번호판, 목적지, 승인 코드가 들어 있어요.*
 
 **106. MARIO:** Busca MSKU 4471.
 *MSKU 4471을 찾아.*
 
-**107. DANI:** Aquí. Entrada: trece de marzo, veintidós y cincuenta, Cádiz. Salida: catorce de marzo, tres y doce de la madrugada.
-*여기 있어요. 반입: 3월 13일 22시 50분, 카디스. 반출: 3월 14일 새벽 3시 12분.*
+**107. DANI:** Aquí está: el camión entró en Cádiz el trece de marzo a las veintidós y cincuenta, y salió el catorce de marzo a las tres y doce de la madrugada.
+*여기 있어요. 트럭은 3월 13일 22시 50분에 카디스로 들어왔고, 3월 14일 새벽 3시 12분에 나갔어요.*
 
 **108. MARIO:** Cuatro horas y veintidós minutos en el puerto. Y la inspección pasó de largo, con el código siete-siete.
 *항구에 네 시간 이십이 분 있었군. 그리고 검사는 7-7 코드로 건너뛰었고.*
 
-**109. DANI:** Matrícula del camión: siete mil ochocientos quince, K H T. Destino: Torrejón de Ardoz. «Faro Logística».
-*트럭 번호판은 7815 KHT. 목적지는 토레혼 데 아르도스. "파로 로지스티카".*
+**109. DANI:** La matrícula del camión es siete mil ochocientos quince, K H T, y su destino es Torrejón de Ardoz, a nombre de «Faro Logística».
+*트럭 번호판은 7815 KHT이고, 목적지는 토레혼 데 아르도스의 "파로 로지스티카"로 되어 있어요.*
 
 **110. MARIO:** «Faro». Ya lo había oído, pero solo como un nombre en una conversación. Ahora es una dirección con camión.
 *"파로". 들어 본 적은 있지만 대화 속 이름으로만 들었어. 이제는 트럭이 찾아간 주소가 됐네.*
@@ -387,8 +387,8 @@
 **112. MARIO:** Mira la columna final. ¿Qué dice?
 *마지막 열을 봐. 뭐라고 되어 있어?*
 
-**113. DANI:** Siete-siete, y una firma electrónica: J.M.R.
-*7-7, 그리고 전자 서명이 있어요. J.M.R.이요.*
+**113. DANI:** Lleva el código siete-siete y, además, una firma electrónica: J.M.R.
+*7-7 코드가 붙어 있고, 거기에 전자 서명도 있어요. J.M.R.이요.*
 
 **114. MARIO:** J.M.R., siete veces en el Libro del Muelle. Ahora también en la base de datos oficial. Nadie puede decir que son casualidades.
 *J.M.R.은 장부에서 일곱 번 나왔지. 이제 공식 데이터베이스에도 나와. 아무도 우연이라고 못 해.*

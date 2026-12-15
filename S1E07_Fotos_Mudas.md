@@ -261,8 +261,8 @@
 
 ## 장면 6 — 카디스, 교대 조장 사무실 (수요일 09:12)
 
-**73. MARIO:** Dani, ¿me oyes? Doy un golpecito en el micro: una foto, un golpe.
-*다니, 들려? 마이크를 톡 칠게. 사진 한 장에 한 번이야.*
+**73. MARIO:** Dani, ¿me oyes? Voy a dar un golpecito en el micro cada vez que haga una foto, así que un golpe significa una foto.
+*다니, 들려? 사진을 찍을 때마다 마이크를 톡 칠게. 그러니까 한 번 치면 사진 한 장이라는 뜻이야.*
 
 **74. DANI:** (auricular) Te oigo. Empieza por la portada.
 *(이어폰) 들려요. 표지부터 시작하세요.*
@@ -273,11 +273,11 @@
 **76. RAÚL:** Aguanto la hoja con las dos manos para que no se mueva.
 *제가 종이를 두 손으로 눌러서 안 움직이게 할게요.*
 
-**77. MARIO:** Perfecto. Siguiente. Hoja uno: fecha, hora, matrícula, firma.
-*좋습니다. 다음. 1장: 날짜, 시간, 번호판, 서명.*
+**77. MARIO:** Perfecto. Siguiente. En la hoja uno están la fecha, la hora, la matrícula y la firma, y todo se lee bien.
+*좋습니다. 다음. 1장에는 날짜와 시간, 번호판, 서명이 다 있고 전부 잘 읽혀요.*
 
-**78. MARIO:** Hoja dos... hoja tres... Siempre la misma firma: una «O» y un garabato.
-*2장... 3장... 항상 같은 서명이야. "O"와 휘갈긴 선.*
+**78. MARIO:** Miro la hoja dos y la hoja tres, y siempre veo la misma firma: una «O» y un garabato.
+*2장과 3장을 보는데, 서명은 항상 똑같아. "O" 하나와 휘갈긴 선이야.*
 
 **79. RAÚL:** Esa es la firma del Reloj. Así firma desde hace dos años.
 *그게 시계의 서명이에요. 이 년 전부터 그렇게 서명해요.*
@@ -312,17 +312,17 @@
 **89. DANI:** (auricular, baja la voz) Repítelo despacio. Hay que ★estar al tanto de esa hoja.
 *(이어폰, 목소리를 낮추며) 천천히 다시 말해 줘요. 그 장은 꼭 파악해 둬야 해요.*
 
-**90. MARIO:** Viernes, once de la mañana, Terminal Norte. Dos iniciales: R.V. y J.M.R.
-*금요일 오전 열한 시, 북쪽 터미널. 이니셜 둘: R.V.와 J.M.R.*
+**90. MARIO:** Es el viernes a las once de la mañana, en la Terminal Norte, y solo aparecen dos iniciales: R.V. y J.M.R.
+*금요일 오전 열한 시 북쪽 터미널이고, 이니셜은 둘뿐이에요. R.V.와 J.M.R.*
 
 **91. RAÚL:** ¿Es lo que esperaba?
 *기대하신 게 그거였습니까?*
 
-**92. MARIO:** Más. Mucho más. Hoja treinta... hoja cuarenta... y la última: hoja cuarenta y siete.
-*그 이상이에요. 훨씬 더요. 30장... 40장... 그리고 마지막, 47장.*
+**92. MARIO:** Hay más. Mucho más. Sigo pasando hojas, la treinta, la cuarenta, y la última es la hoja cuarenta y siete.
+*그 이상이에요. 훨씬 더요. 계속 넘기는데 30장, 40장을 지나 마지막이 47장입니다.*
 
-**93. MARIO:** Contraportada. Última foto. Cuarenta y siete hojas, cincuenta y cuatro fotos.
-*뒤표지. 마지막 사진. 마흔일곱 장에 사진은 쉰네 장.*
+**93. MARIO:** Fotografío la contraportada y hago la última foto. En total son cuarenta y siete hojas y cincuenta y cuatro fotos.
+*뒤표지를 찍으면서 마지막 사진을 찍었어. 전부 마흔일곱 장에 사진은 쉰네 장이야.*
 
 ---
 

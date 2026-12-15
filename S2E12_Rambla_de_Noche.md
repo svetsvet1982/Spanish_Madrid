@@ -41,8 +41,8 @@
 **6. MARIO:** ¿Qué aspecto tenía?
 *어떻게 생겼던가요?*
 
-**7. NÚRIA:** Cincuenta años, abrigo oscuro, ★ir a lo suyo, como si tuviera prisa. Educado, pero raro.
-*오십 세쯤, 어두운 코트, 자기 볼일만 보는 듯 바쁜 척했어요. 예의는 발랐지만 이상했어요.*
+**7. NÚRIA:** Es un hombre de unos cincuenta años con abrigo oscuro que parecía ★ir a lo suyo, como si tuviera prisa; muy educado, pero un poco raro.
+*오십 세쯤 되는 어두운 코트의 남자였는데, 자기 볼일만 보는 듯 바빠 보였어요. 아주 예의 바르지만 좀 이상했어요.*
 
 **8. MARIO:** ¿Y qué preguntó exactamente?
 *정확히 뭘 물었죠?*
@@ -135,14 +135,14 @@
 **34. MARIO:** (solo) ★Escaparate de una tienda de sombreros. Qué ironía. Reflejo: detrás, a veinte metros, el sombrero gris.
 *(혼잣말) 모자 가게 진열창이라니 아이러니군. 반사된 모습: 뒤 이십 미터에 회색 모자.*
 
-**35. MARIO:** (solo) Me ajusto los zapatos. Me agacho. Cuento hasta cinco. El sombrero se queda quieto delante de una farmacia.
-*(혼잣말) 신발 끈을 고친다. 몸을 숙인다. 다섯까지 센다. 모자는 약국 앞에서 가만히 서 있다.*
+**35. MARIO:** (solo) Me ajusto los zapatos y me agacho para mirar atrás. Cuento hasta cinco, y el sombrero se queda quieto delante de una farmacia.
+*(혼잣말) 신발을 고치는 척 몸을 숙여 뒤를 살핀다. 다섯까지 세는 동안 모자 쓴 남자는 약국 앞에서 가만히 서 있다.*
 
 **36. MARIO:** (solo) Ahora ★cambio de acera sin cruzar por el paso de peatones. Es una pequeña prueba.
 *(혼잣말) 이제 횡단보도를 쓰지 않고 길 건너편으로 간다. 작은 시험이야.*
 
-**37. MARIO:** (solo) Cruzo. Espero a un coche. Miro el reloj. Dos, tres, cuatro...
-*(혼잣말) 건넌다. 차를 기다린다. 시계를 본다. 둘, 셋, 넷...*
+**37. MARIO:** (solo) Cruzo la calle y espero a que pase un coche. Miro el reloj como si esperara a alguien y cuento: dos, tres, cuatro...
+*(혼잣말) 길을 건너 차가 지나가기를 기다린다. 누군가를 기다리는 듯 시계를 보며 센다. 둘, 셋, 넷...*
 
 **38. MARIO:** (solo) El sombrero cruza también. Con un coche de por medio. Es él.
 *(혼잣말) 모자도 건넌다. 차 한 대를 사이에 두고. 그 사람이다.*
@@ -251,8 +251,8 @@
 **70. MARIO:** (solo) Callejón. Oscuro, húmedo. No me gusta, pero tiene algo bueno: un callejón sin salida para él, no para mí.
 *(혼잣말) 골목. 어둡고 축축하다. 맘에 안 들지만 좋은 점이 있어. 그에게만 막다른 골목이고 나에게는 아니야.*
 
-**71. MARIO:** (solo) Me escondo detrás de un contenedor. Espero. Cuento.
-*(혼잣말) 쓰레기 컨테이너 뒤에 숨는다. 기다린다. 센다.*
+**71. MARIO:** (solo) Me escondo detrás de un contenedor y espero sin hacer ruido. Voy contando los segundos hasta que se van.
+*(혼잣말) 쓰레기 컨테이너 뒤에 숨어 소리 없이 기다린다. 그들이 떠날 때까지 초를 센다.*
 
 **72. MARIO:** (solo) Pasos. Dos hombres. Uno es el sombrero gris. El otro lleva una chaqueta negra y un móvil en la mano.
 *(혼잣말) 발소리. 두 남자. 하나는 회색 모자. 다른 하나는 검은 점퍼를 입고 손에 휴대폰을 들었다.*
@@ -288,8 +288,8 @@
 **81. MARIO:** (solo) Chaqueta mira hacia atrás. Yo me agacho para atarme el zapato. Punto ciego: él mira donde yo ya no estoy.
 *(혼잣말) 점퍼가 뒤를 돌아본다. 나는 신발 끈 매는 척 몸을 숙인다. 사각지대. 그는 내가 이미 없는 곳을 본다.*
 
-**82. MARIO:** (teléfono) Dani, sigo al segundo hombre. Chaqueta negra, treinta y pocos años, camina rápido.
-*(전화) 다니, 두 번째 남자를 따라가는 중이야. 검은 점퍼, 삼십 대 초반, 걸음이 빨라.*
+**82. MARIO:** (teléfono) Dani, sigo al segundo hombre, que lleva una chaqueta negra, tiene treinta y pocos años y camina muy rápido.
+*(전화) 다니, 두 번째 남자를 따라가는 중이야. 검은 점퍼를 입었고 삼십 대 초반이고 걸음이 아주 빨라.*
 
 **83. DANI:** Te oigo mal. ¿Dónde estás?
 *소리가 잘 안 들려요. 어디예요?*
@@ -315,11 +315,11 @@
 **90. CHAQUETA:** (al teléfono) Lo siento, jefe. Mañana lo vuelvo a intentar. Ya sé que usted prefiere que no haya ruido.
 *(전화로) 죄송합니다, 보스. 내일 다시 시도하겠습니다. 소란이 없는 걸 선호하시는 거 압니다.*
 
-**91. MARIO:** (solo) El número en la pantalla... lo veo a través de su hombro: «nueve, uno...». Prefijo de Madrid.
-*(혼잣말) 화면의 번호가... 어깨 너머로 보인다. "구, 일..." 마드리드 지역번호.*
+**91. MARIO:** (solo) Veo el número en su pantalla a través de su hombro, y empieza por nueve, uno, que es el prefijo de Madrid.
+*(혼잣말) 어깨 너머로 그의 화면에 뜬 번호가 보이는데, 구, 일로 시작한다. 마드리드 지역번호다.*
 
-**92. MARIO:** (solo) Nueve, uno, cinco, cinco, ocho... no veo el resto. Pero es un fijo de Madrid.
-*(혼잣말) 9, 1, 5, 5, 8... 나머지는 안 보인다. 하지만 마드리드 유선 번호다.*
+**92. MARIO:** (solo) Alcanzo a leer nueve, uno, cinco, cinco, ocho, pero no veo el resto de las cifras; aun así, es un fijo de Madrid.
+*(혼잣말) 9, 1, 5, 5, 8까지는 읽었지만 나머지 숫자는 보이지 않는다. 그래도 마드리드 유선 번호다.*
 
 **93. CHAQUETA:** (al teléfono) Sí, jefe. Entendido. Sin ruido. Hasta mañana.
 *(전화로) 네, 보스. 알겠습니다. 소란 없이요. 내일 뵙겠습니다.*
@@ -352,8 +352,8 @@
 **101. DANI:** ¿Y el teléfono que has visto?
 *보신 전화번호는요?*
 
-**102. MARIO:** Cinco cifras: nueve, uno, cinco, cinco, ocho. Fijo de Madrid.
-*다섯 자리야. 9-1-5-5-8. 마드리드 유선.*
+**102. MARIO:** Solo pude ver cinco cifras, y te las digo para que las apuntes: nueve, uno, cinco, cinco, ocho. Es un fijo de Madrid.
+*다섯 자리만 볼 수 있었어. 적어 두라고 불러 줄게. 9, 1, 5, 5, 8. 마드리드 유선 번호야.*
 
 **103. DANI:** Mañana lo cruzo con el móvil de prepago de Oriol y con la gestora de Lisboa.
 *내일 오리올의 선불 휴대폰, 리스본 관리 회사와 교차해 볼게요.*

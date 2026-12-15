@@ -131,8 +131,8 @@
 **33. MARIO:** Voy a ★hacerme pasar por un comprador. Un broker de Valencia con prisa.
 *구매자 행세를 할 거야. 급한 발렌시아의 브로커로.*
 
-**34. DANI:** Pues necesitas una historia sólida. Nombre, empresa, carga, motivo de la prisa.
-*그럼 탄탄한 이야기가 필요해요. 이름, 회사, 화물, 서두르는 이유까지.*
+**34. DANI:** Pues necesitas una historia sólida: tienes que saber cómo te llamas, para qué empresa trabajas, qué carga buscas y por qué tienes tanta prisa.
+*그럼 탄탄한 이야기가 필요해요. 이름이 뭔지, 어느 회사에서 일하는지, 어떤 화물을 찾는지, 왜 그렇게 서두르는지 알고 있어야 하죠.*
 
 **35. MARIO:** Martín Ibarra. Empresa de logística de Sagunto. Carga: componentes electrónicos.
 *마르틴 이바라. 사군토의 물류회사. 화물은 전자 부품.*

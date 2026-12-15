@@ -36,8 +36,8 @@
 **4. MARIO:** ¿Ya?
 *됐어?*
 
-**5. DANI:** Ya. Uno, dos, tres. Té con menta, por favor.
-*됐어요. 하나, 둘, 셋. 민트티 부탁합니다.*
+**5. DANI:** Ya está. Estoy probando el micrófono: uno, dos, tres. Y, ya que estamos, un té con menta, por favor.
+*됐어요. 마이크를 시험하는 중이에요. 하나, 둘, 셋. 그리고 온 김에 민트티도 한 잔 부탁합니다.*
 
 **6. MARIO:** Reproduce.
 *재생해 봐.*
@@ -223,8 +223,8 @@
 **61. MARIO:** Aquí tiene. Un solo documento, como dijimos.
 *여기 있습니다. 말씀하신 대로 서류 한 건입니다.*
 
-**62. KARIM:** Veamos. (lee en silencio) Conocimiento de embarque, Barcelona...
-*어디 봅시다. (조용히 읽는다) 선하증권, 바르셀로나...*
+**62. KARIM:** Veamos. (lee en silencio) Aquí pone «Conocimiento de embarque, Barcelona», y ahora tengo que comprobar los demás datos con calma.
+*어디 봅시다. (조용히 읽는다) 여기 "선하증권, 바르셀로나"라고 되어 있군요. 이제 나머지 내용을 차분히 확인해야겠습니다.*
 
 **63. MARIO:** Todo en regla. Nada raro.
 *모두 정상입니다. 이상한 건 없어요.*

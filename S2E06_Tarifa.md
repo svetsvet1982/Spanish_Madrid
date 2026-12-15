@@ -82,8 +82,8 @@
 **19. MARIO:** Claro. ¿Qué lleva?
 *좋아요. 뭐가 들어가죠?*
 
-**20. ROSA:** Boquerones, calamares, chopitos, un poco de merluza. Todo del día.
-*멸치, 오징어, 새끼오징어, 약간의 대구. 전부 오늘 잡은 거예요.*
+**20. ROSA:** Hoy tenemos boquerones, calamares, chopitos y un poco de merluza, y todo es del día, recién llegado del barco.
+*오늘은 멸치, 오징어, 새끼오징어, 그리고 대구가 조금 있고, 전부 오늘 배에서 막 들어온 거예요.*
 
 **21. ROSA:** También tenemos tortilla de camarones, pero se acaba pronto.
 *새우 부침개도 있는데 금방 떨어져요.*
@@ -175,8 +175,8 @@
 **48. PESCADOR:** Pues guárdelo. Hay quien se pone nervioso con los bolígrafos.
 *그럼 넣어 두세요. 볼펜에 예민한 사람들도 있어요.*
 
-**49. MARIO:** (solo) Nervioso por un bolígrafo. Interesante. Anoto: hora de la primera reacción, 18:42.
-*(혼자) 볼펜에 예민하다니. 흥미롭다. 기록: 첫 반응 시각 18시 42분.*
+**49. MARIO:** (solo) Se ha puesto nervioso solo por un bolígrafo, y eso es interesante. Anoto la hora de su primera reacción: las seis y cuarenta y dos de la tarde.
+*(혼자) 볼펜 하나에 예민해지다니 흥미롭다. 첫 반응 시각을 적어 둔다. 오후 6시 42분이다.*
 
 ---
 
@@ -209,8 +209,8 @@
 **58. MARIO:** (solo) Dos hombres, dos cajas por persona. Cada caja, unos veinte kilos. Se mueven sin hablar.
 *(혼자) 남자 둘, 한 사람당 상자 둘. 상자 하나에 약 20킬로. 말없이 움직인다.*
 
-**59. MARIO:** (solo) Hora exacta de salida: 00:10. La anoto con tinta, no con lápiz.
-*(혼자) 정확한 출항 시각 00:10. 연필이 아니라 잉크로 적는다.*
+**59. MARIO:** (solo) La hora exacta de salida fue las doce y diez de la noche, y la anoto con tinta, no con lápiz, porque no quiero que se borre.
+*(혼자) 정확한 출항 시각은 밤 열두 시 십 분이다. 지워지면 안 되니 연필이 아니라 잉크로 적는다.*
 
 **60. MARIO:** (solo) Si vuelve antes del amanecer, hay un ritmo. Si no vuelve, hay otra pregunta.
 *(혼자) 동트기 전에 돌아오면 일정한 리듬이 있는 거다. 안 돌아오면 다른 질문이 생긴다.*

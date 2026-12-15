@@ -167,8 +167,8 @@
 
 ## 장면 4 — 친촌, 시골집 거실 (일요일 11:00)
 
-**44. MARIO:** Entonces, un mes, quinientos euros, una fianza de otro mes. ¿Y la firma?
-*그럼 한 달, 오백 유로, 보증금 한 달 치. 서명은요?*
+**44. MARIO:** Entonces serían quinientos euros al mes durante un mes, más una fianza equivalente a otro mes. ¿Y la firma?
+*그러니까 한 달에 오백 유로이고, 보증금으로 한 달 치를 더 내는 거군요. 서명은요?*
 
 **45. PACO:** Cuando quieras. Pero antes, mira esto: la casa.
 *언제든. 하지만 먼저 이걸 봐라. 집이다.*
@@ -443,8 +443,8 @@
 **126. DANI:** Que habías ido a casa de tus padres. Con el vino del bazar.
 *부모님 댁에 갔다고요. 바자회에서 탄 와인 들고.*
 
-**127. MARIO:** Bien hecho. Cuenta lo de siempre: mi padre, mi madre y mi hermana.
-*잘했어. 늘 하던 얘기로 해. 아버지, 어머니, 여동생.*
+**127. MARIO:** Bien hecho. Cuenta lo de siempre: que en mi familia están mi padre, mi madre y mi hermana, y que nadie más sabe nada.
+*잘했어. 늘 하던 얘기로 해. 우리 가족은 아버지와 어머니, 여동생이고 그 외에는 아무도 모른다고.*
 
 **128. DANI:** Mario, ¿el sitio es de ★confianza?
 *마리오, 그 장소는 믿을 만해요?*

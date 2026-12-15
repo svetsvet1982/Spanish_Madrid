@@ -2,7 +2,7 @@
 ## El Interrogatorio (신문)
 
 - 난이도: 일상 장면 A2 / 내부 감사 면담 B1 중심
-- 분량: 133턴 / 9장면 / 핵심 표현 14개 (★ 표시)
+- 분량: 133턴 / 9장면 / 핵심 표현 12개 (★ 표시)
 - 이번 화 첩보 기술: **보고·부분 공개** — 사실은 하나도 거짓 없이, 공개 범위만 층층이 정해서 말한다
 - 일상 대화 장면: 장면 7(다니와 커피), 장면 9(어머니 통화)
 - 주의: 모든 인물·기관·사건은 허구. 압박은 대사·심리로만.
@@ -131,7 +131,7 @@
 **33. MARIO:** No lo sé. Pregúnteselo a ella. Yo solo cumplo órdenes.
 *모릅니다. 팀장님께 물어보세요. 저는 명령을 따를 뿐입니다.*
 
-**34. BELTRÁN:** ★Tengo entendido que usted visitó a un inspector jubilado en Sevilla.
+**34. BELTRÁN:** Tengo entendido que usted visitó a un inspector jubilado en Sevilla.
 *제가 알기로는 세비야에서 은퇴한 검사관을 만나셨더군요.*
 
 **35. MARIO:** Sí. Ignacio Quintero. Treinta años de experiencia. Es normal consultar a un antiguo inspector.
@@ -189,7 +189,7 @@
 **51. BELTRÁN:** ¿Eso es todo lo que el juez le dio?
 *판사가 준 건 그게 전부입니까?*
 
-**52. MARIO:** Eso es lo que puedo documentar hoy. ★Se lo agradezco si lo anota tal cual.
+**52. MARIO:** Eso es lo que puedo documentar hoy. Se lo agradezco si lo anota tal cual.
 *오늘 제가 입증할 수 있는 건 그겁니다. 그대로 적어 주시면 감사하겠습니다.*
 
 **53. BELTRÁN:** ¿Y lo que no puede documentar?
@@ -457,7 +457,7 @@
 
 ---
 
-## 핵심 표현 (14개)
+## 핵심 표현 (12개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -466,15 +466,13 @@
 | 3 | De acuerdo con el reglamento | 규정에 따라 | 18 |
 | 4 | Le advierto que… | ~임을 알려(경고해) 둡니다 | 20 |
 | 5 | En cuanto a… | ~에 관해서는 | 30 |
-| 6 | Tengo entendido que… | 제가 알기로는 ~입니다 | 34 |
-| 7 | Se lo agradezco | 감사하겠습니다 | 52 |
-| 8 | A mi juicio | 제 판단으로는 | 56 |
-| 9 | Con su permiso | 실례하겠습니다 | 72 |
-| 10 | poner al día (a alguien) | (누구에게) 현황을 알려 주다 | 81 |
-| 11 | Me pone un cortado | 코르타도 한 잔 주세요 | 93 |
-| 12 | Vamos a medias | 반반 나눠요 | 94 |
-| 13 | Estoy hecho polvo | 녹초야 | 95 |
-| 14 | Me debes una | 너 나한테 빚졌어 | 106 |
+| 6 | A mi juicio | 제 판단으로는 | 56 |
+| 7 | Con su permiso | 실례하겠습니다 | 72 |
+| 8 | poner al día (a alguien) | (누구에게) 현황을 알려 주다 | 81 |
+| 9 | Me pone un cortado | 코르타도 한 잔 주세요 | 93 |
+| 10 | Vamos a medias | 반반 나눠요 | 94 |
+| 11 | Estoy hecho polvo | 녹초야 | 95 |
+| 12 | Me debes una | 너 나한테 빚졌어 | 106 |
 
 ## 에피소드 말미 반전
 마리오는 면담 내내 장부를 입 밖에 내지 않았다. 그런데 루시아는 복도에서도, 벨트란에게도 "그 장부"를 먼저 꺼냈다. 판사 사건의 종결 시한은 금요일이고, 종결 지시의 서명은 "두 글자"다.

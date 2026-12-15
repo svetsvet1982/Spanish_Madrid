@@ -2,7 +2,7 @@
 ## Sin Factura (영수증 없음)
 
 - 난이도: 일상 장면 A2 / 데이터 대조·증인 면담 B1 중심
-- 분량: 141턴 / 9장면 / 핵심 표현 14개 (★ 표시)
+- 분량: 141턴 / 9장면 / 핵심 표현 12개 (★ 표시)
 - 이번 화 첩보 기술: **데이터 백업·사본 분산** — 같은 자료를 매체 둘 이상, 장소 셋 이상에 나누고 서로의 존재를 모르게 한다
 - 일상 대화 장면: 장면 5(파코 삼촌 통화), 장면 8(일요일 가족 식사 마무리)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
@@ -96,7 +96,7 @@
 **23. DANI:** Y cada guardián solo sabe lo suyo. Como en un convento.
 *그리고 각자 보관하는 사람은 자기 것만 알고요. 수도원처럼.*
 
-**24. MARIO:** Y sin tocar el equipo de la oficina. Todo desde aquí, ★por si acaso.
+**24. MARIO:** Y sin tocar el equipo de la oficina. Todo desde aquí, por si acaso.
 *그리고 사무실 장비는 건드리지 않아. 전부 여기서, 혹시 모르니까.*
 
 ---
@@ -209,7 +209,7 @@
 **58. MARIO:** Por eso no corro. Una inicial no es una firma.
 *그래서 서두르지 않습니다. 이니셜은 서명이 아니니까요.*
 
-**59. BEATRIZ:** Tome la hoja. Yo no la he visto. Y yo ★estoy al tanto de lo que le pasó al juez.
+**59. BEATRIZ:** Tome la hoja. Yo no la he visto. Y yo estoy al tanto de lo que le pasó al juez.
 *메모를 가져가세요. 저는 본 적 없습니다. 판사에게 일어난 일도 알고 있습니다.*
 
 **60. MARIO:** Gracias. Guárdese el miedo. Es más útil que el valor.
@@ -484,24 +484,324 @@
 
 ---
 
-## 핵심 표현 (14개)
+## 핵심 표현 (12개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
 | 1 | cuadrar las cuentas | 계산(장부)을 맞추다 | 3 |
 | 2 | Hacer una copia de seguridad | 백업을 하다 | 20 |
 | 3 | Más vale prevenir que curar | 예방이 치료보다 낫다 | 22 |
-| 4 | Por si acaso | 혹시 모르니까 | 24 |
-| 5 | dar carpetazo | (사건을) 덮다·종결하다 | 27 |
-| 6 | llegar hasta el fondo | 끝까지 파헤치다 | 40 |
-| 7 | Sin factura | 영수증(송장) 없이 | 49 |
-| 8 | Estar al tanto de | ~를 알고 있다 | 59 |
-| 9 | Hacerse cargo de | ~를 책임지다 | 66 |
-| 10 | Ni mucho menos | 결코 ~가 아니다 | 89 |
-| 11 | a salvo | 안전한 | 105 |
-| 12 | Poner la mesa | 상을 차리다 | 109 |
-| 13 | la sobremesa | 식후 담소 시간 | 120 |
-| 14 | ¿Quién se apunta? | 누가 할래? | 122 |
+| 4 | dar carpetazo | (사건을) 덮다·종결하다 | 27 |
+| 5 | llegar hasta el fondo | 끝까지 파헤치다 | 40 |
+| 6 | Sin factura | 영수증(송장) 없이 | 49 |
+| 7 | Hacerse cargo de | ~를 책임지다 | 66 |
+| 8 | Ni mucho menos | 결코 ~가 아니다 | 89 |
+| 9 | a salvo | 안전한 | 105 |
+| 10 | Poner la mesa | 상을 차리다 | 109 |
+| 11 | la sobremesa | 식후 담소 시간 | 120 |
+| 12 | ¿Quién se apunta? | 누가 할래? | 122 |
 
 ## 에피소드 말미 반전
 3월 14일 23시 40분, "LFERRER" 계정이 면제 코드 7-7을 입력했다. 같은 날 23시 52분, 루시아의 경비 보고서에는 마드리드 식당 영수증이 붙어 있다. 계정이 도용됐거나 영수증이 가짜이거나 — 둘 중 하나다. 루시아 페레르는 범인인가, 아니면 누군가 이용한 이름인가. 새벽 7시 30분, 그녀가 "보관한 것 전부"를 가져오라고 부른다.
+
+---
+
+## 시즌 1 A–Z 색인
+
+(핵심 표현 201개 · 제1~15화)
+
+### A
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| a beneficio de | ~을 위한 기금으로 | 9화 60턴 |
+| a cambio de | ~의 대가로, ~와 교환으로 | 11화 118턴 |
+| a contraluz | 빛에 비춰서 | 5화 48턴 |
+| ¿A cuánto está(n)…? | ~는 얼마예요? (시장에서 가격 묻기) | 5화 6턴 |
+| ¿A cuánto está? | 얼마예요? (가격이 어떻게 돼요?) | 9화 66턴 |
+| A decir verdad | 사실대로 말하면 | 2화 71턴 |
+| a deshoras | 제때가 아닌 시간에, 한밤중에 | 6화 90턴 |
+| a la altura de | ~ 높이(쯤)에 | 8화 77턴 |
+| a la hora en punto | 정각에 | 12화 49턴 |
+| A mi juicio | 제 판단으로는 | 14화 56턴 |
+| a nombre de | ~ 명의로 | 10화 39턴 |
+| a pocos pasos | 몇 걸음 거리에 | 10화 103턴 |
+| ¿A qué hora hay que dejar la habitación | 몇 시에 방을 비워야 하나요? | 4화 22턴 |
+| ¿A qué hora sale el próximo tren? | 다음 기차는 몇 시에 출발하나요? | 12화 27턴 |
+| a salvo | 안전한 | 15화 105턴 |
+| a solas | 단둘이 | 1화 10턴 |
+| a toda pastilla | 전속력으로 (구어) | 8화 123턴 |
+| aguantar el tipo | 침착하게 버티다 | 7화 104턴 |
+| alquilar | 임대하다, 빌리다 | 10화 31턴 |
+| Anda ya | 에이, 말도 안 돼 | 2화 109턴 |
+| aparcar en doble fila | 이중 주차하다 | 8화 31턴 |
+| asiento reservado | 지정 좌석 | 12화 30턴 |
+
+### B
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| bajar la voz | 목소리를 낮추다 | 13화 7턴 |
+
+### C
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| cada ocho horas | 여덟 시간마다 | 7화 7턴 |
+| caja de seguridad | 금고 | 3화 38턴 |
+| cambiar de carril | 차선을 바꾸다 | 8화 56턴 |
+| cambiar la cerradura | 자물쇠를 교체하다 | 10화 62턴 |
+| cerrar con llave | 열쇠로 잠그다 | 10화 90턴 |
+| chévere / guay | 멋져, 좋아 (중남미 / 스페인) | 1화 86–88턴 |
+| con retraso | 연착해서 | 12화 38턴 |
+| Con su permiso | 실례하겠습니다 | 14화 72턴 |
+| copia compulsada | 공증(대조 확인) 사본 | 5화 78턴 |
+| correr un riesgo | 위험을 감수하다 | 11화 113턴 |
+| cuadrar las cuentas | 계산(장부)을 맞추다 | 15화 3턴 |
+| cuanto antes | 가능한 한 빨리 | 4화 45턴 |
+| ¿Cuánto le debo? | 얼마를 드리면 되죠? | 5화 11턴 |
+| Cuente conmigo | 저를 믿으세요 / 맡겨 주세요 | 2화 22턴 |
+| cuestión de minutos | 몇 분 안의 일 | 8화 99턴 |
+
+### D
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| dar carpetazo | (사건을) 덮다·종결하다 | 15화 27턴 |
+| dar con | ~을 찾아내다 | 13화 44턴 |
+| dar de alta | (전기·수도 등을) 등록·개통하다 | 10화 50턴 |
+| dar el visto bueno | 승인하다 | 7화 119턴 |
+| dar fe de | ~을 보증하다 | 5화 47턴 |
+| dar largas | 질질 끌다, 미루다 | 4화 96턴 |
+| dar un rodeo | 돌아서 가다, 우회하다 | 8화 28턴 |
+| darle vueltas | 곰곰이 되새기다 | 11화 112턴 |
+| Date prisa | 서둘러 | 1화 1턴 |
+| De acuerdo con el reglamento | 규정에 따라 | 14화 18턴 |
+| de confianza | 믿을 만한 | 10화 128턴 |
+| de memoria | 외워서, 암기해서 | 9화 10턴 |
+| De nada, para eso estamos | 천만에요, 그게 저희 일이죠 | 3화 42턴 |
+| ¿De parte de quién? | 누구시라고 전할까요? | 6화 15턴 |
+| de pasada | 지나가는 김에, 스치듯이 | 12화 76턴 |
+| de primero / de segundo | 첫 접시로 / 두 번째 접시로 | 11화 50턴 |
+| de puño y letra | 직접 손으로 쓴 | 5화 46턴 |
+| ¿De qué andén sale? | 어느 승강장에서 출발하나요? | 12화 39턴 |
+| de reojo | 곁눈질로 | 3화 60턴 |
+| de segunda mano | 중고의 | 9화 67턴 |
+| de temporada | 제철의 | 5화 7턴 |
+| dejar constancia | 기록으로 남기다 | 5화 88턴 |
+| Dentro de lo posible | 가능한 한도 내에서 | 4화 100턴 |
+| ¿Diga? | 여보세요? | 1화 94턴 |
+| dos coches de por medio | 사이에 차 두 대를 두고 | 8화 46턴 |
+
+### E
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| echar un vistazo | 한번 훑어보다 | 3화 46턴 |
+| el casero | 집주인 | 10화 35턴 |
+| el menú del día | 오늘의 정식 | 11화 46턴 |
+| En cuanto a… | ~에 관해서는 | 14화 30턴 |
+| en cuanto pueda | 가능하자마자 | 7화 44턴 |
+| en un santiamén | 순식간에 | 7화 120턴 |
+| Enseguida vuelvo | 금방 올게요 | 1화 83턴 |
+| Entendido | 알겠습니다 | 1화 39턴 |
+| enterarse de | ~을 알게 되다 | 9화 117턴 |
+| Envuélvamelo para regalo | 선물 포장해 주세요 | 3화 72턴 |
+| Es solo un trámite | 절차일 뿐입니다 | 4화 44턴 |
+| ¿Está incluido el desayuno? | 조식 포함인가요? | 4화 16턴 |
+| Estamos a la espera de | ~을 기다리고 있습니다 | 4화 65턴 |
+| estar al corriente de | ~을 알고(파악하고) 있다 | 8화 13턴 |
+| estar al tanto de | ~을 파악하고 있다 | 7화 89턴 |
+| estar de guardia | 대기·당직 근무 중이다 | 6화 36턴 |
+| estar en boca de todos | 모두의 입에 오르내리다 | 9화 86턴 |
+| Estar hasta arriba (de trabajo) | 일이 산더미다 | 6화 29턴 |
+| ¿Estás al tanto de que | ~라는 걸 알고 있니? | 3화 97턴 |
+| Estoy hecho polvo | 녹초야 | 14화 95턴 |
+
+### F
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| Feliz cumpleaños | 생일 축하해요 | 2화 79턴 |
+| firmar el contrato | 계약서에 서명하다 | 10화 56턴 |
+| Firme aquí | 여기에 서명해 주세요 | 3화 36턴 |
+| fuera de plazo | 기한을 넘겨서 | 5화 56턴 |
+
+### G
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| gastos incluidos | 공과금 포함 | 10화 37턴 |
+
+### H
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| hablar por los codos | 쉴 새 없이 떠들다 | 9화 76턴 |
+| hacer cola | 줄을 서다 | 12화 23턴 |
+| hacer constar | 명기하다, 기록해 두다 | 4화 97턴 |
+| hacer el sorteo (de la rifa) | 경품 추첨을 하다 | 9화 100턴 |
+| hacer horas extra | 초과 근무를 하다 | 6화 35턴 |
+| hacer la vista gorda | 눈감아 주다 | 6화 67턴 |
+| hacer las veces de | ~ 역할을 하다 | 10화 105턴 |
+| hacer ruido | 소란을 피우다 | 13화 20턴 |
+| hacer transbordo | 환승하다 | 12화 28턴 |
+| hacer un cambio de sentido | 유턴하다 | 8화 124턴 |
+| hacer un descuento | 할인해 주다 | 9화 68턴 |
+| Hacer una copia de seguridad | 백업을 하다 | 15화 20턴 |
+| Hacerse cargo de | ~를 책임지다 | 15화 66턴 |
+| hacerse el tonto | 모르는 척하다 | 13화 68턴 |
+| Hay que ver | 세상에 / 참 대단하네 | 2화 96턴 |
+
+### I
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| Invito yo | 내가 살게(낼게) | 1화 45턴 |
+
+### L
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| la comunidad de vecinos | 입주민 협의회 | 13화 28턴 |
+| la factura de la luz | 전기 요금 고지서 | 13화 98턴 |
+| la fianza | 보증금 | 10화 43턴 |
+| la sobremesa | 식후 담소 시간 | 15화 120턴 |
+| Le advierto que… | ~임을 알려(경고해) 둡니다 | 14화 20턴 |
+| Le paso con… | ~에게 연결해 드릴게요 | 6화 17턴 |
+| Le ruego que | ~해 주시길 부탁드립니다 | 4화 45턴 |
+| ¿Le suenan? | 짚이는 게 있나요? | 1화 47턴 |
+| llave de repuesto | 여분 열쇠 | 10화 24턴 |
+| llegar hasta el fondo | 끝까지 파헤치다 | 15화 40턴 |
+| Llevo + 기간 + en… | ~에 온 지 …째다 | 1화 86턴 |
+
+### M
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| mantener la distancia | 간격(거리)을 유지하다 | 8화 15턴 |
+| Marchando | 바로 나갑니다 (주문 응답) | 6화 79턴 |
+| Más vale prevenir que curar | 예방이 치료보다 낫다 | 15화 22턴 |
+| Me debes una | 너 나한테 빚졌어 | 14화 106턴 |
+| Me hace falta… | ~이 필요하다 | 7화 18턴 |
+| ¿Me haría un favor? | 부탁 하나 들어주시겠어요? | 13화 84턴 |
+| Me he fijado en | ~을 눈여겨봤다 | 2화 36턴 |
+| Me lo llevo | 이걸로 할게요 | 3화 70턴 |
+| ¿Me permite? | 잠깐 봐도 될까요? / 실례합니다 | 3화 29턴 |
+| Me pone un cortado | 코르타도 한 잔 주세요 | 14화 93턴 |
+| Me temo que | 유감이지만 ~인 것 같습니다 | 4화 42턴 |
+| Menos mal que… | ~해서 다행이다 | 7화 26턴 |
+| Menú del día | 오늘의 정식 | 6화 45턴 |
+| Mi más sentido pésame | 깊은 조의를 표합니다 | 2화 14턴 |
+
+### N
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| Ni hablar | 절대 안 돼 | 11화 8턴 |
+| Ni mucho menos | 결코 ~가 아니다 | 15화 89턴 |
+| Ni se le ocurra… | ~할 생각도 하지 마세요 | 7화 69턴 |
+| ni una coma | 쉼표 하나도 (틀림없이) | 5화 45턴 |
+| ni una palabra | 한마디도 (하지 마) | 9화 26턴 |
+| No hay de qué | 별말씀을요 | 13화 85턴 |
+| No hay vuelta atrás | 되돌릴 수 없다 | 11화 114턴 |
+| No lo pierdas de vista | 눈에서 놓치지 마 | 8화 54턴 |
+| No me cuadra | 앞뒤가 안 맞는다 | 13화 126턴 |
+| no me meto donde no me llaman | 부르지 않는 곳에 끼어들지 않다 | 13화 99턴 |
+| no pegar ojo | 한숨도 못 자다 | 6화 61턴 |
+| no perder de vista | 시야에서 놓치지 않다 | 12화 46턴 |
+
+### P
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| para chuparse los dedos | 손가락까지 빨 만큼 맛있는 | 11화 52턴 |
+| Para llevar | 포장(테이크아웃) | 6화 85턴 |
+| Para mí | 저는 (~로 할게요) | 11화 50턴 |
+| pasar desapercibido | 눈에 띄지 않다 | 12화 91턴 |
+| pasar por alto | 간과하다, 그냥 넘기다 | 5화 66턴 |
+| poner al día (a alguien) | (누구에게) 현황을 알려 주다 | 14화 81턴 |
+| poner el intermitente | 깜빡이를 켜다 | 8화 58턴 |
+| poner la mano en el fuego por | ~을 걸고 장담하다 | 9화 128턴 |
+| Poner la mesa | 상을 차리다 | 15화 109턴 |
+| poner las cartas sobre la mesa | 카드를 다 보여 주다, 솔직히 털어놓다 | 11화 3턴 |
+| Póngame | 주세요 (주문할 때) | 11화 55턴 |
+| Póngame… | ~ 주세요 (가게에서 주문) | 5화 8턴 |
+| Por cierto | 그런데 / 참 | 2화 26턴 |
+| por el rabillo del ojo | 곁눈질로 | 7화 107턴 |
+| Por lo demás | 그 외에는 | 1화 31턴 |
+| Por si acaso | 혹시 모르니까 | 3화 56턴 |
+| por si las moscas | 만약을 위해 | 13화 126턴 |
+
+### Q
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| Que aproveche | 맛있게 드세요 | 11화 59턴 |
+| Que descanse en paz | 편히 쉬시길 | 2화 16턴 |
+| ¿Qué me recomienda | 뭘 추천하시나요? | 3화 68턴 |
+| Qué remedio | 어쩔 수 없죠 | 1화 65턴 |
+| que todo quede entre tú y yo | 이 일은 너와 나 사이에만 두자 | 7화 129턴 |
+| ¿Qué van a tomar? | 뭘로 드시겠어요? | 11화 49턴 |
+| quedan pendientes | 미결로 남아 있다 | 4화 92턴 |
+| Quede constancia de que… | ~라는 점을 기록해 두세요 | 14화 16턴 |
+| Quédese con el cambio | 거스름돈은 가지세요 | 5화 13턴 |
+| ¿Quién se apunta? | 누가 할래? | 15화 122턴 |
+| quitar las ganas de hablar | 말하고 싶은 마음을 꺾다 | 8화 23턴 |
+
+### R
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| Rellene la ficha | 카드(서식)를 작성하세요 | 4화 17턴 |
+
+### S
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| saltarse un semáforo | 신호를 무시하고 지나가다 | 8화 49턴 |
+| Se lo agradezco | 감사드립니다 | 2화 54턴 |
+| Se me ha acabado la batería | 배터리가 다 나갔다 | 7화 18턴 |
+| Se oye fatal | (전화가) 소리가 엉망이다 | 6화 21턴 |
+| Si recuerda algo, llámeme | 기억나는 게 있으면 전화 주세요 | 1화 115턴 |
+| Siga a ese coche | 저 차를 따라가세요 | 8화 43턴 |
+| sin darme la vuelta | 뒤돌아보지 않고 | 12화 59턴 |
+| sin dejar rastro | 흔적을 남기지 않고 | 7화 40턴 |
+| Sin factura | 영수증(송장) 없이 | 15화 49턴 |
+| sin levantar sospechas | 의심을 사지 않고 | 12화 20턴 |
+| Sin prisa pero sin pausa | 서두르지 않되 멈추지 않고 | 3화 89턴 |
+| sin receta | 처방전 없이 | 7화 5턴 |
+| Sírvete tú mismo | 알아서 드세요 | 2화 89턴 |
+
+### T
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| tener a mano | 가까이 두다, 손 닿는 곳에 두다 | 7화 25턴 |
+| tener buen oído | 귀가 밝다 | 13화 22턴 |
+| tener buena vista | 시야가 좋다 | 8화 65턴 |
+| tener mala espina | 불길한 예감이 들다 | 6화 63턴 |
+| tener pinta de | ~해 보이다, ~같다 | 8화 35턴 |
+| Tengo cita con | ~와 약속(예약)이 있습니다 | 3화 26턴 |
+| Tengo entendido que | 내가 알기로는 ~이다 | 2화 18턴 |
+| Tengo una reserva a nombre de | ~ 이름으로 예약했습니다 | 4화 14턴 |
+| ¿Tiene algo para el dolor de cabeza? | 두통에 먹을 만한 게 있나요? | 7화 2턴 |
+| tocarle (a uno) | (경품이) 당첨되다 | 9화 107턴 |
+| Todo indica que… | 정황상 ~로 보인다 | 1화 107턴 |
+| Tome asiento | 앉으세요 | 14화 14턴 |
+| Tómese su tiempo | 천천히 하세요 | 1화 62턴 |
+
+### U
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| un billete de ida y vuelta | 왕복표 | 12화 25턴 |
+| Una ración de… | ~ 한 접시(분량) | 6화 78턴 |
+
+### V
+
+| 스페인어 | 한국어 | 화·턴 |
+|---|---|---|
+| validar el billete | 표를 검표(개찰)하다 | 12화 36턴 |
+| Vamos a medias | 반반 나눠요 | 14화 94턴 |
+| Vayamos al grano | 본론으로 들어갑시다 | 11화 64턴 |

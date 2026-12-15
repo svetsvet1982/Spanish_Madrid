@@ -2,7 +2,7 @@
 ## El Entierro (장례식)
 
 - 난이도: A2 중심
-- 분량: 130턴 / 10장면 / 핵심 표현 14개 (★ 표시)
+- 분량: 130턴 / 10장면 / 핵심 표현 12개 (★ 표시)
 - 이번 화 첩보 기술: **장례식장 인물 관찰·기억** — 옷·손·시선·퇴장 시간을 눈으로 세고 머릿속에 저장한다 (메모 금지)
 - 일상 대화 장면: 장면 4(카페 주문), 장면 7~8(아버지 생신 점심)
 - 이야기 위치: 1화 다음 날(금요일)부터 일요일까지
@@ -319,7 +319,7 @@
 **89. CARMEN:** ★Sírvete tú mismo, Paco, que hay para un regimiento.
 *파코, 알아서 담아 먹어. 군대 한 개 대대가 먹을 만큼 있어.*
 
-**90. PACO:** Lo que usted diga, cuñada. ★Que aproveche.
+**90. PACO:** Lo que usted diga, cuñada. Que aproveche.
 *말씀대로 하죠, 형수님. 맛있게 드세요.*
 
 **91. FEDERICO:** Un momento. Primero la sopa. Después hablamos de vinos baratos.
@@ -374,7 +374,7 @@
 **106. MARIO:** Por eso no te llamé, tío.
 *그래서 안 했죠, 삼촌.*
 
-**107. FEDERICO:** Basta de Cádiz. Mario, el domingo que viene vienes a comer otra vez. ★Ni hablar de excusas.
+**107. FEDERICO:** Basta de Cádiz. Mario, el domingo que viene vienes a comer otra vez. Ni hablar de excusas.
 *카디스 얘긴 그만. 마리오, 다음 일요일에도 점심 먹으러 와. 핑계는 안 된다.*
 
 **108. MARTA:** Papá, el domingo que viene trabajo yo.
@@ -456,7 +456,7 @@
 
 ---
 
-## 핵심 표현 (14개)
+## 핵심 표현 (12개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -470,10 +470,8 @@
 | 8 | A decir verdad | 사실대로 말하면 | 71 |
 | 9 | Feliz cumpleaños | 생일 축하해요 | 79 |
 | 10 | Sírvete tú mismo | 알아서 드세요 | 89 |
-| 11 | Que aproveche | 맛있게 드세요 | 90 |
-| 12 | Hay que ver | 세상에 / 참 대단하네 | 96 |
-| 13 | Ni hablar | 말도 안 돼 / 절대 안 돼 | 107 |
-| 14 | Anda ya | 에이, 말도 안 돼 | 109 |
+| 11 | Hay que ver | 세상에 / 참 대단하네 | 96 |
+| 12 | Anda ya | 에이, 말도 안 돼 | 109 |
 
 ## 에피소드 말미 반전
 이네스의 음성 메시지: 은행에는 이미 누군가 318번 금고 예약을 잡아 두었다. 마리오는 월요일 아침 가장 먼저 세라노 지점으로 간다. (3화로 연결)

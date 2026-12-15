@@ -2,7 +2,7 @@
 ## El Seguimiento (미행)
 
 - 난이도: A2+ ~ B1 (문장이 조금 길어지고 직업 어휘가 늘어난다)
-- 분량: 147턴 / 10장면 / 핵심 표현 18개 (★ 표시)
+- 분량: 147턴 / 10장면 / 핵심 표현 17개 (★ 표시)
 - 이번 화 첩보 기술: **차량 미행** — 간격 유지, 차선 변경, 교차로 판단, 역감시 대응
 - 일상 대화 장면: 장면 2(택시 타기·요금·영수증), 장면 8(택시 기사와 잡담)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
@@ -466,7 +466,7 @@
 **132. MANOLO:** Cuarenta y ocho euros de carrera, más veinticinco de espera. Setenta y tres en total.
 *요금이 사십팔 유로, 대기료가 이십오 유로예요. 합계 칠십삼 유로입니다.*
 
-**133. MARIO:** Aquí tiene ochenta. ★Quédese con el cambio.
+**133. MARIO:** Aquí tiene ochenta. Quédese con el cambio.
 *여기 팔십 유로요. 거스름돈은 가지세요.*
 
 **134. MANOLO:** ¡Siete euros de propina! Me caso con usted. Mi recibo: «Setenta y tres euros, servicio de taxi».
@@ -514,7 +514,7 @@
 
 ---
 
-## 핵심 표현 (18개)
+## 핵심 표현 (17개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -535,7 +535,6 @@
 | 15 | cuestión de minutos | 몇 분 안의 일 | 99 |
 | 16 | a toda pastilla | 전속력으로 (구어) | 123 |
 | 17 | hacer un cambio de sentido | 유턴하다 | 124 |
-| 18 | Quédese con el cambio | 거스름돈은 가지세요 | 133 |
 
 ## 에피소드 말미 반전
 카디스에서 마리오의 호텔과 가명이 이미 상대에게 알려져 있었다. 전화는 믿을 수 없으니 마드리드에서 다니와 '깨끗한 문장'(암구호)을 정해야 한다. 다음 화 도입: 성당 바자회에서 카르멘이 뜻밖의 정보를 들고 있다.

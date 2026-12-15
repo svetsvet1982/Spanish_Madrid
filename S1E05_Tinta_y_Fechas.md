@@ -2,7 +2,7 @@
 ## Tinta y Fechas (잉크와 날짜)
 
 - 난이도: A2 중심, B1 어휘 소폭 추가
-- 분량: 134턴 / 9장면 / 핵심 표현 15개 (★ 표시)
+- 분량: 134턴 / 9장면 / 핵심 표현 13개 (★ 표시)
 - 이번 화 첩보 기술: **문서 감정(날짜·도장·잉크)** — 서명, 날짜 도장, 잉크 색과 종이 상태를 따로 떼어 확인한다
 - 일상 대화 장면: 장면 1(트리아나 시장 장보기), 장면 5(점심 식탁)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
@@ -94,7 +94,7 @@
 **22. NACHO:** Cada caja tiene un año. Están ordenadas por mes.
 *상자마다 한 해씩입니다. 월별로 정리돼 있어요.*
 
-**23. MARIO:** ¿Puedo ★echar un vistazo a las cajas de los últimos cuatro años?
+**23. MARIO:** ¿Puedo echar un vistazo a las cajas de los últimos cuatro años?
 *최근 사 년 치 상자를 한번 훑어봐도 될까요?*
 
 **24. NACHO:** Mire todo lo que quiera. Pero con cuidado: esa caja se ha mojado dos veces.
@@ -154,7 +154,7 @@
 **40. MARIO:** Ahora el día catorce, en la lista. Hay una sola línea: MSKU 4471. Mire la firma.
 *이제 목록의 14일입니다. 한 줄뿐이에요. MSKU 4471. 서명을 보세요.*
 
-**41. NACHO:** «I. Quintero». Esa firma dice mi nombre, pero ★no me cuadra.
+**41. NACHO:** «I. Quintero». Esa firma dice mi nombre, pero no me cuadra.
 *"I. 킨테로". 서명에는 제 이름이 있지만 이건 이상합니다.*
 
 **42. MARIO:** ¿Por qué?
@@ -462,7 +462,7 @@
 
 ---
 
-## 핵심 표현 (15개)
+## 핵심 표현 (13개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -471,16 +471,14 @@
 | 3 | Póngame… | ~ 주세요 (가게에서 주문) | 8 |
 | 4 | ¿Cuánto le debo? | 얼마를 드리면 되죠? | 11 |
 | 5 | Quédese con el cambio | 거스름돈은 가지세요 | 13 |
-| 6 | echar un vistazo | 한번 훑어보다 | 23 |
-| 7 | no me cuadra | 앞뒤가 안 맞는다, 이상하다 | 41 |
-| 8 | ni una coma | 쉼표 하나도 (틀림없이) | 45 |
-| 9 | de puño y letra | 직접 손으로 쓴 | 46 |
-| 10 | dar fe de | ~을 보증하다 | 47 |
-| 11 | a contraluz | 빛에 비춰서 | 48 |
-| 12 | fuera de plazo | 기한을 넘겨서 | 56 |
-| 13 | pasar por alto | 간과하다, 그냥 넘기다 | 66 |
-| 14 | copia compulsada | 공증(대조 확인) 사본 | 78 |
-| 15 | dejar constancia | 기록으로 남기다 | 88 |
+| 6 | ni una coma | 쉼표 하나도 (틀림없이) | 45 |
+| 7 | de puño y letra | 직접 손으로 쓴 | 46 |
+| 8 | dar fe de | ~을 보증하다 | 47 |
+| 9 | a contraluz | 빛에 비춰서 | 48 |
+| 10 | fuera de plazo | 기한을 넘겨서 | 56 |
+| 11 | pasar por alto | 간과하다, 그냥 넘기다 | 66 |
+| 12 | copia compulsada | 공증(대조 확인) 사본 | 78 |
+| 13 | dejar constancia | 기록으로 남기다 | 88 |
 
 ## 에피소드 말미 반전
 나초의 기록과 세관 목록을 맞대자 14일 줄만 서명·도장·잉크가 모두 어긋났고, 누군가 "예비 도장"과 나초의 이름을 빌려 쓴 흔적이 드러난다. 기차역에서 라울이 월요일 밤 "특별 근무"가 다시 열린다는 문자를 보내 오며, 마리오는 카디스의 야간 근무조 속으로 들어가야 한다.

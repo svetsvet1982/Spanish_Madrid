@@ -2,7 +2,7 @@
 ## Palabras Limpias (깨끗한 말)
 
 - 난이도: A2+ ~ B1 (문장이 조금 길어지고 직업 어휘가 늘어난다)
-- 분량: 148턴 / 10장면 / 핵심 표현 15개 (★ 표시)
+- 분량: 148턴 / 10장면 / 핵심 표현 12개 (★ 표시)
 - 이번 화 첩보 기술: **암구호·무해한 문장** — 일상 대화처럼 들리지만 약속된 뜻을 가진 문장으로 도청에 대비한다
 - 일상 대화 장면: 장면 5·6(성당 바자회 쇼핑과 수다), 장면 8(경품 추첨)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
@@ -55,7 +55,7 @@
 **10. MARIO:** Se aprende ★de memoria. Como el catecismo de mi madre.
 *암기해서 외우는 거야. 우리 어머니의 교리문답처럼.*
 
-**11. DANI:** Y llevaré un caramelo de menta ★por si acaso. Para los nervios.
+**11. DANI:** Y llevaré un caramelo de menta por si acaso. Para los nervios.
 *혹시 모르니 박하사탕도 챙길게요. 긴장될 때 쓰게요.*
 
 
@@ -269,7 +269,7 @@
 **73. AMPARO:** Exagera, Carmen. Solo sé lo que me cuentan. Y me cuentan mucho.
 *과장이에요, 카르멘. 들은 것만 알아요. 근데 많이 들려요.*
 
-**74. MARIO:** Encantado, señora. ¿Prueba usted las magdalenas? Están ★para chuparse los dedos.
+**74. MARIO:** Encantado, señora. ¿Prueba usted las magdalenas? Están para chuparse los dedos.
 *반갑습니다, 부인. 마들렌 드셔 보세요. 손가락까지 빨 만큼 맛있어요.*
 
 **75. AMPARO:** Son mías. Y no llevan nada raro.
@@ -395,7 +395,7 @@
 **111. CARMEN:** Mario, ¿por qué no sonríes?
 *마리오, 왜 웃지 않니?*
 
-**112. MARIO:** Porque todo el mundo me mira, mamá. Odio ★pasar desapercibido... digo, odio no pasar desapercibido.
+**112. MARIO:** Porque todo el mundo me mira, mamá. Odio pasar desapercibido... digo, odio no pasar desapercibido.
 *다들 날 쳐다보니까요, 엄마. 눈에 안 띄는 게 좋은데... 아니, 눈에 띄는 게 싫어요.*
 
 **113. CARMEN:** Un hombre con un vino es un hombre feliz.
@@ -519,25 +519,22 @@
 
 ---
 
-## 핵심 표현 (15개)
+## 핵심 표현 (12개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
 | 1 | ¿A cuánto está? | 얼마예요? (가격이 어떻게 돼요?) | 66 |
 | 2 | de segunda mano | 중고의 | 67 |
 | 3 | de memoria | 외워서, 암기해서 | 10 |
-| 4 | por si acaso | 혹시 모르니 | 11 |
-| 5 | ni una palabra | 한마디도 (하지 마) | 26 |
-| 6 | a beneficio de | ~을 위한 기금으로 | 60 |
-| 7 | hacer un descuento | 할인해 주다 | 68 |
-| 8 | para chuparse los dedos | 손가락까지 빨 만큼 맛있는 | 74 |
-| 9 | hablar por los codos | 쉴 새 없이 떠들다 | 76 |
-| 10 | estar en boca de todos | 모두의 입에 오르내리다 | 86 |
-| 11 | hacer el sorteo (de la rifa) | 경품 추첨을 하다 | 100 |
-| 12 | tocarle (a uno) | (경품이) 당첨되다 | 107 |
-| 13 | pasar desapercibido | 눈에 띄지 않다 | 112 |
-| 14 | enterarse de | ~을 알게 되다 | 117 |
-| 15 | poner la mano en el fuego por | ~을 걸고 장담하다 | 128 |
+| 4 | ni una palabra | 한마디도 (하지 마) | 26 |
+| 5 | a beneficio de | ~을 위한 기금으로 | 60 |
+| 6 | hacer un descuento | 할인해 주다 | 68 |
+| 7 | hablar por los codos | 쉴 새 없이 떠들다 | 76 |
+| 8 | estar en boca de todos | 모두의 입에 오르내리다 | 86 |
+| 9 | hacer el sorteo (de la rifa) | 경품 추첨을 하다 | 100 |
+| 10 | tocarle (a uno) | (경품이) 당첨되다 | 107 |
+| 11 | enterarse de | ~을 알게 되다 | 117 |
+| 12 | poner la mano en el fuego por | ~을 걸고 장담하다 | 128 |
 
 ## 에피소드 말미 반전
 바자회에서 카르멘이 비달의 장모를 통해 '무엘레 수르' 명의의 시골집 정보를 얻고, 같은 날 마리오의 집에 '기사'를 가장한 침입자가 들어왔다는 암구호 경보가 온다. 장부를 마드리드에서 빼야 한다. 다음 화 도입: 파코 삼촌의 친촌 시골집이 안전가옥 후보가 된다.

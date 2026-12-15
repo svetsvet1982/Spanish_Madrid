@@ -2,7 +2,7 @@
 ## Casa Segura (안전가옥)
 
 - 난이도: A2+ ~ B1 (문장이 조금 길어지고 직업 어휘가 늘어난다)
-- 분량: 146턴 / 10장면 / 핵심 표현 15개 (★ 표시)
+- 분량: 146턴 / 10장면 / 핵심 표현 13개 (★ 표시)
 - 이번 화 첩보 기술: **안전가옥 운영** — 장소 선정, 출입구·비상 동선 점검, 열쇠 관리, 이웃에게 보일 평범한 이야기(위장 서사)
 - 일상 대화 장면: 장면 3·4(시골집 임대 계약과 집주인), 장면 7(이웃 방문)
 - 주의: 모든 인물·기관·사건은 허구. 폭력은 대사·심리로만.
@@ -270,7 +270,7 @@
 **75. PACO:** Hace veinte años que no la abro. Pero estoy seguro de que se abre. Creo.
 *이십 년째 안 열어 봤지. 하지만 열릴 거다. 아마도.*
 
-**76. MARIO:** Vamos a comprobarlo. Quiero ★echar un vistazo a esa trampilla.
+**76. MARIO:** Vamos a comprobarlo. Quiero echar un vistazo a esa trampilla.
 *확인해 봐요. 그 뚜껑 문을 한번 살펴보고 싶어요.*
 
 
@@ -284,7 +284,7 @@
 **78. MARIO:** ¿Tienes una linterna a mano?
 *손전등 가까이에 있어요?*
 
-**79. PACO:** ★Tengo a mano una linterna, dos velas y un abrelatas.
+**79. PACO:** Tengo a mano una linterna, dos velas y un abrelatas.
 *손전등 하나, 초 두 개, 깡통 따개가 손 닿는 곳에 있다.*
 
 **80. MARIO:** Con eso se gana una guerra.
@@ -511,7 +511,7 @@
 
 ---
 
-## 핵심 표현 (15개)
+## 핵심 표현 (13개)
 
 | # | 스페인어 | 한국어 | 턴 |
 |---|---|---|---|
@@ -523,13 +523,11 @@
 | 6 | la fianza | 보증금 | 43 |
 | 7 | firmar el contrato | 계약서에 서명하다 | 56 |
 | 8 | cambiar la cerradura | 자물쇠를 교체하다 | 62 |
-| 9 | echar un vistazo | 한번 훑어보다 | 76 |
-| 10 | tener a mano | 손 닿는 곳에 두다 | 79 |
-| 11 | cerrar con llave | 열쇠로 잠그다 | 90 |
-| 12 | a pocos pasos | 몇 걸음 거리에 | 103 |
-| 13 | hacer las veces de | ~ 역할을 하다 | 105 |
-| 14 | de confianza | 믿을 만한 | 128 |
-| 15 | dar de alta | (전기·수도 등을) 등록·개통하다 | 50 |
+| 9 | cerrar con llave | 열쇠로 잠그다 | 90 |
+| 10 | a pocos pasos | 몇 걸음 거리에 | 103 |
+| 11 | hacer las veces de | ~ 역할을 하다 | 105 |
+| 12 | de confianza | 믿을 만한 | 128 |
+| 13 | dar de alta | (전기·수도 등을) 등록·개통하다 | 50 |
 
 ## 에피소드 말미 반전
 장부는 친촌의 안전가옥 지하 저장고에 숨겨졌고 열쇠는 마리오와 다니만 가진다. 그러나 카디스 세관원 라울이 '조건'을 걸고 마드리드로 올라오겠다고 연락한다. 다음 화 도입: 첫 제보자 접촉, 라울과 마드리드에서의 만남과 메손 식당 주문.

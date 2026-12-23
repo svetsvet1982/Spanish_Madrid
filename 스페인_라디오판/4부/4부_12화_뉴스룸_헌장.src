@@ -16,7 +16,7 @@ Joaquín: Yo narro el ambiente. Tengo una frase preparada sobre la eternidad. | 
 Rafael: Narra lo que veas. La eternidad no nos la han confirmado. | 눈에 보이는 걸 중계해. 영원은 확인된 바 없어.
 Lucía: Tengo que preguntar algo aburrido: ¿cuántas personas puede haber en la calle? | 지루한 걸 하나 물어야 해. 거리에 사람이 몇 명이나 될까?
 Toni: Un montón. | 엄청 많겠지.
-Lucía: «Un montón» no lo pongo. Si lo digo, necesito la policía municipal o nada. | '엄청'은 못 써. 말하려면 시청 경찰 확인이 있거나 아예 말하지 않거나.
+Lucía: «Un montón» no lo pongo. Para dar una cifra necesito a la policía municipal; si no, nada. | '엄청'은 못 써. 숫자를 말하려면 시청 경찰 확인이 있어야 하고, 없으면 아예 말 안 해.
 Inma: Lo dice sin que nadie se lo recuerde. Qué alegría. | 시키지도 않았는데 스스로 말하네. 흐뭇하다.
 Rafael: Acredítate ante la policía municipal antes del pitido final. | 종료 휘슬 전에 시청 경찰에 취재 등록을 해 둬.
 Lucía: Ya lo he hecho. Me darán un balance a medianoche, y no antes. | 벌써 했어. 자정에 집계를 주고, 그 전엔 없대.
@@ -32,7 +32,7 @@ Seguidor: Un mar de gente hasta el final de la avenida y una señora bailando en
 Lucía: ¿Me autoriza a usar su voz? | 목소리를 써도 될까요?
 Seguidor: ¡Úsela! Y diga que me llamo Paco. | 써요! 그리고 내 이름이 파코라고 말해 줘요.
 Toni: ¿Paco? Ahora hay dos Pacos. | 파코? 이제 파코가 둘이네.
-Policía: Señores, por favor, no se apoyen en la valla; está suelta. | 선생님들, 울타리에 기대지 마세요. 느슨해요.
+Policía: Señores, por favor, no se apoyen en la valla; está suelta. | 선생님들, 울타리에 기대지 마세요. 고정이 안 돼 있어요.
 Lucía: Agente, ¿hay alguna cifra de asistencia? | 경찰관님, 모인 인원 수치가 있나요?
 Policía: Todavía no. Lo que le puedo decir es que la estación de metro está cerrada por aforo. | 아직이요. 말씀드릴 수 있는 건 인원 초과로 지하철역이 닫혔다는 겁니다.
 Lucía: ¿Desde qué hora? | 몇 시부터요?
@@ -49,20 +49,20 @@ Lucía: Por la calle de atrás, según la policía municipal. Les pedimos calma 
 Joaquín: ¿Cuánta gente hay? Suena como si hubiera un millón. | 사람은 얼마나 됩니까? 백만 명 같은 소리인데요.
 Lucía: No hay cifra oficial. Se oye mucho, pero no se puede contar de oído. | 공식 수치는 없습니다. 소리가 크지만 귀로는 셀 수 없습니다.
 Joaquín: Dime entonces qué ves. | 그럼 뭐가 보이는지 말해 주세요.
-Lucía: Banderas, niños a hombros y una señora bailando en un semáforo, con permiso de nadie. | 깃발과 어깨에 탄 아이들, 그리고 누구의 허락도 받지 않고 신호등에서 춤추는 아주머니입니다.
+Lucía: Banderas, niños a hombros y una señora bailando en un semáforo, sin permiso de nadie. | 깃발과 어깨에 탄 아이들, 그리고 누구의 허락도 받지 않고 신호등에서 춤추는 아주머니입니다.
 Joaquín: ¡Qué maravilla! ¡Gracias, Lucía! | 멋지네요! 고맙습니다, 루시아!
 Pilar: Perfecto. Ahora cinco minutos de música y os volvéis. | 완벽해. 이제 음악 오 분 틀 테니 돌아와.
 Toni: ¿Volvemos? ¿Por dónde? | 돌아가? 어느 길로?
 Pilar: Por la calle de atrás, como has contado tú. | 네가 방송에서 말한 대로 뒷길로.
 
 ## Escena 4. El encargo | 장면 4. 주문
-> Medianoche pasada. El restaurante de la esquina sigue abierto. Alfonso lleva la lista en una servilleta. | 자정이 넘은 시각. 모퉁이 식당이 아직 열려 있다. 알폰소가 냅킨에 적은 명단을 들고 있다.
+> Pasada la medianoche. El restaurante de la esquina sigue abierto. Alfonso lleva la lista en una servilleta. | 자정이 넘은 시각. 모퉁이 식당이 아직 열려 있다. 알폰소가 냅킨에 적은 명단을 들고 있다.
 Alfonso: Buenas noches. Somos once, quizá doce. ¿Todavía dan cenas? | 안녕하세요. 열한 명, 열두 명일지도 몰라요. 아직 저녁 되나요?
 Camarero: Para la radio, sí. ¿Sentados o a picar? | 방송국이면 되죠. 앉아서 드실 거예요, 집어 먹을 거예요?
 Alfonso: A picar, que la mitad va a estar escribiendo. | 집어 먹는 걸로요, 절반은 글을 쓸 테니까.
 Camarero: ¿Algo sin carne o alguna alergia? | 고기 못 드시거나 알레르기 있는 분은요?
 Lucía: Marta no come carne e Inma, sin frutos secos. | 마르타는 고기 안 먹고, 인마는 견과류 안 돼요.
-Camarero: Apuntado. Una de pisto, una de tortilla, pimientos, queso y las croquetas de bacalao. | 적었어요. 채소 볶음 하나, 토르티야 하나, 고추, 치즈, 대구 크로켓.
+Camarero: Apuntado. Una de pisto, una de tortilla, pimientos, queso y las croquetas de bacalao. | 적었어요. 채소 볶음 하나, 토르티야 하나, 고추 구이, 치즈, 대구 크로켓.
 Alfonso: ¿Cuánto nos va a salir por cabeza? | 한 사람당 얼마 나와요?
 Camarero: Si no abusan del jamón, dieciocho. | 하몬만 안 거덜 내면 십팔 유로.
 Alfonso: Sin jamón. Somos una radio independiente. | 하몬은 빼요. 우린 독립 라디오예요.
@@ -72,7 +72,7 @@ Alfonso: Una ración. Una. Y pago con mi tarjeta, que me da menos vergüenza. | 
 ## Escena 5. La pizarra limpia | 장면 5. 깨끗한 칠판
 > Una de la madrugada. La comida ocupa la mesa de reuniones y la pizarra está en blanco. | 새벽 한 시. 회의 탁자는 음식으로 가득하고 칠판은 비어 있다.
 Rafael: Regla del juego: nadie escribe nada que no haya vivido en esta casa. | 규칙은 이거야. 이 집에서 겪지 않은 건 아무것도 쓰지 않는다.
-Concha: Eso deja a Joaquín sin aportar. | 그럼 호아킨은 낼 게 없네.
+Concha: Eso deja a Joaquín sin nada que aportar. | 그럼 호아킨은 낼 게 없네.
 Joaquín: He vivido muchísimas cosas. Algunas, incluso ciertas. | 난 아주 많은 걸 겪었어. 그중 몇 개는 사실이기도 해.
 Inma: Empezamos. Un titular por cada error que nos ha costado algo. | 시작하자. 대가를 치른 실수마다 제목 하나씩.
 Lucía: El mío: dar por bueno un testimonio porque sonaba seguro. | 내 거. 확신에 차 들린다고 한 사람 말만 믿은 것.
@@ -81,7 +81,7 @@ Iker: El mío: publicar antes de leer lo que comparto. Un par de veces. | 내 �
 Inma: Cuatro. | 네 번.
 Iker: ¿Las tienes apuntadas? | 다 적어 놨어?
 Inma: En la libreta, con la hora. | 수첩에, 시각이랑 같이.
-Rafael: Y el mío: oír una cifra en un guion y no preguntar de dónde salía. | 내 거. 원고에서 숫자를 듣고 출처를 안 물은 것.
+Rafael: Y el mío: leer una cifra en un guion y no preguntar de dónde salía. | 내 거. 원고에서 숫자를 읽고 출처를 안 물은 것.
 Lucía: No era solo tuyo. | 네 것만은 아니었어.
 Rafael: Por eso lo escribo en la pizarra y no en mi conciencia. | 그래서 내 양심이 아니라 칠판에 쓰는 거야.
 
@@ -92,7 +92,7 @@ Joaquín: ¿Ningún dato? ¿Tampoco la temperatura? | 어떤 정보도? 기온�
 Concha: La temperatura te la da un termómetro, que es más fiable que tú. | 기온은 온도계가 줘. 너보다 훨씬 믿을 만해.
 Marta: Hay documentos oficiales que no tienen segunda fuente. Una sentencia, un acta. | 두 번째 출처가 없는 공식 문서도 있어. 판결문, 의사록.
 Inma: Entonces: «dos fuentes independientes o un documento original comprobado». | 그럼 "독립된 출처 두 곳, 또는 확인된 원본 문서".
-Rafael: Y en urgencias, ¿qué hacemos si solo hay una? | 긴급할 때 출처가 하나뿐이면?
+Rafael: Y en una urgencia, ¿qué hacemos si solo hay una? | 긴급할 때 출처가 하나뿐이면?
 Lucía: Lo decimos así: «una sola fuente», con nombre de cargo, y lo que falta por saber. | 그대로 말해. "출처 한 곳"이라고, 직책 붙여서, 아직 모르는 것과 함께.
 Concha: ¿Y quién decide que la urgencia es urgencia? | 긴급한지는 누가 정해?
 Pilar: El que esté de turno y lo firme. No vale «lo pedía la audiencia». | 당번이 결정하고 서명해야지. "청취자가 원해서"는 안 돼.
@@ -103,16 +103,16 @@ Joaquín: En contra no. Con la boca abierta, sí. | 반대는 아니야. 입이 
 
 ## Escena 7. La segunda regla | 장면 7. 두 번째 규칙
 > Ana Belén tiene el cuaderno verde abierto por la mitad. | 아나 벨렌이 초록 수첩을 한가운데 펼쳐 놓고 있다.
-Ana: Regla dos, sobre las correcciones. Que la lea Lucía, que la hemos aprendido a nuestra costa. | 이 번, 정정에 관해. 루시아가 읽어 줘. 우리가 비싸게 배운 거니까.
+Ana: Regla dos, sobre las correcciones. Que la lea Lucía, que la hemos aprendido a nuestra costa. | 이 번, 정정에 관해. 루시아가 읽게 하자. 우리가 비싸게 배운 거니까.
 Alfonso: Antes de que lea: ¿esto nos va a costar anunciantes? | 읽기 전에, 이러면 광고주를 잃게 되나요?
 Ana: Puede. También puede costarnos oyentes no hacerlo. | 그럴 수도 있죠. 안 해서 청취자를 잃을 수도 있고요.
 Lucía: «Toda corrección se emite en la misma franja horaria y en el mismo programa en que se dio el error». | "모든 정정은 오류가 나간 것과 같은 시간대, 같은 프로그램에서 방송한다."
 Alfonso: ¿Aunque sea a las nueve y media, con publicidad alrededor? | 앞뒤에 광고가 붙은 아홉 시 반이라도요?
-Lucía: Precisamente entonces, señor Cordero. Si no, la corrección solo la escuchan los que no lo necesitan. | 바로 그래서요, 코르데로 사장님. 아니면 정정은 필요 없는 사람만 듣습니다.
+Lucía: Precisamente entonces, señor Cordero. Si no, la corrección solo la escuchan los que no la necesitan. | 바로 그래서요, 코르데로 사장님. 아니면 정정은 필요 없는 사람만 듣습니다.
 Marta: ¿Y si el programa ya no existe? | 그 프로그램이 없어졌으면?
 Ana: En su franja, y con la misma duración que ocupó el error. | 그 시간대에, 오류가 차지한 만큼의 길이로.
 Joaquín: ¿La misma duración? ¿Y si el error fue una palabra? | 같은 길이? 오류가 단어 하나였으면?
-Concha: Entonces pides perdón con esa brevedad. Tú puedes. | 그럼 그 짧게 사과해. 넌 할 수 있어.
+Concha: Entonces pides perdón con esa brevedad. Tú puedes. | 그럼 그만큼 짧게 사과해. 넌 할 수 있어.
 Alfonso: Acepto, con una condición: que yo la lea antes, sin poder quitar datos. | 받아들일게요. 조건 하나. 내가 먼저 읽되 정보는 못 빼는 걸로.
 Rafael: Que quede escrito tal cual: leer, sí; tachar, no. | 그대로 적어 둬요. 읽기는 되고, 지우기는 안 됨.
 Alfonso: Vaya manera de dejarme en evidencia. Firmaré. | 날 아주 제대로 민망하게 만드는군요. 서명하지요.
@@ -137,8 +137,8 @@ Inma: La escribimos los dos. | 둘이 같이 써.
 Joaquín: Falta la regla del sensacionalismo. Yo no quiero que me prohíban emocionar. | 선정성 규칙이 없어. 감동시키는 것까지 금지당하긴 싫어.
 Marta: Nadie prohíbe emocionar. Prohibimos que la emoción sustituya al dato. | 감동은 금지 안 해. 감정이 사실을 대신하는 걸 금지하지.
 Joaquín: Eso lo dices tú, que no tienes que llenar tres horas. | 너야 세 시간 채울 일이 없으니 하는 말이지.
-Marta: Llenar tres horas no da derecho a rellenarlas. | 세 시간을 채운다고 아무거나 쑤셔 넣을 권리는 없어.
-Rafael: A ver, ¿os dais cuenta de que estáis de acuerdo? | 자, 둘이 같은 말이라는 건 알지?
+Marta: Llenar tres horas no da derecho a rellenarlas. | 채워야 할 시간이 세 시간이라고 군말로 때울 권리가 생기는 건 아니야.
+Rafael: A ver, ¿os dais cuenta de que estáis de acuerdo? | 자, 둘이 지금 같은 얘기 하는 거 알아?
 Joaquín: Yo no estoy de acuerdo con ella en nada. | 난 저 사람 말에 하나도 동의 안 해.
 Lucía: Los dos queréis que el oyente sienta algo sin que le mintamos. Solo os peleáis por el orden. | 두 사람 다 청취자가 속지 않으면서 뭔가 느끼길 바라는 거야. 순서 가지고 다투는 것뿐이야.
 Joaquín: ¿Qué orden? | 무슨 순서?
@@ -157,7 +157,7 @@ Alfonso: Sea. Que conste que firmo por razones históricas. | 그러죠. 역사�
 Rafael: ¿Qué historia? | 무슨 역사요?
 Alfonso: Que soy el único director que ha cedido dos veces en una noche. | 하룻밤에 두 번 물러선 유일한 사장이라는 역사.
 Lucía: Tres, con el jamón. | 하몬까지 세 번이에요.
-Alfonso: Usted también lo lleva contado. Qué peligro. | 당신도 세고 있었군. 무섭네.
+Alfonso: Usted también lo lleva contado. Qué peligro. | 당신도 세고 있었군요. 무섭네요.
 > El móvil de Alfonso vibra. Mira la pantalla, frunce el ceño y sale al pasillo sin decir quién es. | 알폰소의 휴대폰이 진동한다. 화면을 보고 미간을 찌푸리더니 누구인지 말하지 않고 복도로 나간다.
 Pilar: ¿Quién llama a un director a estas horas? | 이 시간에 사장한테 누가 전화해?
 Concha: Alguien que no ha visto el partido. | 경기를 안 본 사람.
@@ -169,8 +169,8 @@ Lucía: Ni siquiera un año. Nueve meses y pico. | 일 년도 안 됐어. 아홉
 Rafael: Más meritorio. ¿Qué te llevas de este verano? | 더 대단하네. 이번 여름에서 뭘 가져가?
 Lucía: Que una voz puede estar fabricada y que la duda, bien dicha, no te hace parecer débil. | 목소리는 만들어질 수 있고, 제대로 말한 의심은 약해 보이게 하지 않는다는 것.
 Rafael: ¿Y lo de «lo sentimos»? | '사과드립니다'는?
-Lucía: Que cuesta menos decirlo que no haberlo dicho. | 말하는 게 말하지 않은 것보다 덜 힘들다는 거.
-Rafael: Eso lo pondría en la pizarra. | 그건 칠판에 쓰고 싶네.
+Lucía: Que cuesta menos decirlo que no haberlo dicho. | 말하는 편이 말하지 않고 넘어가는 것보다 덜 힘들다는 거.
+Rafael: Eso lo pondría en la pizarra. | 나라면 그건 칠판에 쓰겠어.
 Lucía: No. Esta frase es mía. | 안 돼. 이 문장은 내 거야.
 Rafael: Vale. Vete a dormir, Lucía. | 그래. 가서 자, 루시아.
 Lucía: Tú también. El lunes es un día normal. | 너도. 월요일은 평범한 날이야.

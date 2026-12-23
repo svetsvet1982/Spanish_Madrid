@@ -13,12 +13,12 @@ Farmacéutica: Buenos días. ¡Menuda voz! ¿Desde cuándo está así? | 안녕�
 Lucía: Desde anoche. Me pica la garganta y me cuesta tragar. | 어젯밤부터요. 목이 간지럽고 삼키기가 힘들어요.
 Farmacéutica: ¿Fiebre? ¿Dolor de oído? | 열은요? 귀 아프진 않고요?
 Lucía: Fiebre no, me he puesto el termómetro. El oído tampoco. | 열은 없어요, 체온 쟀어요. 귀도 안 아파요.
-Farmacéutica: Entonces unas pastillas para chupar y mucho líquido. ¿Toma algo para la tensión o el corazón? | 그럼 빨아 먹는 사탕형 약이랑 수분을 많이 드세요. 혈압이나 심장약 드시는 거 있어요?
+Farmacéutica: Entonces unas pastillas para chupar y mucho líquido. ¿Toma algo para la tensión o el corazón? | 그럼 빨아 먹는 목 사탕 같은 약을 드시고 물을 많이 드세요. 혈압이나 심장약 드시는 거 있어요?
 Lucía: Nada. Solo café, que es casi una medicación. | 없어요. 커피뿐인데, 거의 약이죠.
-Farmacéutica: Pues con menos café. Miel en una infusión templada, nunca hirviendo. | 그럼 커피를 줄이세요. 미지근한 차에 꿀을 타서요, 펄펄 끓는 건 안 돼요.
+Farmacéutica: Pues menos café. Miel en una infusión templada, nunca hirviendo. | 그럼 커피를 줄이세요. 미지근한 차에 꿀을 타서요, 펄펄 끓는 건 안 돼요.
 Lucía: ¿Puedo hablar mucho mañana? | 내일 말을 많이 해도 될까요?
-Farmacéutica: Mejor poco. Si tiene que hablar, pausas y sin forzar. | 적게 하는 게 좋아요. 꼭 해야 하면 쉬어 가며, 억지로 쥐어짜지 말고.
-Lucía: Precisamente me toca callar. Voy a escuchar. | 마침 내가 입 다물 차례예요. 들을 거예요.
+Farmacéutica: Mejor poco. Si tiene que hablar, pausas y sin forzar. | 적게 하는 게 좋아요. 꼭 해야 하면 쉬어 가며, 억지로 목소리를 내지 말고요.
+Lucía: Precisamente me toca callar. Voy a escuchar. | 마침 제가 입 다물 차례예요. 듣기만 할 거예요.
 Farmacéutica: Pues mejor receta imposible. Si sigue así más de una semana, que lo vea su médico. | 그보다 좋은 처방이 없네요. 일주일 넘게 이러면 병원에 가 보세요.
 Lucía: Lo haré. ¿Cuánto es? | 그럴게요. 얼마예요?
 Farmacéutica: Cuatro con setenta. Le apunto la dosis en la caja. | 사 유로 칠십이요. 복용량은 상자에 적어 드릴게요.
@@ -30,12 +30,12 @@ Lucía: Limones y miel, si tiene. Y unas naranjas para zumo. | 있으면 레몬�
 Frutera: La miel no la tengo, la tiene el de al lado. ¿Cuántos kilos de naranja? | 꿀은 없어, 옆 가게에 있어. 오렌지는 몇 킬로?
 Lucía: Con uno y medio basta. ¿Las tiene dulces? | 일 킬로 반이면 돼요. 단 거 있어요?
 Frutera: Estas son de la última remesa, dulces como un beso. Prueba un gajo. | 이건 마지막 입하분이야, 뽀뽀처럼 달아. 한 조각 먹어 봐.
-Lucía: Muy buenas. Póngame esas, y tres limones. | 정말 맛있네요. 저걸로 주시고, 레몬 세 개요.
+Lucía: Muy buenas. Póngame esas, y tres limones. | 정말 맛있네요. 그걸로 주시고, 레몬 세 개도요.
 Frutera: ¿Te lo cuelgo en la bici o lo metes en la mochila? | 자전거에 걸어 줄까, 배낭에 넣을래?
 Lucía: En la mochila, que no he venido en bici. ¿Acepta tarjeta? | 배낭에요, 자전거 안 타고 왔어요. 카드 되나요?
 Frutera: A partir de tres euros, sí. Y si no, apunto lo que me debes. | 삼 유로부터는 돼. 아니면 외상 적어 두고.
 Lucía: Prefiero pagar, que últimamente los apuntes me los leen en los juzgados. | 낼게요, 요즘은 제 메모를 법원에서 읽으시거든요.
-Frutera: ¡Ay, hija, qué vida! Con cuidado, que las naranjas no se chafen. | 아이고, 참 사는 것도! 조심해, 오렌지 안 눌리게.
+Frutera: ¡Ay, hija, qué vida! Con cuidado, que las naranjas no se chafen. | 아이고, 얘야, 사는 게 참! 조심해, 오렌지 안 눌리게.
 Lucía: Las llevo arriba. Muchas gracias. | 위에 올려 놓을게요. 감사합니다.
 
 ## Escena 3. La sala | 장면 3. 법정
@@ -43,8 +43,8 @@ Lucía: Las llevo arriba. Muchas gracias. | 위에 올려 놓을게요. 감사�
 Quintanilla: Señoría, mi conclusión se apoya en tres ideas: el daño, la falta de diligencia y el beneficio ajeno. | 재판장님, 제 결론은 세 가지에 기댑니다. 피해, 주의 의무 소홀, 그리고 남의 이익입니다.
 Magistrada: Proceda, letrado, con la brevedad que el caso permita. | 진행하시되, 사안이 허락하는 만큼 간략히 하십시오.
 Quintanilla: Primero, el daño: mi cliente ha visto su nombre unido a la palabra «veneno» delante de toda la comarca. | 첫째, 피해. 제 의뢰인은 온 지역 앞에서 자신의 이름이 '독'이라는 말과 묶이는 것을 보았습니다.
-Lucía: En esa frase no se dio su nombre. ¿Puedo apuntarlo? | 그 문장에서 이름은 안 나왔어. 적어 둬도 돼?
-Aguirre: Apúntelo y no hable. Ese matiz lo tengo marcado. | 적되 말하지 마십시오. 그 단서는 표시해 두었습니다.
+Lucía: En esa frase no se dio su nombre. ¿Puedo apuntarlo? | 그 문장에서 이름은 안 나왔어요. 적어 둬도 될까요?
+Aguirre: Apúntelo y no hable. Ese matiz lo tengo marcado. | 적되 말하지 마십시오. 그 미묘한 차이는 표시해 두었습니다.
 Quintanilla: Segundo, la diligencia: la primera llamada no consta fechada, y sin fecha no hay certeza. | 둘째, 주의 의무. 첫 번째 통화에는 날짜가 없으며, 날짜 없이는 확실성도 없습니다.
 Rafael: Ahí viene el cuaderno. | 수첩 얘기가 나오는군.
 Quintanilla: Tercero, el beneficio: el programa obtuvo una cuota de audiencia extraordinaria esa semana. | 셋째, 이익. 그 프로그램은 그 주에 이례적인 청취 점유율을 얻었습니다.
@@ -62,9 +62,9 @@ Aguirre: Segundo: hubo verificación diligente, con registros, informe independi
 Magistrada: ¿Y la fecha que falta? | 빠진 날짜는요?
 Aguirre: Es un descuido que la periodista reconoció antes de que nadie se lo señalara. Quien oculta no anota la carencia. | 누가 지적하기도 전에 기자 스스로 인정한 부주의입니다. 숨기려는 사람은 빠진 것을 적지 않습니다.
 Magistrada: Prosiga, letrado. | 계속하십시오, 변호인.
-Aguirre: Tercero: la cuota de audiencia no consta, y aunque constara, informar de lo cierto no es ilícito por tener oyentes. | 셋째, 점유율은 기록에 없고, 설령 있다 해도 사실을 알렸다고 많이 들린 것이 위법이 되지는 않습니다.
+Aguirre: Tercero: la cuota de audiencia no consta, y aunque constara, informar de lo cierto no es ilícito por tener oyentes. | 셋째, 점유율은 기록에 없고, 설령 있다 해도 사실을 보도한 것이 청취자가 많다는 이유로 위법이 되지는 않습니다.
 Magistrada: Queda un punto, el que le incomoda. | 불편하다던 요점 하나가 남았군요.
-Aguirre: Cuarto: una frase excedió lo sabido. No la defenderé. Se rectificó. | 넷째, 문장 하나가 아는 바를 넘었습니다. 그것은 변호하지 않겠습니다. 정정했습니다.
+Aguirre: Cuarto: una frase excedió lo sabido. No la defenderé. Se rectificó. | 넷째, 문장 하나가 아는 범위를 넘어섰습니다. 그것은 변호하지 않겠습니다. 정정했습니다.
 Magistrada: ¿Pide usted, pues, la desestimación íntegra? | 그럼 전부 기각을 청하십니까?
 Aguirre: Pido que se desestime en lo sustancial y que se valore la rectificación voluntaria. | 본질적인 부분은 기각하고, 자발적 정정을 참작해 주시기를 청합니다.
 Magistrada: Muy bien. Queda visto para sentencia. | 알겠습니다. 변론을 종결합니다.
@@ -76,13 +76,13 @@ Rafael: Aquí no hay martillo. Hay un mes de espera, que es peor. | 여긴 망�
 Iker: No he entendido nada. Hablaban en otro idioma. | 하나도 못 알아들었어. 다른 나라 말 같았어.
 Lucía: Te lo traduzco en tres frases. El otro dice: daño, descuido y negocio. | 세 문장으로 옮겨 줄게. 저쪽 말은 피해, 부주의, 돈벌이.
 Iker: ¿Y lo nuestro? | 우리 쪽은?
-Lucía: Que era importante, que lo comprobamos, que la audiencia no es delito y que una frase sobra. | 중요한 일이었고, 확인했고, 많이 들리는 건 죄가 아니고, 문장 하나는 과했다.
+Lucía: Que era importante, que lo comprobamos, que la audiencia no es delito y que una frase sobra. | 중요한 일이었고, 확인했고, 많이 들리는 건 죄가 아니고, 문장 하나는 과했다는 거야.
 Iker: Eso son cuatro, no tres. | 그건 셋이 아니라 넷인데.
 Lucía: Me has pillado. Es que los juristas nunca se quedan en tres. | 딱 걸렸네. 법률가들은 셋에서 멈추질 않거든.
 Iker: ¿Y cómo sabes dónde acaba una idea y empieza otra? | 생각 하나가 어디서 끝나고 다음이 어디서 시작하는지 어떻게 알아?
 Lucía: Escuchando las marcas: «primero», «segundo», «en síntesis», «por eso». Son las señales de tráfico. | 표지어를 들으면 돼. "첫째", "둘째", "요컨대", "따라서". 교통 표지판 같은 거야.
 Iker: ¿Y cuando no las ponen? | 그런 말을 안 쓰면?
-Lucía: Entonces pregunta: «¿qué pretende que yo crea y con qué lo apoya?». | 그럼 이렇게 물어. "내가 뭘 믿게 하려 하고, 뭘 근거로 삼지?"
+Lucía: Entonces pregúntate: «¿qué pretende que yo crea y con qué lo apoya?». | 그럼 스스로 이렇게 물어. "내가 뭘 믿게 하려 하고, 뭘 근거로 삼지?"
 Iker: Me lo apunto en el móvil. Me sirve para las reuniones de Alfonso. | 휴대폰에 적어 둘게. 알폰소 회의 때 쓸 만하겠어.
 Lucía: Ahí las señales de tráfico son: «en números» y «no hay». | 거긴 표지판이 "숫자로 치면"이랑 "없어"야.
 Iker: Y «con lo que ha costado». | "돈이 얼마나 들었는데"도.
@@ -96,7 +96,7 @@ Lucía: Lo que más me ha chirriado es la audiencia. ¿Lo dijeron para dar a ent
 Aguirre: Lo dijeron para sembrar esa duda. Por eso respondí primero a la premisa y luego a la conclusión. | 그런 의심을 심으려고 한 말입니다. 그래서 저는 전제에 먼저 답하고 그다음 결론에 답했습니다.
 Lucía: ¿Eso es una técnica? | 그것도 기술인가요?
 Aguirre: Es una costumbre. Si concede usted la premisa sin querer, luego ya solo discute el adorno. | 습관입니다. 무심코 전제를 내주면 나중에는 장식만 다투게 됩니다.
-Joaquín: Eso es lo que le pasó al río: concedimos que había veneno antes de mirar. | 강이 바로 그랬어. 확인도 하기 전에 독이 있다고 인정한 셈이었으니까.
+Joaquín: Eso es lo que nos pasó con el río: concedimos que había veneno antes de mirar. | 강 때 우리가 바로 그랬어. 확인도 하기 전에 독이 있다고 인정한 셈이었으니까.
 Lucía: No lo concedimos nosotros: lo regalamos. | 인정한 게 아니라 선물로 준 거야.
 Joaquín: Cuánta crueldad. Pide otra tila, que te estás poniendo lírica. | 잔인하기도 해라. 보리수 차 한 잔 더 시켜, 시적으로 변하고 있어.
 Aguirre: Les dejo, señores. No me llamen antes de la sentencia, salvo urgencia. | 저는 이만. 판결 전에는 급한 일 아니면 연락하지 마십시오.
@@ -104,7 +104,7 @@ Lucía: ¿Y qué entiende usted por urgencia? | 급한 일의 기준이 뭔가�
 Aguirre: Que llegue un sobre del juzgado o que usted publique algo sin consultarme. | 법원 봉투가 오거나, 상의 없이 무언가를 방송하시는 경우입니다.
 
 ## Escena 7. La reunión | 장면 7. 편집회의
-> Jueves, diez y cuarto. Rafael pide que alguien resuma el juicio para el resto de la casa. | 목요일 열 시 십오 분. 라파엘이 누가 나머지 직원들에게 재판을 요약해 달라고 한다.
+> Jueves, diez y cuarto. Rafael pide que alguien resuma el juicio para el resto de la casa. | 목요일 열 시 십오 분. 라파엘이 나머지 직원들을 위해 누가 재판을 요약해 달라고 한다.
 Rafael: Tienes dos minutos, Lucía. Sin adjetivos y sin pronósticos. | 이 분 줄게, 루시아. 형용사도 전망도 빼고.
 Lucía: Demandan por una frase y una investigación. Piden dinero y que difundamos la sentencia. | 문장 하나와 취재 전체를 문제 삼아 소송을 냈어. 돈과 판결 방송을 요구해.
 Marta: ¿Qué se discute ahora mismo? | 지금 다투는 게 정확히 뭐야?
@@ -119,11 +119,11 @@ Alfonso: Ese «no lo sé» me cuesta una úlcera. | 그 '몰라' 때문에 위�
 Rafael: Más caro saldría un «seguro que ganamos». Siguiente punto. | '꼭 이긴다'는 말이 더 비싸게 먹혀. 다음 안건.
 
 ## Escena 8. El paseo | 장면 8. 산책
-> Lucía acompaña a Concha al parque. Caminan despacio entre los plátanos aún sin hojas. | 루시아가 콘차를 공원에 바래다준다. 아직 잎이 없는 플라타너스 사이를 천천히 걷는다.
+> Lucía acompaña a Concha al parque. Caminan despacio entre los plátanos aún sin hojas. | 루시아가 콘차와 함께 공원에 간다. 아직 잎이 없는 플라타너스 사이를 천천히 걷는다.
 Concha: Te veo muy compuesta para estar esperando una sentencia. | 판결 기다리는 사람치고는 꽤 멀쩡해 보이네.
-Lucía: Aparento. Por dentro tengo una obra de la M-30. | 겉만 그래. 속은 도로 공사판이야.
+Lucía: Aparento. Por dentro tengo las obras de la M-30. | 겉만 그래. 속은 도로 공사판이야.
 Concha: ¿Y qué es lo que más miedo te da? | 제일 무서운 게 뭐야?
-Lucía: Que nos condenen en lo importante y la gente diga que nos lo inventamos. | 핵심에서 유죄가 나서 사람들이 우리가 지어냈다고 하는 것.
+Lucía: Que nos condenen en lo importante y la gente diga que nos lo inventamos. | 핵심에서 패소해서 사람들이 우리가 지어냈다고 하는 것.
 Concha: Entonces prepara hoy lo que dirías ese día, y guárdalo en un cajón. | 그럼 그날 할 말을 오늘 준비해서 서랍에 넣어 둬.
 Lucía: ¿Y si gano y el cajón se queda lleno? | 이겼는데 서랍만 가득 차면?
 Concha: Pues lo tiras con gusto. Escribir para nada también calma. | 기분 좋게 버리면 되지. 헛수고로 쓰는 글도 마음을 가라앉혀.
@@ -155,7 +155,7 @@ Dámaso: Lucía, ¿molesto? Me ha dado por llamar sin avisar. | 루시아, 방�
 Lucía: En absoluto. ¿Ha pasado algo en el instituto? | 전혀요. 학교에 무슨 일 있었나요?
 Dámaso: Un alumno me ha preguntado si es verdad que declaré. Dice que lo ha leído en internet. | 학생 하나가 제가 증언한 게 사실이냐고 물었어요. 인터넷에서 봤대요.
 Lucía: ¿Y qué le ha contestado? | 뭐라고 대답하셨어요?
-Dámaso: Que sí, y que me temblaban las piernas. Se ha quedado callado un buen rato. | 그렇다고요, 다리가 떨렸다고도요. 한참 말이 없더군요.
+Dámaso: Que sí, y que me temblaban las piernas. Se ha quedado callado un buen rato. | 그렇다고 했고, 다리가 떨렸다고도 했죠. 한참 말이 없더군요.
 Lucía: ¿Le preocupa la reacción de los padres? | 학부모 반응이 걱정되세요?
 Dámaso: Dos me han escrito. Uno para animarme y otro para preguntar si ganaba algo. | 두 명이 연락했어요. 한 사람은 응원하려고, 한 사람은 뭐 얻는 게 있냐고요.
 Lucía: ¿Y ganaba algo? | 얻는 게 있었나요?
@@ -182,7 +182,7 @@ Joaquín: Y sin mi nombre, si es posible. | 가능하면 내 이름도 빼 줘.
 Inma: Tu nombre no. Tu frase, como ejemplo, va con fecha. | 네 이름은 빼. 대신 네 말은 예시로, 날짜와 함께 들어가.
 
 @expressions
-marcar un matiz, «Ese matiz lo tengo marcado» | 단서를 표시해 두다 | C1
+marcar un matiz, «Ese matiz lo tengo marcado» | 미묘한 차이를 짚어 두다 | C1
 con la brevedad que el caso permita | 사안이 허락하는 만큼 간략히 | C1
 no consta en autos | 소송 기록에 없다 | C1
 En síntesis | 요컨대 | B2

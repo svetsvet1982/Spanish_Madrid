@@ -5,7 +5,7 @@
 @skill Plantear condiciones con firmeza y sin cerrar puertas | 문을 닫지 않으면서 단호하게 조건 내걸기
 @daily Renovar el contrato de alquiler; pedir un remedio en la farmacia | 임대차 계약 갱신하기, 약국에서 약 사기
 @level C1
-@summary La redacción redacta las cláusulas que exigirá para blindar su independencia ante la compra, mientras Lucía negocia en casa la renovación del alquiler. | 편집국은 인수에 맞서 독립성을 지킬 조항들을 작성하고, 루시아는 집에서 월세 계약 갱신을 협상한다.
+@summary La redacción prepara las cláusulas que exigirá para blindar su independencia ante la compra, mientras Lucía negocia en casa la renovación del alquiler. | 편집국은 인수에 맞서 독립성을 지킬 조항들을 작성하고, 루시아는 집에서 월세 계약 갱신을 협상한다.
 
 ## Escena 1. La farmacia | 장면 1. 약국
 > Martes a primera hora. Lucía entra en la farmacia de la plaza con la voz tomada y un pañuelo en la mano. | 화요일 이른 아침. 루시아가 목이 쉰 채 손수건을 들고 광장의 약국에 들어선다.
@@ -13,7 +13,7 @@ Farmacéutica: Buenos días. Uy, qué voz. ¿Desde cuándo está así? | 어서 
 Lucía: Desde anoche. Es que me he pasado hablando hasta las dos. | 어젯밤부터요. 새벽 두 시까지 말을 너무 많이 했거든요.
 Farmacéutica: ¿Le duele al tragar o solo está ronca? | 삼킬 때 아프세요, 아니면 쉬기만 했어요?
 Lucía: Solo ronca, con un picor en la garganta. Y tengo que hablar en una reunión a las diez. | 쉬기만 했고 목이 간질거려요. 근데 열 시 회의에서 말해야 해요.
-Farmacéutica: Pues le doy unas pastillas para chupar, sin azúcar, y un consejo: hable lo justo. | 그럼 무설탕 사탕형 약을 드릴게요. 그리고 조언 하나. 꼭 필요한 만큼만 말하세요.
+Farmacéutica: Pues le doy unas pastillas para chupar, sin azúcar, y un consejo: hable lo justo. | 그럼 무설탕 빨아 먹는 목 약을 드릴게요. 그리고 조언 하나. 꼭 필요한 만큼만 말하세요.
 Lucía: Lo de hablar lo justo en una negociación va a ser difícil. | 협상에서 필요한 만큼만 말하기는 어려울 텐데요.
 Farmacéutica: ¿Negociación? Entonces con más motivo. Cuanto menos se habla, más te escuchan. | 협상이요? 그럼 더더욱이요. 적게 말할수록 사람들이 더 귀 기울이거든요.
 Lucía: Eso debería apuntarlo. ¿Puedo tomarlas con el café? | 적어 둬야겠네요. 커피랑 같이 먹어도 되나요?
@@ -29,12 +29,12 @@ Lucía: Descuide. Si me quedo muda, será la primera en enterarse. | 걱정 마�
 Inma: Partimos de lo que ya tenemos: dos fuentes, correcciones en la misma franja y el anonimato por escrito. | 이미 있는 것부터 시작해. 두 곳 확인, 같은 시간대 정정, 익명 조건은 서면으로.
 Toni: Eso protege las noticias. A nosotros, de momento, no nos protege nadie. | 그건 뉴스를 지켜 주지. 우리는 지금 아무도 안 지켜 주고.
 Rafael: Por eso hoy se habla de quién puede mandar qué. Lucía, apunta. | 그래서 오늘은 누가 뭘 지시할 수 있는지를 얘기해. 루시아, 받아 적어.
-Lucía: Lo haría encantada, pero con esta voz solo puedo apuntar. | 기꺼이 하지, 근데 이 목소리론 적는 것밖에 못 해.
+Lucía: Encantada. Con esta voz, de todos modos, solo puedo apuntar. | 기꺼이. 어차피 이 목소리론 적는 것밖에 못 해.
 Joaquín: Primera condición: que mi programa no se toque. | 첫 번째 조건. 내 프로그램은 건드리지 말 것.
 Pilar: Esa no es una condición editorial, Joaquín. Es un deseo. | 그건 편집권 조건이 아니라 네 소원이야, 호아킨.
 Joaquín: Pues ponedlo como deseo editorial. | 그럼 편집상 소원이라고 적어.
-Inma: Primera propuesta: ningún contenido informativo podrá modificarse por indicación de la propiedad. | 첫 번째 제안. 어떤 보도 내용도 소유주의 지시로 고칠 수 없다.
-Concha: Cuidado con esa. «La propiedad» es muy vago. Hay que decir propietarios, accionistas, directivos y anunciantes. | 그건 조심해. '소유주'는 너무 모호해. 소유주, 주주, 임원, 광고주라고 써야 해.
+Inma: Primera propuesta: ningún contenido informativo podrá modificarse por indicación de la propiedad. | 첫 번째 제안. 어떤 보도 내용도 소유 측의 지시로 고칠 수 없다.
+Concha: Cuidado con esa. «La propiedad» es muy vago. Hay que decir propietarios, accionistas, directivos y anunciantes. | 그건 조심해. '소유 측'은 너무 모호해. 소유주, 주주, 임원, 광고주라고 써야 해.
 Toni: ¿Anunciantes también? Luego dirán que somos unos antipáticos. | 광고주까지? 우리보고 까칠하다고 할 텐데.
 Concha: Que lo digan. Prefiero que nos llamen antipáticos a que nos llamen dóciles. | 그러라지. 고분고분하다는 말보단 까칠하다는 말이 나아.
 Rafael: Segunda: el jefe de redacción solo podrá ser nombrado o cesado tras consultar a la plantilla. | 두 번째. 편집장은 직원 의견을 물은 뒤에만 임명하거나 해임할 수 있다.
@@ -55,7 +55,7 @@ Inma: Cinco años como mínimo, renovables. | 최소 오 년, 갱신 가능.
 Pilar: Pedimos diez y nos conformamos con seis. | 십 년 부르고 육 년에 만족하자.
 Rafael: No estamos en un mercadillo, Pilar. Cada cifra que pongamos la vamos a tener que defender. | 벼룩시장이 아니야, 필라르. 우리가 적는 숫자마다 방어할 수 있어야 해.
 Pilar: Pues defiéndela tú, que eres el de las pruebas. | 그럼 증거 담당인 네가 방어해.
-Lucía: A lo mejor sirve explicar por qué cinco: es lo que dura una legislatura, más un año. | 왜 오 년인지 설명하면 먹힐지도 몰라. 의원 임기에 일 년 더한 거야.
+Lucía: A lo mejor sirve explicar por qué cinco: es lo que dura una legislatura, más un año. | 왜 오 년인지 설명하면 먹힐지도 몰라. 의회 임기에 일 년 더한 거야.
 Concha: Eso tiene sentido. Y además les obliga a pensar en unas elecciones. | 일리 있네. 게다가 선거를 염두에 두게 만들고.
 Inma: ¿Y la transparencia? Que digan qué participaciones tienen en otras empresas y quién les presta dinero. | 투명성은? 다른 회사에 어떤 지분이 있고 누가 돈을 빌려주는지 밝히라고 하자.
 Lucía: Eso lo necesitaremos para saber en qué temas pueden tener un interés propio. | 어떤 사안에 그쪽 이해관계가 걸렸는지 알려면 필요하지.
@@ -67,9 +67,9 @@ Alfonso: Está muy bien escrito. Y va a levantar ampollas cuando lo lean. | 아�
 Rafael: No buscamos que les guste. Buscamos que no puedan fingir que no lo han leído. | 마음에 들어 하길 바라는 게 아니야. 못 읽은 척할 수 없게 하려는 거야.
 Alfonso: Seamos realistas. Si les presento esto entero, pueden levantarse de la mesa. | 현실적으로 보자고. 이걸 통째로 내밀면 자리에서 일어설 수도 있어.
 Lucía: ¿Y si se levantan, qué pierde usted? | 일어서면 사장님은 뭘 잃으시는데요?
-Alfonso: Pierdo los sueldos de marzo. No es poca cosa, señorita. | 삼월 월급을 잃지. 작은 일이 아니에요.
+Alfonso: Pierdo los sueldos de marzo. No es poca cosa, señorita. | 삼월 월급을 잃지. 작은 일이 아니오, 아가씨.
 Lucía: No lo discuto. Pero si firmamos sin garantías, quizá perdamos la razón de tener sueldos. | 그건 부정하지 않아요. 하지만 보장 없이 서명하면 월급을 받을 이유 자체를 잃을지도 몰라요.
-Alfonso: Eso es una frase muy bonita para decir en antena. | 방송에서 하기엔 아주 멋진 말이군.
+Alfonso: Esa es una frase muy bonita para decir en antena. | 방송에서 하기엔 아주 멋진 말이군.
 Lucía: No la diré en antena. Se la digo a usted, que es quien va a sentarse con ellos. | 방송에선 안 해요. 그 사람들과 마주 앉을 사장님께 드리는 말씀이에요.
 Alfonso: Bien. Les diré que la plantilla pone estas condiciones y que las respaldo en lo esencial. | 좋소. 직원들이 이 조건을 내걸었고 나는 핵심을 지지한다고 말하겠네.
 Rafael: ¿En lo esencial? Define esencial. | '핵심'? 핵심이 뭔지 정의해.
@@ -86,7 +86,7 @@ Alfonso: Sea tan franco como quiera. Le advierto que me escuchan dos personas de
 Víctor: Buenas tardes. Grupo Alcázar respeta la libertad de prensa como nadie. | 안녕하십니까. 알카사르 그룹은 누구보다 언론의 자유를 존중합니다.
 Rafael: Entonces no tendrá problema en ponerlo en el contrato, ¿no? | 그럼 계약서에 넣는 데 문제없겠군요?
 Víctor: Un contrato no es un manifiesto. Las buenas intenciones no necesitan tantas cláusulas. | 계약서는 선언문이 아닙니다. 선의에는 그렇게 많은 조항이 필요 없지요.
-Lucía: Con el debido respeto, las buenas intenciones son precisamente lo que no se puede exigir ante un juez. | 송구하지만, 선의야말로 법정에서 요구할 수 없는 것이죠.
+Lucía: Con el debido respeto, las buenas intenciones son precisamente lo que no se puede exigir ante un juez. | 실례지만, 선의야말로 법정에서 요구할 수 없는 것이죠.
 Víctor: ¿Quién es la joven? | 지금 그 젊은 분은 누구십니까?
 Lucía: Lucía Ferrero, redactora. Y le pregunto: ¿firmaría usted una cláusula de conciencia? | 기자 루시아 페레로입니다. 여쭤볼게요. 양심 조항에 서명하시겠어요?
 Víctor: En principio, no tendría inconveniente en estudiarla. | 원칙적으로는 검토하는 데 이의가 없습니다.
@@ -103,18 +103,18 @@ Iker: Una cuenta que no da la cara. Cita a «fuentes del sector». | 얼굴 안 
 Lucía: Entonces no le contestamos todavía. Se lo diré a Rafael y que decida. | 그럼 아직 대꾸하지 말자. 라파엘한테 말해서 정하게 할게.
 Iker: ¿No te da rabia que lo cuenten otros antes que nosotros? | 우리보다 남이 먼저 말하는 게 화나지 않아?
 Lucía: Me da rabia. Pero lo que me daría vergüenza es desmentirlo y luego tener que rectificar. | 화나. 근데 부인했다가 나중에 정정해야 하면 창피할 거야.
-Iker: Ya. En las redes hay un oyente que pregunta si vais a seguir siendo vosotros. | 그래. 소셜 미디어에선 청취자가 너희가 계속 너희일 거냐고 묻더라.
+Iker: Ya. En las redes hay un oyente que pregunta si vais a seguir siendo vosotros. | 그래. 소셜 미디어에선 청취자가 방송국이 지금 모습 그대로일 거냐고 묻더라.
 Lucía: Ojalá pudiera contestarle. Dile que contestaremos cuando sepamos la respuesta. | 답할 수 있으면 좋겠다. 답을 알게 되면 말하겠다고 해 줘.
 
 ## Escena 7. La casera | 장면 7. 집주인
 > Ocho de la tarde en la cocina de Lavapiés. Encarna ha traído una carpeta y unas magdalenas. | 저녁 여덟 시, 라바피에스 집 부엌. 엔카르나가 서류철과 머핀을 가져왔다.
-Encarna: Os he traído magdalenas, que las malas noticias entran mejor así. | 머핀 가져왔어. 나쁜 소식은 이러면 더 잘 넘어가거든.
+Encarna: Os he traído magdalenas, que las malas noticias entran mejor así. | 머핀 가져왔어. 이래야 나쁜 소식이 더 잘 넘어가거든.
 Nuria: Uy, Encarna, que con magdalenas me pongo en guardia. | 어머, 엔카르나 아주머니, 머핀을 보니 경계하게 되네요.
 Encarna: El contrato vence en noviembre. Os lo renuevo, pero con una subida del ocho por ciento. | 계약이 십일월에 끝나. 갱신은 해 주는데 팔 퍼센트 올려야겠어.
 Lucía: ¿Del ocho? ¿Y eso a partir de qué se calcula, si puede explicárnoslo? | 팔 퍼센트요? 뭘 기준으로 계산한 건지 설명해 주실 수 있어요?
-Encarna: De que todo sube. La comunidad, el seguro... Una tiene sus gastos. | 다 오르니까 그렇지. 관리비, 보험… 나도 나갈 돈이 있어.
+Encarna: A partir de que todo sube. La comunidad, el seguro... Una tiene sus gastos. | 다 오르니까 그렇지. 관리비, 보험… 나도 나갈 돈이 있어.
 Lucía: Lo entiendo. Pero si la comunidad ha subido, ¿podría enseñarnos el recibo? | 이해해요. 근데 관리비가 올랐다면 고지서를 보여 주실 수 있을까요?
-Encarna: Huy, qué desconfiada se ha vuelto usted desde que es periodista. | 어머, 기자가 되더니 의심이 많아졌네요.
+Encarna: Huy, qué desconfiada te has vuelto desde que eres periodista. | 어머, 기자가 되더니 의심이 많아졌네.
 Lucía: No es desconfianza. Es que, si vamos a pagar más, queremos saber por qué. | 의심이 아니에요. 더 내야 한다면 이유를 알고 싶어서요.
 Nuria: Además, la calefacción falló dos veces el invierno pasado. | 게다가 지난겨울에 난방이 두 번 고장 났잖아요.
 Encarna: Eso se arregló. | 그건 고쳤잖아.
@@ -142,12 +142,12 @@ Lucía: Esa queda fuera de la negociación. Es mía. | 그건 협상 대상에�
 
 ## Escena 9. La nota | 장면 9. 메모
 > Por la mañana, sobre el teclado de Lucía hay un sobre con la firma de Alfonso. | 이튿날 아침, 루시아의 자판 위에 알폰소의 서명이 든 봉투가 놓여 있다.
-Alfonso: Aquí tiene su papel. Firmado antes de desayunar, que ya es mérito. | 여기 당신 서류요. 아침 먹기 전에 서명했으니 공로 인정해 주시오.
+Alfonso: Aquí tiene su papel. Firmado antes de desayunar, que ya es mérito. | 서류 여기 있소. 아침 먹기도 전에 서명했으니 대단한 거 아니오.
 Lucía: Muchas gracias. ¿Puedo compartirlo con la plantilla? | 정말 감사합니다. 직원들과 공유해도 될까요?
 Alfonso: Puede. Y le ruego que no lo enmarquen. | 되오. 액자에 끼우지만 말아 주시오.
 Rafael: Alfonso, ¿has leído la última línea? La del plazo de cinco años. | 알폰소, 마지막 줄 읽었어? 오 년 기한.
-Alfonso: La he leído. Y la he dejado. Si me la tumban ellos, no será porque yo la haya tumbado. | 읽었네. 그대로 뒀어. 저쪽이 깨면 깼지, 내가 깼다는 말은 안 나오게.
-Rafael: Me parece digno. No suele ser lo habitual. | 품위 있군. 흔한 일은 아닌데.
+Alfonso: La he leído. Y la he dejado. Si me la tumban, que no se diga que la tumbé yo. | 읽었네. 그대로 뒀어. 저쪽이 무산시키더라도 내가 그랬다는 말은 안 나오게.
+Rafael: Me parece digno. No es lo habitual. | 품위 있군. 흔한 일은 아닌데.
 Alfonso: Tampoco es habitual que una redactora me exija cosas en mi propio pasillo. | 편집국 기자가 내 복도에서 나한테 요구를 하는 것도 흔한 일은 아니지.
 Lucía: Si le ha molestado, lo siento. | 기분 상하셨다면 죄송해요.
 Alfonso: No me ha molestado. Me ha quitado el sueño, que es otra cosa. | 기분 상한 건 아니오. 잠을 빼앗긴 거지, 그건 다른 문제요.
@@ -161,7 +161,7 @@ Alfonso: Apuntado. Y usted, Lucía, cuide esa voz, que la vamos a necesitar. | �
 Joaquín: He estado pensando. ¿Y si las cláusulas nos cuestan la compra y, con ella, la radio? | 생각해 봤는데. 조항들 때문에 인수가 깨지고, 그래서 라디오까지 잃으면 어떡해?
 Concha: Es una posibilidad. ¿Y tú qué propones, que no pidamos nada? | 가능한 일이지. 그래서 넌 뭘 제안해, 아무것도 요구하지 말자고?
 Joaquín: Que pidamos lo mínimo y con sonrisa. A mí me han echado de sitios por menos. | 최소한만, 웃으면서 요구하자는 거야. 난 더 사소한 일로도 쫓겨난 적 있어.
-Lucía: ¿Por menos de qué, si puede saberse? | 뭐보다 사소한 일인데, 물어봐도 돼?
+Lucía: ¿Por menos de qué, si puede saberse? | '더 사소한 일'이 뭔데, 물어봐도 돼?
 Joaquín: Por negarme a anunciar unas cortinas en mitad de las noticias. Tenía veinticinco años. | 뉴스 중간에 커튼 광고를 읽으라는 걸 거절해서. 스물다섯 살이었어.
 Concha: Y todavía presumes de ello cada Navidad. | 그리고 아직도 성탄절마다 자랑하지.
 Joaquín: Porque salió bien. Pero tardé ocho meses en encontrar otro trabajo. | 결과가 좋았으니까. 근데 다른 일을 찾는 데 여덟 달 걸렸어.

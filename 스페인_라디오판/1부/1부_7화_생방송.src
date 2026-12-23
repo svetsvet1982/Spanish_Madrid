@@ -15,7 +15,7 @@ Recepcionista: ¿Me dice su nombre? | 성함이 어떻게 되세요?
 Lucía: Lucía Ferrero. Con ce. | 루시아 페레로예요. 철자 주의해 주세요.
 Recepcionista: Aquí está. Limpieza, a las ocho. ¿La anulamos o la cambiamos de día? | 여기 있네요. 여덟 시 스케일링. 취소할까요, 날짜를 바꿀까요?
 Lucía: Cambiarla, si puede ser. Me ha surgido algo en el trabajo. | 가능하면 바꿔 주세요. 직장에 일이 생겨서요.
-Recepcionista: La aviso de que avisando con menos de veinticuatro horas se cobra una parte. | 참고로 스물네 시간 안에 알려 주시면 비용 일부가 청구돼요.
+Recepcionista: Le informo de que, avisando con menos de veinticuatro horas, se cobra una parte. | 참고로 스물네 시간 안에 알려 주시면 비용 일부가 청구돼요.
 Lucía: Vaya. Es que me he enterado hace media hora, de verdad. | 이런. 저도 정말 삼십 분 전에 알았어요.
 Recepcionista: Es la primera vez, así que no se lo cobro. Pero que no se repita. | 처음이니까 안 받을게요. 다음엔 그러시면 안 돼요.
 Lucía: Muchísimas gracias. ¿Tienen hueco el jueves por la tarde? | 정말 감사합니다. 목요일 오후에 빈 시간 있나요?
@@ -91,14 +91,14 @@ Lucía: Afecta a vecinos que tienen el hospital a unos cincuenta y dos minutos. 
 ## Escena 6. Dos minutos y medio | 장면 6. 이 분 삼십 초
 > Suena el vecino del bastón. Lucía tiene las orejas ardiendo y habla sin atreverse a levantar la voz. | 지팡이 짚은 주민의 목소리가 나온다. 루시아는 귀가 화끈거리고, 감히 목소리를 높이지 못한 채 말한다.
 Lucía: Lo he estropeado. | 내가 망쳤어.
-Joaquín: ¿El qué? ¿La pausita? | 뭘? 그 살짝 쉰 거?
-Lucía: ¿Pausita? Han sido diez minutos. | 살짝? 십 분은 됐어.
+Joaquín: ¿El qué? ¿La pausita? | 뭘? 그 잠깐 멈춘 거?
+Lucía: ¿Pausita? Han sido diez minutos. | 잠깐? 십 분은 됐어.
 Toni: Cuatro segundos y ocho décimas. Lo tengo en la pantalla. | 사 초 팔. 화면에 찍혀 있어.
 Lucía: Se habrá dado cuenta todo el mundo. | 다들 눈치챘을 거야.
 Joaquín: Todo el mundo está buscando los calcetines. Nadie escucha tan fino. | 다들 양말 찾는 중이야. 그렇게 섬세하게 듣는 사람 없어.
 Lucía: Lo dices para animarme. | 기운 내라고 하는 말이지.
 Joaquín: Yo una vez saludé a las nueve con un «buenas noches». Y aquí sigo. | 난 아침 아홉 시에 "편안한 밤 되십시오"라고 인사한 적도 있어. 그래도 여태 붙어 있잖아.
-Pilar: Fue dos veces. Escúchame: cuando vuelvas, no pidas perdón. | 두 번이었어. 잘 들어. 다시 마이크 받으면 사과하지 마.
+Pilar: Fueron dos veces. Escúchame: cuando vuelvas, no pidas perdón. | 두 번이었어. 잘 들어. 다시 마이크 받으면 사과하지 마.
 Lucía: ¿No digo que me he trabado? | 말이 꼬였다고 안 해도 돼?
 Pilar: No. Un silencio no es un error de información. Se sigue y punto. | 안 해. 정적은 정보 오류가 아니야. 그냥 이어 가면 돼.
 Toni: Veinte segundos para volver. | 복귀까지 이십 초.
@@ -180,7 +180,7 @@ Madre: Media tostada... Con eso no se sale en la radio. | 토스트 반 쪽이�
 Lucía: Con eso he salido, ya lo has oído. | 그걸 먹고 나갔잖아, 들었으면서.
 Madre: ¿Mañana vuelves a hablar? | 내일 또 말하니?
 Lucía: A la misma hora. Pero no avises a nadie, por favor. | 같은 시간에. 그런데 제발 아무한테도 알리지 마.
-Madre: Tarde. Ya lo sabe toda la escalera de tu tía. | 늦었다. 네 이모네 라인 사람들이 벌써 다 알아.
+Madre: Tarde. Ya lo sabe toda la escalera de tu tía. | 늦었다. 네 이모네 건물 사람들이 벌써 다 알아.
 Lucía: Pues diles que, si me callo, no es la conexión. | 그럼 내가 조용해져도 연결 문제는 아니라고 전해 줘.
 
 @expressions
